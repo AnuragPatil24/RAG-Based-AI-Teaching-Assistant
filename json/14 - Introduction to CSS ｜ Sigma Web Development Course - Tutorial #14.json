@@ -1,0 +1,1315 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 3.2800000000000002,
+      "text": " Guys, we are going to start CSS from today's video."
+    },
+    {
+      "start": 3.2800000000000002,
+      "end": 5.28,
+      "text": " We have progressed a lot in this course."
+    },
+    {
+      "start": 5.28,
+      "end": 7.28,
+      "text": " We have finished the whole HTML."
+    },
+    {
+      "start": 7.28,
+      "end": 10.6,
+      "text": " And many of you showed a lot of enthusiasm."
+    },
+    {
+      "start": 10.6,
+      "end": 13.280000000000001,
+      "text": " Don't decline your interest in this video at all."
+    },
+    {
+      "start": 13.280000000000001,
+      "end": 15.76,
+      "text": " Like this video and with high energy,"
+    },
+    {
+      "start": 15.76,
+      "end": 18.84,
+      "text": " write Sigma Batch OP in the comment section below."
+    },
+    {
+      "start": 18.84,
+      "end": 21.76,
+      "text": " We have to maintain such high energy throughout the course."
+    },
+    {
+      "start": 21.76,
+      "end": 24.32,
+      "text": " CSS stands for Cascading Style Sheets."
+    },
+    {
+      "start": 24.32,
+      "end": 26.44,
+      "text": " And with the help of Cascading Style Sheets,"
+    },
+    {
+      "start": 26.44,
+      "end": 29.44,
+      "text": " we supplement HTML with some styles."
+    },
+    {
+      "start": 29.44,
+      "end": 33.44,
+      "text": " HTML was never intended to create styled pages."
+    },
+    {
+      "start": 33.44,
+      "end": 38.480000000000004,
+      "text": " HTML's work was to create a basic website structure."
+    },
+    {
+      "start": 38.480000000000004,
+      "end": 41.760000000000005,
+      "text": " And CSS takes the responsibility of styling the page."
+    },
+    {
+      "start": 41.760000000000005,
+      "end": 45.72,
+      "text": " CSS has selectors that help in selecting any element."
+    },
+    {
+      "start": 45.72,
+      "end": 48.52,
+      "text": " I will tell you in this video what a selector is,"
+    },
+    {
+      "start": 48.52,
+      "end": 50.16,
+      "text": " how CSS is written."
+    },
+    {
+      "start": 50.16,
+      "end": 53.44,
+      "text": " And in the coming videos, we are going to raise the bar like anything."
+    },
+    {
+      "start": 53.44,
+      "end": 55.44,
+      "text": " We will make real-world websites."
+    },
+    {
+      "start": 55.44,
+      "end": 58.400000000000006,
+      "text": " And such websites like Amazon, Flipkart,"
+    },
+    {
+      "start": 58.4,
+      "end": 59.64,
+      "text": " Netflix, YouTube,"
+    },
+    {
+      "start": 59.64,
+      "end": 62.76,
+      "text": " you will be capable of making all these websites."
+    },
+    {
+      "start": 62.76,
+      "end": 64.76,
+      "text": " So, I am very excited."
+    },
+    {
+      "start": 64.76,
+      "end": 66.4,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "start": 66.4,
+      "end": 68.4,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 75.6,
+      "end": 77.6,
+      "text": " So, I have come to my computer screen."
+    },
+    {
+      "start": 77.6,
+      "end": 79.72,
+      "text": " And as always, I will make a folder here too."
+    },
+    {
+      "start": 79.72,
+      "end": 82.72,
+      "text": " And I will make a folder in the name of video 14."
+    },
+    {
+      "start": 82.72,
+      "end": 84.84,
+      "text": " I am having a lot of fun in this course."
+    },
+    {
+      "start": 84.84,
+      "end": 88.16,
+      "text": " Because honestly speaking, I have never made a course of this level."
+    },
+    {
+      "start": 88.2,
+      "end": 91.52,
+      "text": " Now, I will tell you about CSS first."
+    },
+    {
+      "start": 91.52,
+      "end": 94.11999999999999,
+      "text": " Why will you use CSS?"
+    },
+    {
+      "start": 94.11999999999999,
+      "end": 97.52,
+      "text": " HTML was never made to style web pages."
+    },
+    {
+      "start": 97.52,
+      "end": 100.75999999999999,
+      "text": " HTML was always made to create a skeleton."
+    },
+    {
+      "start": 100.75999999999999,
+      "end": 104.03999999999999,
+      "text": " There were many tags in HTML that were deprecated."
+    },
+    {
+      "start": 104.03999999999999,
+      "end": 105.16,
+      "text": " Like font tag."
+    },
+    {
+      "start": 105.16,
+      "end": 109.24,
+      "text": " Because HTML was responsible for creating a skeleton website."
+    },
+    {
+      "start": 109.24,
+      "end": 110.36,
+      "text": " That's about it."
+    },
+    {
+      "start": 110.36,
+      "end": 113.36,
+      "text": " After that, the work was to handle all CSS."
+    },
+    {
+      "start": 113.36,
+      "end": 116.36,
+      "text": " Now, in this video, we will make real-world websites."
+    },
+    {
+      "start": 116.36,
+      "end": 118.84,
+      "text": " And if you have not accessed the playlist, then do that too."
+    },
+    {
+      "start": 118.84,
+      "end": 120.84,
+      "text": " The source code is coming here."
+    },
+    {
+      "start": 120.84,
+      "end": 123.36,
+      "text": " If you go to codewithhari.com."
+    },
+    {
+      "start": 123.36,
+      "end": 126.12,
+      "text": " Then you can download the HTML notes there."
+    },
+    {
+      "start": 126.12,
+      "end": 128.36,
+      "text": " You will get to see additional things."
+    },
+    {
+      "start": 128.36,
+      "end": 130.36,
+      "text": " So, as soon as you click on PDF notes,"
+    },
+    {
+      "start": 130.36,
+      "end": 132.72,
+      "text": " you will get the HTML PDF notes."
+    },
+    {
+      "start": 132.72,
+      "end": 136.72,
+      "text": " These are handwritten notes written by me in my handwriting."
+    },
+    {
+      "start": 136.72,
+      "end": 138.12,
+      "text": " I have written it with a lot of hard work."
+    },
+    {
+      "start": 138.12,
+      "end": 139.92,
+      "text": " So, everyone must download it."
+    },
+    {
+      "start": 139.92,
+      "end": 141.92000000000002,
+      "text": " And I will put a link in the description."
+    },
+    {
+      "start": 141.92000000000002,
+      "end": 143.44,
+      "text": " I told you one thing here."
+    },
+    {
+      "start": 143.44,
+      "end": 146.44,
+      "text": " If HTML is the body of a car,"
+    },
+    {
+      "start": 146.44,
+      "end": 148.44,
+      "text": " that is, the body of the car,"
+    },
+    {
+      "start": 148.44,
+      "end": 151.44,
+      "text": " then CSS is the car's paint, decoration, design,"
+    },
+    {
+      "start": 151.44,
+      "end": 154.44,
+      "text": " seats, interior, all these things."
+    },
+    {
+      "start": 154.44,
+      "end": 155.44,
+      "text": " And what is JavaScript?"
+    },
+    {
+      "start": 155.44,
+      "end": 157.44,
+      "text": " Engine and internal logic."
+    },
+    {
+      "start": 157.44,
+      "end": 160.44,
+      "text": " Anyway, we will talk about engine and internal logic later."
+    },
+    {
+      "start": 160.44,
+      "end": 161.44,
+      "text": " We have completed HTML."
+    },
+    {
+      "start": 161.44,
+      "end": 164.44,
+      "text": " Now we are talking about CSS."
+    },
+    {
+      "start": 164.44,
+      "end": 167.44,
+      "text": " Now I will tell you some more examples."
+    },
+    {
+      "start": 167.44,
+      "end": 168.44,
+      "text": " Like your human body."
+    },
+    {
+      "start": 168.44,
+      "end": 170.44,
+      "text": " The human body has a skeleton."
+    },
+    {
+      "start": 170.44,
+      "end": 171.44,
+      "text": " You can consider the skeleton as HTML."
+    },
+    {
+      "start": 171.44,
+      "end": 175.44,
+      "text": " Skin, hair, all this is CSS."
+    },
+    {
+      "start": 175.44,
+      "end": 179.44,
+      "text": " And our brain, our nerves, our neurons,"
+    },
+    {
+      "start": 179.44,
+      "end": 182.44,
+      "text": " all that constitutes our JavaScript."
+    },
+    {
+      "start": 182.44,
+      "end": 185.44,
+      "text": " So, I hope this thing is clear to you."
+    },
+    {
+      "start": 185.44,
+      "end": 188.44,
+      "text": " So, in total, HTML was never intended to style websites."
+    },
+    {
+      "start": 188.44,
+      "end": 189.44,
+      "text": " CSS took this responsibility."
+    },
+    {
+      "start": 189.44,
+      "end": 191.44,
+      "text": " CSS said HTML, you have enough."
+    },
+    {
+      "start": 191.44,
+      "end": 192.44,
+      "text": " Now I have come."
+    },
+    {
+      "start": 192.44,
+      "end": 196.44,
+      "text": " And now I will help you in styling."
+    },
+    {
+      "start": 196.44,
+      "end": 199.44,
+      "text": " So, CSS took the responsibility of styling pages."
+    },
+    {
+      "start": 199.44,
+      "end": 201.44,
+      "text": " So, you must download these HTML notes."
+    },
+    {
+      "start": 201.44,
+      "end": 202.44,
+      "text": " Anyway, spoiler alert."
+    },
+    {
+      "start": 202.44,
+      "end": 205.44,
+      "text": " CSS's notes are also very good."
+    },
+    {
+      "start": 205.44,
+      "end": 206.44,
+      "text": " But listen to me first."
+    },
+    {
+      "start": 206.44,
+      "end": 207.44,
+      "text": " Download it after that."
+    },
+    {
+      "start": 207.44,
+      "end": 208.44,
+      "text": " I have given a spoiler."
+    },
+    {
+      "start": 208.44,
+      "end": 210.44,
+      "text": " But don't download it now."
+    },
+    {
+      "start": 210.44,
+      "end": 213.44,
+      "text": " I have also taken a lot of time and effort."
+    },
+    {
+      "start": 213.44,
+      "end": 215.44,
+      "text": " So, look, you are going to get a lot of things."
+    },
+    {
+      "start": 215.44,
+      "end": 216.44,
+      "text": " And it's fun."
+    },
+    {
+      "start": 216.44,
+      "end": 218.44,
+      "text": " I have never made a course of this level."
+    },
+    {
+      "start": 218.44,
+      "end": 220.44,
+      "text": " In total, this is the thing."
+    },
+    {
+      "start": 220.44,
+      "end": 223.44,
+      "text": " So, if I click on shift right and open with code,"
+    },
+    {
+      "start": 223.44,
+      "end": 227.44,
+      "text": " then this video14 folder is opened in my VS code."
+    },
+    {
+      "start": 227.44,
+      "end": 230.44,
+      "text": " Now, if I make a file index.html"
+    },
+    {
+      "start": 230.44,
+      "end": 232.44,
+      "text": " and hit exclamation mark"
+    },
+    {
+      "start": 232.44,
+      "end": 234.44,
+      "text": " and put some boilerplate code here."
+    },
+    {
+      "start": 234.44,
+      "end": 236.44,
+      "text": " Like we were doing in our HTML course."
+    },
+    {
+      "start": 236.44,
+      "end": 238.44,
+      "text": " Similarly, if we do,"
+    },
+    {
+      "start": 238.44,
+      "end": 240.44,
+      "text": " just like HTML videos."
+    },
+    {
+      "start": 240.44,
+      "end": 242.44,
+      "text": " And here I will write CSS in the title."
+    },
+    {
+      "start": 242.44,
+      "end": 244.44,
+      "text": " And let's say I write a div in the body."
+    },
+    {
+      "start": 244.44,
+      "end": 245.44,
+      "text": " And I write in it."
+    },
+    {
+      "start": 245.44,
+      "end": 251.44,
+      "text": " Hey, I am Harry and today I am in CSS mood."
+    },
+    {
+      "start": 251.44,
+      "end": 252.44,
+      "text": " Okay, let's say I wrote this."
+    },
+    {
+      "start": 252.44,
+      "end": 253.44,
+      "text": " And I will do a preview here."
+    },
+    {
+      "start": 253.44,
+      "end": 254.44,
+      "text": " So, as soon as I click on the preview,"
+    },
+    {
+      "start": 254.44,
+      "end": 255.44,
+      "text": " you can see here."
+    },
+    {
+      "start": 255.44,
+      "end": 257.44,
+      "text": " Hey, I am Harry and today I am in CSS mood."
+    },
+    {
+      "start": 257.44,
+      "end": 259.44,
+      "text": " So, what is CSS?"
+    },
+    {
+      "start": 259.44,
+      "end": 261.44,
+      "text": " You can add CSS basically"
+    },
+    {
+      "start": 261.44,
+      "end": 263.44,
+      "text": " using style tag."
+    },
+    {
+      "start": 263.44,
+      "end": 264.44,
+      "text": " There are two other ways."
+    },
+    {
+      "start": 264.44,
+      "end": 266.44,
+      "text": " Which I will tell you in the coming videos."
+    },
+    {
+      "start": 266.44,
+      "end": 268.44,
+      "text": " I will tell you a lot of things."
+    },
+    {
+      "start": 268.44,
+      "end": 270.44,
+      "text": " Now, look, if I say here."
+    },
+    {
+      "start": 270.44,
+      "end": 272.44,
+      "text": " Look, the div is."
+    },
+    {
+      "start": 272.44,
+      "end": 273.44,
+      "text": " The div is."
+    },
+    {
+      "start": 273.44,
+      "end": 275.44,
+      "text": " Color it red."
+    },
+    {
+      "start": 275.44,
+      "end": 276.44,
+      "text": " Let's say I say this."
+    },
+    {
+      "start": 276.44,
+      "end": 277.44,
+      "text": " What did I say?"
+    },
+    {
+      "start": 277.44,
+      "end": 279.44,
+      "text": " Color the div red."
+    },
+    {
+      "start": 279.44,
+      "end": 281.44,
+      "text": " So, in this div,"
+    },
+    {
+      "start": 281.44,
+      "end": 282.44,
+      "text": " what is this div?"
+    },
+    {
+      "start": 282.44,
+      "end": 283.44,
+      "text": " This is a selector."
+    },
+    {
+      "start": 283.44,
+      "end": 284.44,
+      "text": " And this is our declaration."
+    },
+    {
+      "start": 284.44,
+      "end": 286.44,
+      "text": " So, selector and declaration."
+    },
+    {
+      "start": 286.44,
+      "end": 287.44,
+      "text": " What is a selector?"
+    },
+    {
+      "start": 287.44,
+      "end": 288.44,
+      "text": " It is a div."
+    },
+    {
+      "start": 288.44,
+      "end": 290.44,
+      "text": " That is, the color of all the divs of this page."
+    },
+    {
+      "start": 290.44,
+      "end": 292.44,
+      "text": " Which is our key."
+    },
+    {
+      "start": 292.44,
+      "end": 293.44,
+      "text": " This is our value."
+    },
+    {
+      "start": 293.44,
+      "end": 294.44,
+      "text": " This is our property."
+    },
+    {
+      "start": 294.44,
+      "end": 295.44,
+      "text": " This is the value of that property."
+    },
+    {
+      "start": 295.44,
+      "end": 296.44,
+      "text": " Make the color red."
+    },
+    {
+      "start": 296.44,
+      "end": 298.44,
+      "text": " Okay, so this is our declaration."
+    },
+    {
+      "start": 298.44,
+      "end": 300.44,
+      "text": " And this is our selector."
+    },
+    {
+      "start": 300.44,
+      "end": 302.44,
+      "text": " I hope you understood this."
+    },
+    {
+      "start": 302.44,
+      "end": 304.44,
+      "text": " So, now I show you the page."
+    },
+    {
+      "start": 304.44,
+      "end": 305.44,
+      "text": " So, look, what is the color of it?"
+    },
+    {
+      "start": 305.44,
+      "end": 306.44,
+      "text": " Red."
+    },
+    {
+      "start": 306.44,
+      "end": 307.44,
+      "text": " Because I said that whatever is in this page."
+    },
+    {
+      "start": 307.44,
+      "end": 309.44,
+      "text": " Make the color of it red."
+    },
+    {
+      "start": 309.44,
+      "end": 311.44,
+      "text": " Okay, so if I make another div here."
+    },
+    {
+      "start": 311.44,
+      "end": 313.44,
+      "text": " And if I write in it."
+    },
+    {
+      "start": 313.44,
+      "end": 314.44,
+      "text": " I am good."
+    },
+    {
+      "start": 314.44,
+      "end": 316.44,
+      "text": " So, the color of I am good will also be red."
+    },
+    {
+      "start": 316.44,
+      "end": 317.44,
+      "text": " As you can see."
+    },
+    {
+      "start": 317.44,
+      "end": 320.44,
+      "text": " And if I put one more declaration in it."
+    },
+    {
+      "start": 320.44,
+      "end": 321.44,
+      "text": " And I write here."
+    },
+    {
+      "start": 321.44,
+      "end": 322.44,
+      "text": " Background yellow."
+    },
+    {
+      "start": 322.44,
+      "end": 323.44,
+      "text": " So, here."
+    },
+    {
+      "start": 323.44,
+      "end": 325.44,
+      "text": " Its background also became yellow."
+    },
+    {
+      "start": 325.44,
+      "end": 326.44,
+      "text": " Its background also became yellow."
+    },
+    {
+      "start": 326.44,
+      "end": 329.44,
+      "text": " Whoever matches this selector."
+    },
+    {
+      "start": 329.44,
+      "end": 331.44,
+      "text": " The background of that element will become yellow."
+    },
+    {
+      "start": 331.44,
+      "end": 332.44,
+      "text": " As you can see here."
+    },
+    {
+      "start": 332.44,
+      "end": 333.44,
+      "text": " I said div."
+    },
+    {
+      "start": 333.44,
+      "end": 335.44,
+      "text": " And here was this div."
+    },
+    {
+      "start": 335.44,
+      "end": 336.44,
+      "text": " And this was a div."
+    },
+    {
+      "start": 336.44,
+      "end": 338.44,
+      "text": " If I make a span here."
+    },
+    {
+      "start": 338.44,
+      "end": 339.44,
+      "text": " And I write here."
+    },
+    {
+      "start": 339.44,
+      "end": 340.44,
+      "text": " I am also good."
+    },
+    {
+      "start": 340.44,
+      "end": 342.44,
+      "text": " Okay, so what will happen?"
+    },
+    {
+      "start": 342.44,
+      "end": 343.44,
+      "text": " So, will this be red?"
+    },
+    {
+      "start": 343.44,
+      "end": 345.44,
+      "text": " No, its color will not be red."
+    },
+    {
+      "start": 345.44,
+      "end": 347.44,
+      "text": " Because this selector."
+    },
+    {
+      "start": 347.44,
+      "end": 349.44,
+      "text": " And these declarations."
+    },
+    {
+      "start": 349.44,
+      "end": 351.44,
+      "text": " Are not applicable on these elements."
+    },
+    {
+      "start": 351.44,
+      "end": 353.44,
+      "text": " Okay, any element."
+    },
+    {
+      "start": 353.44,
+      "end": 354.44,
+      "text": " Which is not a div."
+    },
+    {
+      "start": 354.44,
+      "end": 357.44,
+      "text": " Okay, if I put a paragraph here."
+    },
+    {
+      "start": 357.44,
+      "end": 359.44,
+      "text": " And put lorem 435 in it."
+    },
+    {
+      "start": 359.44,
+      "end": 362.44,
+      "text": " Oops, I think 435 is too much."
+    },
+    {
+      "start": 362.44,
+      "end": 363.44,
+      "text": " 43 is enough."
+    },
+    {
+      "start": 363.44,
+      "end": 365.44,
+      "text": " Okay, so here I have put a very big lorem."
+    },
+    {
+      "start": 365.44,
+      "end": 367.44,
+      "text": " Which will make our page very big."
+    },
+    {
+      "start": 367.44,
+      "end": 369.44,
+      "text": " In this, the declaration that was."
+    },
+    {
+      "start": 369.44,
+      "end": 371.44,
+      "text": " This did not apply."
+    },
+    {
+      "start": 371.44,
+      "end": 373.44,
+      "text": " It did not apply in this either."
+    },
+    {
+      "start": 373.44,
+      "end": 374.44,
+      "text": " I just said div."
+    },
+    {
+      "start": 374.44,
+      "end": 377.44,
+      "text": " That's why all these conditions in div."
+    },
+    {
+      "start": 377.44,
+      "end": 378.44,
+      "text": " It was applied."
+    },
+    {
+      "start": 378.44,
+      "end": 379.44,
+      "text": " Now I can put a comma here."
+    },
+    {
+      "start": 379.44,
+      "end": 382.44,
+      "text": " I can also select multiple elements."
+    },
+    {
+      "start": 382.44,
+      "end": 383.44,
+      "text": " I can say div and span."
+    },
+    {
+      "start": 383.44,
+      "end": 384.44,
+      "text": " Do this in both."
+    },
+    {
+      "start": 384.44,
+      "end": 385.44,
+      "text": " So div and span."
+    },
+    {
+      "start": 385.44,
+      "end": 386.44,
+      "text": " The color will be red in both."
+    },
+    {
+      "start": 386.44,
+      "end": 388.44,
+      "text": " And here the background color will be yellow."
+    },
+    {
+      "start": 388.44,
+      "end": 389.44,
+      "text": " What is div and span?"
+    },
+    {
+      "start": 389.44,
+      "end": 390.44,
+      "text": " My selectors."
+    },
+    {
+      "start": 390.44,
+      "end": 392.44,
+      "text": " So I have this in multiple selectors."
+    },
+    {
+      "start": 392.44,
+      "end": 394.44,
+      "text": " These declarations have been applied."
+    },
+    {
+      "start": 394.44,
+      "end": 395.44,
+      "text": " This is property."
+    },
+    {
+      "start": 395.44,
+      "end": 397.44,
+      "text": " Background color is a property."
+    },
+    {
+      "start": 397.44,
+      "end": 398.44,
+      "text": " Whose value is yellow."
+    },
+    {
+      "start": 398.44,
+      "end": 399.44,
+      "text": " Color is a property."
+    },
+    {
+      "start": 399.44,
+      "end": 400.44,
+      "text": " Whose value is red."
+    },
+    {
+      "start": 400.44,
+      "end": 402.44,
+      "text": " Okay, so here you can see."
+    },
+    {
+      "start": 402.44,
+      "end": 404.44,
+      "text": " Wherever there will be div."
+    },
+    {
+      "start": 404.44,
+      "end": 406.44,
+      "text": " Wherever there will be span."
+    },
+    {
+      "start": 406.44,
+      "end": 408.44,
+      "text": " This thing will be applied there."
+    },
+    {
+      "start": 408.44,
+      "end": 411.44,
+      "text": " And that's pretty much how CSS works."
+    },
+    {
+      "start": 411.44,
+      "end": 412.44,
+      "text": " That's it."
+    },
+    {
+      "start": 412.44,
+      "end": 414.44,
+      "text": " Now what will we learn in the coming videos."
+    },
+    {
+      "start": 414.44,
+      "end": 416.44,
+      "text": " This happens with this property."
+    },
+    {
+      "start": 416.44,
+      "end": 418.44,
+      "text": " And this happens with this selector."
+    },
+    {
+      "start": 418.44,
+      "end": 421.44,
+      "text": " I will be telling you about different types of selectors."
+    },
+    {
+      "start": 421.44,
+      "end": 422.44,
+      "text": " That's it."
+    },
+    {
+      "start": 422.44,
+      "end": 423.44,
+      "text": " That's about it."
+    },
+    {
+      "start": 423.44,
+      "end": 424.44,
+      "text": " It's as simple as that."
+    },
+    {
+      "start": 424.44,
+      "end": 426.44,
+      "text": " And by using these selectors."
+    },
+    {
+      "start": 426.44,
+      "end": 427.44,
+      "text": " We are a website like Amazon."
+    },
+    {
+      "start": 427.44,
+      "end": 429.44,
+      "text": " We are a website like Flipkart."
+    },
+    {
+      "start": 429.44,
+      "end": 431.44,
+      "text": " We are a website like Facebook."
+    },
+    {
+      "start": 431.44,
+      "end": 433.44,
+      "text": " And a website like Instagram."
+    },
+    {
+      "start": 433.44,
+      "end": 434.44,
+      "text": " We can make all of these."
+    },
+    {
+      "start": 434.44,
+      "end": 437.44,
+      "text": " And nowadays there are such technologies in the market."
+    },
+    {
+      "start": 437.44,
+      "end": 440.44,
+      "text": " With which you can do this type of coding."
+    },
+    {
+      "start": 440.44,
+      "end": 442.44,
+      "text": " You can also make mobile apps."
+    },
+    {
+      "start": 442.44,
+      "end": 444.44,
+      "text": " We will explore all of them."
+    },
+    {
+      "start": 444.44,
+      "end": 447.44,
+      "text": " This course is going to be of a very extensive level."
+    },
+    {
+      "start": 447.44,
+      "end": 448.44,
+      "text": " You will enjoy it too."
+    },
+    {
+      "start": 448.44,
+      "end": 450.44,
+      "text": " We will be touching so many things."
+    },
+    {
+      "start": 450.44,
+      "end": 452.44,
+      "text": " I gave you an exercise."
+    },
+    {
+      "start": 452.44,
+      "end": 454.44,
+      "text": " In video number 12."
+    },
+    {
+      "start": 454.44,
+      "end": 456.44,
+      "text": " So if you have not posted your answer."
+    },
+    {
+      "start": 456.44,
+      "end": 458.44,
+      "text": " Then post your answer as soon as possible."
+    },
+    {
+      "start": 458.44,
+      "end": 459.44,
+      "text": " Because I am going to give a shoutout."
+    },
+    {
+      "start": 459.44,
+      "end": 461.44,
+      "text": " Who will post their answer in the comment section."
+    },
+    {
+      "start": 461.44,
+      "end": 463.44,
+      "text": " So make sure you go to video 12."
+    },
+    {
+      "start": 463.44,
+      "end": 466.44,
+      "text": " And solve the exercise of pure HTML player."
+    },
+    {
+      "start": 466.44,
+      "end": 469.44,
+      "text": " Because it will be fun if there is two-way interaction."
+    },
+    {
+      "start": 469.44,
+      "end": 470.44,
+      "text": " There will be talks from both sides."
+    },
+    {
+      "start": 470.44,
+      "end": 472.44,
+      "text": " I will give you a shoutout from here."
+    },
+    {
+      "start": 472.44,
+      "end": 475.44,
+      "text": " You will enjoy it when you solve from there."
+    },
+    {
+      "start": 475.44,
+      "end": 476.44,
+      "text": " So do solve this."
+    },
+    {
+      "start": 476.44,
+      "end": 478.44,
+      "text": " Now I want to tell you about Replit."
+    },
+    {
+      "start": 478.44,
+      "end": 480.44,
+      "text": " Many people say that we have a phone."
+    },
+    {
+      "start": 480.44,
+      "end": 481.44,
+      "text": " We don't have a laptop."
+    },
+    {
+      "start": 481.44,
+      "end": 482.44,
+      "text": " Many people have problems."
+    },
+    {
+      "start": 482.44,
+      "end": 484.44,
+      "text": " So Replit is an amazing platform."
+    },
+    {
+      "start": 484.44,
+      "end": 486.44,
+      "text": " Which you can try out."
+    },
+    {
+      "start": 486.44,
+      "end": 488.44,
+      "text": " You just have to sign up here."
+    },
+    {
+      "start": 488.44,
+      "end": 492.44,
+      "text": " And you will be able to write HTML, CSS, and JavaScript."
+    },
+    {
+      "start": 492.44,
+      "end": 494.44,
+      "text": " And it works very well."
+    },
+    {
+      "start": 494.44,
+      "end": 497.44,
+      "text": " I have used it for my production grade projects."
+    },
+    {
+      "start": 497.44,
+      "end": 500.44,
+      "text": " And I have also made many videos on this channel."
+    },
+    {
+      "start": 500.44,
+      "end": 501.44,
+      "text": " On Replit."
+    },
+    {
+      "start": 501.44,
+      "end": 503.44,
+      "text": " So we did 100 days of code on Replit."
+    },
+    {
+      "start": 503.44,
+      "end": 505.44,
+      "text": " So you can use this."
+    },
+    {
+      "start": 505.44,
+      "end": 506.44,
+      "text": " If you don't have a laptop."
+    },
+    {
+      "start": 506.44,
+      "end": 507.44,
+      "text": " You do coding on the phone."
+    },
+    {
+      "start": 507.44,
+      "end": 509.44,
+      "text": " You will have a very good experience."
+    },
+    {
+      "start": 509.44,
+      "end": 511.44,
+      "text": " So you guys write in the comment section below."
+    },
+    {
+      "start": 511.44,
+      "end": 513.44,
+      "text": " That is it fun or not."
+    },
+    {
+      "start": 513.44,
+      "end": 515.44,
+      "text": " Because I want all of you to comment."
+    },
+    {
+      "start": 515.44,
+      "end": 517.44,
+      "text": " That is fun or not."
+    },
+    {
+      "start": 517.44,
+      "end": 519.44,
+      "text": " Do access this playlist."
+    },
+    {
+      "start": 519.44,
+      "end": 521.44,
+      "text": " Also access the source code."
+    },
+    {
+      "start": 521.44,
+      "end": 523.44,
+      "text": " I have updated the source code of all the videos."
+    },
+    {
+      "start": 523.44,
+      "end": 525.44,
+      "text": " And name the land of your village and uncle."
+    },
+    {
+      "start": 525.44,
+      "end": 527.44,
+      "text": " That's it for this video."
+    },
+    {
+      "start": 527.44,
+      "end": 529.44,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "start": 529.44,
+      "end": 531.44,
+      "text": " And I will see you next time."
+    },
+    {
+      "start": 531.44,
+      "end": 553.44,
+      "text": " Outro music."
+    }
+  ],
+  "full_text": "Guys, we are going to start CSS from today's video. We have progressed a lot in this course. We have finished the whole HTML. And many of you showed a lot of enthusiasm. Don't decline your interest in this video at all. Like this video and with high energy, write Sigma Batch OP in the comment section below. We have to maintain such high energy throughout the course. CSS stands for Cascading Style Sheets. And with the help of Cascading Style Sheets, we supplement HTML with some styles. HTML was never intended to create styled pages. HTML's work was to create a basic website structure. And CSS takes the responsibility of styling the page. CSS has selectors that help in selecting any element. I will tell you in this video what a selector is, how CSS is written. And in the coming videos, we are going to raise the bar like anything. We will make real-world websites. And such websites like Amazon, Flipkart, Netflix, YouTube, you will be capable of making all these websites. So, I am very excited. Let's go to the computer screen. Let's roll the intro. So, I have come to my computer screen. And as always, I will make a folder here too. And I will make a folder in the name of video 14. I am having a lot of fun in this course. Because honestly speaking, I have never made a course of this level. Now, I will tell you about CSS first. Why will you use CSS? HTML was never made to style web pages. HTML was always made to create a skeleton. There were many tags in HTML that were deprecated. Like font tag. Because HTML was responsible for creating a skeleton website. That's about it. After that, the work was to handle all CSS. Now, in this video, we will make real-world websites. And if you have not accessed the playlist, then do that too. The source code is coming here. If you go to codewithhari.com. Then you can download the HTML notes there. You will get to see additional things. So, as soon as you click on PDF notes, you will get the HTML PDF notes. These are handwritten notes written by me in my handwriting. I have written it with a lot of hard work. So, everyone must download it. And I will put a link in the description. I told you one thing here. If HTML is the body of a car, that is, the body of the car, then CSS is the car's paint, decoration, design, seats, interior, all these things. And what is JavaScript? Engine and internal logic. Anyway, we will talk about engine and internal logic later. We have completed HTML. Now we are talking about CSS. Now I will tell you some more examples. Like your human body. The human body has a skeleton. You can consider the skeleton as HTML. Skin, hair, all this is CSS. And our brain, our nerves, our neurons, all that constitutes our JavaScript. So, I hope this thing is clear to you. So, in total, HTML was never intended to style websites. CSS took this responsibility. CSS said HTML, you have enough. Now I have come. And now I will help you in styling. So, CSS took the responsibility of styling pages. So, you must download these HTML notes. Anyway, spoiler alert. CSS's notes are also very good. But listen to me first. Download it after that. I have given a spoiler. But don't download it now. I have also taken a lot of time and effort. So, look, you are going to get a lot of things. And it's fun. I have never made a course of this level. In total, this is the thing. So, if I click on shift right and open with code, then this video14 folder is opened in my VS code. Now, if I make a file index.html and hit exclamation mark and put some boilerplate code here. Like we were doing in our HTML course. Similarly, if we do, just like HTML videos. And here I will write CSS in the title. And let's say I write a div in the body. And I write in it. Hey, I am Harry and today I am in CSS mood. Okay, let's say I wrote this. And I will do a preview here. So, as soon as I click on the preview, you can see here. Hey, I am Harry and today I am in CSS mood. So, what is CSS? You can add CSS basically using style tag. There are two other ways. Which I will tell you in the coming videos. I will tell you a lot of things. Now, look, if I say here. Look, the div is. The div is. Color it red. Let's say I say this. What did I say? Color the div red. So, in this div, what is this div? This is a selector. And this is our declaration. So, selector and declaration. What is a selector? It is a div. That is, the color of all the divs of this page. Which is our key. This is our value. This is our property. This is the value of that property. Make the color red. Okay, so this is our declaration. And this is our selector. I hope you understood this. So, now I show you the page. So, look, what is the color of it? Red. Because I said that whatever is in this page. Make the color of it red. Okay, so if I make another div here. And if I write in it. I am good. So, the color of I am good will also be red. As you can see. And if I put one more declaration in it. And I write here. Background yellow. So, here. Its background also became yellow. Its background also became yellow. Whoever matches this selector. The background of that element will become yellow. As you can see here. I said div. And here was this div. And this was a div. If I make a span here. And I write here. I am also good. Okay, so what will happen? So, will this be red? No, its color will not be red. Because this selector. And these declarations. Are not applicable on these elements. Okay, any element. Which is not a div. Okay, if I put a paragraph here. And put lorem 435 in it. Oops, I think 435 is too much. 43 is enough. Okay, so here I have put a very big lorem. Which will make our page very big. In this, the declaration that was. This did not apply. It did not apply in this either. I just said div. That's why all these conditions in div. It was applied. Now I can put a comma here. I can also select multiple elements. I can say div and span. Do this in both. So div and span. The color will be red in both. And here the background color will be yellow. What is div and span? My selectors. So I have this in multiple selectors. These declarations have been applied. This is property. Background color is a property. Whose value is yellow. Color is a property. Whose value is red. Okay, so here you can see. Wherever there will be div. Wherever there will be span. This thing will be applied there. And that's pretty much how CSS works. That's it. Now what will we learn in the coming videos. This happens with this property. And this happens with this selector. I will be telling you about different types of selectors. That's it. That's about it. It's as simple as that. And by using these selectors. We are a website like Amazon. We are a website like Flipkart. We are a website like Facebook. And a website like Instagram. We can make all of these. And nowadays there are such technologies in the market. With which you can do this type of coding. You can also make mobile apps. We will explore all of them. This course is going to be of a very extensive level. You will enjoy it too. We will be touching so many things. I gave you an exercise. In video number 12. So if you have not posted your answer. Then post your answer as soon as possible. Because I am going to give a shoutout. Who will post their answer in the comment section. So make sure you go to video 12. And solve the exercise of pure HTML player. Because it will be fun if there is two-way interaction. There will be talks from both sides. I will give you a shoutout from here. You will enjoy it when you solve from there. So do solve this. Now I want to tell you about Replit. Many people say that we have a phone. We don't have a laptop. Many people have problems. So Replit is an amazing platform. Which you can try out. You just have to sign up here. And you will be able to write HTML, CSS, and JavaScript. And it works very well. I have used it for my production grade projects. And I have also made many videos on this channel. On Replit. So we did 100 days of code on Replit. So you can use this. If you don't have a laptop. You do coding on the phone. You will have a very good experience. So you guys write in the comment section below. That is it fun or not. Because I want all of you to comment. That is fun or not. Do access this playlist. Also access the source code. I have updated the source code of all the videos. And name the land of your village and uncle. That's it for this video. Thank you so much for watching this video. And I will see you next time. Outro music."
+}

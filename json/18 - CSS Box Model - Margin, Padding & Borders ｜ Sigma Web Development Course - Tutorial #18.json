@@ -1,0 +1,2170 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 4.2,
+      "text": " Guys, in today's video we are going to talk about the box model in CSS."
+    },
+    {
+      "start": 4.2,
+      "end": 10.6,
+      "text": " In any element, there is a content which is itself, then margin, then border and padding."
+    },
+    {
+      "start": 10.6,
+      "end": 15.0,
+      "text": " This border, margin and padding are the concept of box model in CSS."
+    },
+    {
+      "start": 15.0,
+      "end": 22.48,
+      "text": " In this video, we will understand all these things and see how margin, border, padding are set in CSS."
+    },
+    {
+      "start": 22.48,
+      "end": 24.0,
+      "text": " So let's go to the computer screen."
+    },
+    {
+      "start": 24.0,
+      "end": 25.48,
+      "text": " I am really very excited."
+    },
+    {
+      "start": 25.48,
+      "end": 26.6,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 30.0,
+      "end": 38.0,
+      "text": " So guys, I have come inside my computer screen."
+    },
+    {
+      "start": 38.0,
+      "end": 41.6,
+      "text": " And the first thing I will do here is show you this playlist."
+    },
+    {
+      "start": 41.6,
+      "end": 46.0,
+      "text": " And you guys don't even click on the star here and don't even click here to access."
+    },
+    {
+      "start": 46.0,
+      "end": 47.400000000000006,
+      "text": " You guys won't do that either."
+    },
+    {
+      "start": 47.400000000000006,
+      "end": 48.0,
+      "text": " Do it, man."
+    },
+    {
+      "start": 48.0,
+      "end": 50.400000000000006,
+      "text": " Click on the star here and click here to access."
+    },
+    {
+      "start": 50.400000000000006,
+      "end": 52.2,
+      "text": " And I have also put the source code for you guys."
+    },
+    {
+      "start": 52.2,
+      "end": 53.0,
+      "text": " Access it too."
+    },
+    {
+      "start": 53.0,
+      "end": 54.400000000000006,
+      "text": " I want you to enjoy it too."
+    },
+    {
+      "start": 54.400000000000006,
+      "end": 57.0,
+      "text": " Okay, so what do you guys do while enjoying it?"
+    },
+    {
+      "start": 57.0,
+      "end": 62.0,
+      "text": " The way I have made this folder here and what I will do by right-clicking shift, I will open it with code."
+    },
+    {
+      "start": 62.0,
+      "end": 65.2,
+      "text": " As you can see, and this will open in my VS code."
+    },
+    {
+      "start": 65.2,
+      "end": 70.4,
+      "text": " If your open with code option is not coming, which many people tell me that our open with code option is not coming."
+    },
+    {
+      "start": 70.4,
+      "end": 73.0,
+      "text": " So I have a suggestion for you guys."
+    },
+    {
+      "start": 73.0,
+      "end": 74.4,
+      "text": " What do you do?"
+    },
+    {
+      "start": 74.4,
+      "end": 80.4,
+      "text": " To install VS code again, run its setup again and see which options I have checked."
+    },
+    {
+      "start": 80.4,
+      "end": 85.4,
+      "text": " Now I will come in the video and here I will make a file by making an index.html file and keep a boilerplate template."
+    },
+    {
+      "start": 85.4,
+      "end": 87.4,
+      "text": " Here I will write CSS box model."
+    },
+    {
+      "start": 87.4,
+      "end": 90.4,
+      "text": " After writing the CSS box model, I will make a style tag here."
+    },
+    {
+      "start": 90.4,
+      "end": 92.4,
+      "text": " With the help of which I will make you guys."
+    },
+    {
+      "start": 92.4,
+      "end": 94.4,
+      "text": " Oops, how did I make a style tag?"
+    },
+    {
+      "start": 96.4,
+      "end": 98.4,
+      "text": " Is it too fast?"
+    },
+    {
+      "start": 98.4,
+      "end": 99.4,
+      "text": " No, it's not fast."
+    },
+    {
+      "start": 99.4,
+      "end": 100.4,
+      "text": " Okay, it will work."
+    },
+    {
+      "start": 100.4,
+      "end": 102.4,
+      "text": " So what will I do while making a style tag here?"
+    },
+    {
+      "start": 102.4,
+      "end": 107.4,
+      "text": " I will put styles here and tell you how the box model works in CSS."
+    },
+    {
+      "start": 107.4,
+      "end": 109.4,
+      "text": " So first of all, let's understand the concept of box model in CSS."
+    },
+    {
+      "start": 109.4,
+      "end": 112.4,
+      "text": " What is the concept of box model in CSS?"
+    },
+    {
+      "start": 112.4,
+      "end": 115.4,
+      "text": " Look, everything in CSS is a box."
+    },
+    {
+      "start": 115.4,
+      "end": 118.4,
+      "text": " Whatever elements we have made with HTML, they are all a box."
+    },
+    {
+      "start": 118.4,
+      "end": 125.4,
+      "text": " Whether we make a container, whether we make a div, whether we make a span, they are all a box in our CSS."
+    },
+    {
+      "start": 125.4,
+      "end": 129.4,
+      "text": " And there are some things in that box that I want to show you here."
+    },
+    {
+      "start": 129.4,
+      "end": 135.4,
+      "text": " So if you can see on the computer screen, you will see that here I have explained the concept of CSS box model."
+    },
+    {
+      "start": 135.4,
+      "end": 143.4,
+      "text": " CSS box model means that there is padding outside your content, there is a border outside it, and there is a margin outside it."
+    },
+    {
+      "start": 143.4,
+      "end": 145.4,
+      "text": " So you should know this concept."
+    },
+    {
+      "start": 145.4,
+      "end": 149.4,
+      "text": " One more thing I want to tell you is that, let's say I made a div.box here."
+    },
+    {
+      "start": 149.4,
+      "end": 152.4,
+      "text": " I made a box here, I will write I am a box."
+    },
+    {
+      "start": 152.4,
+      "end": 156.4,
+      "text": " And if I show you its preview, then it has become a box called I am a box."
+    },
+    {
+      "start": 156.4,
+      "end": 163.4,
+      "text": " There is already some margin and padding outside this box, which you will know when I put a background on it."
+    },
+    {
+      "start": 163.4,
+      "end": 171.4,
+      "text": " So what I will do is I will write dot box here, which means that I selected the class selector box and I will say background color is let's say aqua."
+    },
+    {
+      "start": 171.4,
+      "end": 174.4,
+      "text": " So the background color of this box will be aqua."
+    },
+    {
+      "start": 174.4,
+      "end": 177.4,
+      "text": " We can do the format document by doing it rightly, so that we will get good formatting."
+    },
+    {
+      "start": 177.4,
+      "end": 181.4,
+      "text": " Now you see here there is some margin padding already in it."
+    },
+    {
+      "start": 181.4,
+      "end": 187.4,
+      "text": " What I will do is using a universal selector, it happens that our browser plays a little smart from its side."
+    },
+    {
+      "start": 187.4,
+      "end": 192.4,
+      "text": " It says that this developer does not have a brain, so I will put my brain."
+    },
+    {
+      "start": 192.4,
+      "end": 196.4,
+      "text": " So it adds margin padding to its own mind, adds many more styles."
+    },
+    {
+      "start": 196.4,
+      "end": 200.4,
+      "text": " And that's why we sometimes need to reset CSS."
+    },
+    {
+      "start": 200.4,
+      "end": 206.4,
+      "text": " So I wrote m-0 here, sorry m colon 0, so margin 0."
+    },
+    {
+      "start": 206.4,
+      "end": 209.4,
+      "text": " If you write p colon 0, then padding 0, these were shortcuts."
+    },
+    {
+      "start": 209.4,
+      "end": 214.4,
+      "text": " And what will happen by doing this, it will stick to the top, like spacing was coming here, it is not coming now."
+    },
+    {
+      "start": 214.4,
+      "end": 218.4,
+      "text": " So I wrote I am a box, so let's do one thing, let's write I am a box."
+    },
+    {
+      "start": 218.4,
+      "end": 222.4,
+      "text": " And here I have written div.box and here I can add multiple classes,"
+    },
+    {
+      "start": 222.4,
+      "end": 230.4,
+      "text": " by doing box1 and box2, so I have made a box, a box1, and in this I have made a box and a box2."
+    },
+    {
+      "start": 230.4,
+      "end": 235.4,
+      "text": " So whatever I will select the box and put the properties, it will also apply to this element and it will also apply to this."
+    },
+    {
+      "start": 235.4,
+      "end": 239.4,
+      "text": " Because look, we can give multiple classes to one element, I told you before."
+    },
+    {
+      "start": 239.4,
+      "end": 244.4,
+      "text": " Multiple classes can be given to one element, and here you can see I have given it a box and given it a box1."
+    },
+    {
+      "start": 245.4,
+      "end": 251.4,
+      "text": " And I will simply write here I am another box, this is our box2, this was box1, this is our box2."
+    },
+    {
+      "start": 251.4,
+      "end": 256.4,
+      "text": " Now what I will do inside box2, I will say dot box2 and dot box1."
+    },
+    {
+      "start": 256.4,
+      "end": 261.4,
+      "text": " Now understand what I did here, look, I will write the property that I want to give to both the boxes."
+    },
+    {
+      "start": 261.4,
+      "end": 265.4,
+      "text": " Or suppose I have ten boxes like this, then I would like to give it in the tenth of ten."
+    },
+    {
+      "start": 265.4,
+      "end": 267.4,
+      "text": " I will write that as dot box."
+    },
+    {
+      "start": 267.4,
+      "end": 273.4,
+      "text": " And some properties will be such that I would like to give individually in box1 and box2."
+    },
+    {
+      "start": 273.4,
+      "end": 277.4,
+      "text": " So what I will do is I will give box1 class to this and box2 class to this."
+    },
+    {
+      "start": 277.4,
+      "end": 281.4,
+      "text": " And if any element has to give more than one class, then it is given by putting space."
+    },
+    {
+      "start": 281.4,
+      "end": 283.4,
+      "text": " Can we give more than one ID to any element?"
+    },
+    {
+      "start": 283.4,
+      "end": 285.4,
+      "text": " Tell me in the comment section below, let me see how much understanding you have got."
+    },
+    {
+      "start": 285.4,
+      "end": 287.4,
+      "text": " Make two-way interaction and tell me in the comment section below."
+    },
+    {
+      "start": 287.4,
+      "end": 290.4,
+      "text": " Can we put more than one ID in one element?"
+    },
+    {
+      "start": 290.4,
+      "end": 292.4,
+      "text": " By giving spaces, tell me below in the comment section."
+    },
+    {
+      "start": 292.4,
+      "end": 295.4,
+      "text": " Classes can be put by giving spaces, I confirm this and tell you."
+    },
+    {
+      "start": 295.4,
+      "end": 297.4,
+      "text": " Everyone should have a comment, I don't know."
+    },
+    {
+      "start": 297.4,
+      "end": 299.4,
+      "text": " Now here you see I wrote dot box1."
+    },
+    {
+      "start": 299.4,
+      "end": 302.4,
+      "text": " So what can I do, suppose I made the color yellow in this."
+    },
+    {
+      "start": 302.4,
+      "end": 304.4,
+      "text": " I made the color yellow."
+    },
+    {
+      "start": 304.4,
+      "end": 306.4,
+      "text": " What will happen by making the color yellow?"
+    },
+    {
+      "start": 306.4,
+      "end": 308.4,
+      "text": " By making the color yellow, I will make its color red."
+    },
+    {
+      "start": 308.4,
+      "end": 311.4,
+      "text": " The font color will be yellow and the font color will be red here."
+    },
+    {
+      "start": 311.4,
+      "end": 315.4,
+      "text": " I will show you, see here the font color has become yellow and the font color has become red here."
+    },
+    {
+      "start": 315.4,
+      "end": 317.4,
+      "text": " Now what does the box model say?"
+    },
+    {
+      "start": 317.4,
+      "end": 319.4,
+      "text": " The box model says that the content of your CSS will be here,"
+    },
+    {
+      "start": 319.4,
+      "end": 323.4,
+      "text": " Outside it there will be padding, outside it there will be border and outside it there will be margin."
+    },
+    {
+      "start": 323.4,
+      "end": 328.4,
+      "text": " And the total height or width of any element will be added to all this."
+    },
+    {
+      "start": 328.4,
+      "end": 330.4,
+      "text": " This much space will be covered by the element."
+    },
+    {
+      "start": 330.4,
+      "end": 332.4,
+      "text": " Total height and width, I did not say height and width, remember."
+    },
+    {
+      "start": 332.4,
+      "end": 334.4,
+      "text": " Total height means that whatever space it will cover."
+    },
+    {
+      "start": 334.4,
+      "end": 336.4,
+      "text": " So this thing should be told to you."
+    },
+    {
+      "start": 336.4,
+      "end": 339.4,
+      "text": " In CSS box model, we have seen only this much."
+    },
+    {
+      "start": 339.4,
+      "end": 341.4,
+      "text": " So I have put different classes here."
+    },
+    {
+      "start": 341.4,
+      "end": 346.4,
+      "text": " Now what will I do, I will say that inside box1, I will give a little padding."
+    },
+    {
+      "start": 346.4,
+      "end": 349.4,
+      "text": " And I want to give 10 pixel padding."
+    },
+    {
+      "start": 349.4,
+      "end": 353.4,
+      "text": " So if I give 10 pixel padding, then 10 pixel padding will come from all sides."
+    },
+    {
+      "start": 353.4,
+      "end": 356.4,
+      "text": " And to see this, you can inspect right click."
+    },
+    {
+      "start": 356.4,
+      "end": 358.4,
+      "text": " So watch this carefully."
+    },
+    {
+      "start": 358.4,
+      "end": 362.4,
+      "text": " You see here that I inspected by right clicking."
+    },
+    {
+      "start": 362.4,
+      "end": 364.4,
+      "text": " So I hope you can see below."
+    },
+    {
+      "start": 364.4,
+      "end": 366.4,
+      "text": " I have removed my mask for a while."
+    },
+    {
+      "start": 366.4,
+      "end": 368.4,
+      "text": " I hope you can see here."
+    },
+    {
+      "start": 368.4,
+      "end": 370.4,
+      "text": " Box and box1."
+    },
+    {
+      "start": 370.4,
+      "end": 372.4,
+      "text": " So here you can see box and box1."
+    },
+    {
+      "start": 372.4,
+      "end": 375.4,
+      "text": " If I hover over box1, then only this element is selected."
+    },
+    {
+      "start": 375.4,
+      "end": 378.4,
+      "text": " Look up, look up, look up, look up, look here."
+    },
+    {
+      "start": 378.4,
+      "end": 380.4,
+      "text": " Look here, it is selected."
+    },
+    {
+      "start": 380.4,
+      "end": 382.4,
+      "text": " If I hover over it, then only box2 is selected."
+    },
+    {
+      "start": 382.4,
+      "end": 384.4,
+      "text": " So by clicking on box1, this element is selected."
+    },
+    {
+      "start": 384.4,
+      "end": 386.4,
+      "text": " I can come here."
+    },
+    {
+      "start": 386.4,
+      "end": 388.4,
+      "text": " I removed it like this."
+    },
+    {
+      "start": 388.4,
+      "end": 390.4,
+      "text": " Now I can come here and see everything about it."
+    },
+    {
+      "start": 390.4,
+      "end": 392.4,
+      "text": " Color yellow, I can change this color temporarily."
+    },
+    {
+      "start": 392.4,
+      "end": 394.4,
+      "text": " I will only change it temporarily."
+    },
+    {
+      "start": 394.4,
+      "end": 396.4,
+      "text": " Because its source code is written here."
+    },
+    {
+      "start": 396.4,
+      "end": 398.4,
+      "text": " So whatever I change here will be permanent."
+    },
+    {
+      "start": 398.4,
+      "end": 400.4,
+      "text": " Whatever I change here will be temporary."
+    },
+    {
+      "start": 400.4,
+      "end": 402.4,
+      "text": " So now I will not do it as I am telling you."
+    },
+    {
+      "start": 402.4,
+      "end": 404.4,
+      "text": " I can do temporary changes and preview."
+    },
+    {
+      "start": 404.4,
+      "end": 408.4,
+      "text": " How will it look if my box's color is white."
+    },
+    {
+      "start": 408.4,
+      "end": 410.4,
+      "text": " If I reload it, then it is fine again."
+    },
+    {
+      "start": 410.4,
+      "end": 412.4,
+      "text": " And by selecting this box, I will come here again on computed."
+    },
+    {
+      "start": 412.4,
+      "end": 414.4,
+      "text": " Now as soon as I come on computed, I can see a box."
+    },
+    {
+      "start": 414.4,
+      "end": 418.4,
+      "text": " And this box is exactly the same box that I have shown on codewithhari.com."
+    },
+    {
+      "start": 418.4,
+      "end": 420.4,
+      "text": " So from this kind of box, you will know that"
+    },
+    {
+      "start": 420.4,
+      "end": 426.4,
+      "text": " How much is the width and height of this particular element, i.e. box1."
+    },
+    {
+      "start": 426.4,
+      "end": 428.4,
+      "text": " After this, how much padding is there in it."
+    },
+    {
+      "start": 428.4,
+      "end": 430.4,
+      "text": " I have given padding of 10 from all four sides."
+    },
+    {
+      "start": 430.4,
+      "end": 432.4,
+      "text": " There is no border."
+    },
+    {
+      "start": 432.4,
+      "end": 434.4,
+      "text": " There is no margin."
+    },
+    {
+      "start": 434.4,
+      "end": 436.4,
+      "text": " So in this way, we have given all these things in this element."
+    },
+    {
+      "start": 436.4,
+      "end": 438.4,
+      "text": " Let's put a border in it."
+    },
+    {
+      "start": 438.4,
+      "end": 440.4,
+      "text": " So far I have put padding of 10."
+    },
+    {
+      "start": 440.4,
+      "end": 442.4,
+      "text": " I am doing it in box1."
+    },
+    {
+      "start": 442.4,
+      "end": 444.4,
+      "text": " Remember that I am only working in box1."
+    },
+    {
+      "start": 444.4,
+      "end": 446.4,
+      "text": " Coming back a little bit."
+    },
+    {
+      "start": 446.4,
+      "end": 448.4,
+      "text": " Now what I will do here."
+    },
+    {
+      "start": 448.4,
+      "end": 450.4,
+      "text": " I will put a margin."
+    },
+    {
+      "start": 450.4,
+      "end": 452.4,
+      "text": " I will put a margin of 5 pixels."
+    },
+    {
+      "start": 452.4,
+      "end": 454.4,
+      "text": " And as soon as I put a margin of 5 pixels."
+    },
+    {
+      "start": 454.4,
+      "end": 456.4,
+      "text": " What will happen is that it is outside the element."
+    },
+    {
+      "start": 456.4,
+      "end": 458.4,
+      "text": " So the background of the element is not retained."
+    },
+    {
+      "start": 458.4,
+      "end": 460.4,
+      "text": " What does this mean?"
+    },
+    {
+      "start": 460.4,
+      "end": 462.4,
+      "text": " It means that"
+    },
+    {
+      "start": 462.4,
+      "end": 464.4,
+      "text": " Now suppose I put a pink color on you."
+    },
+    {
+      "start": 464.4,
+      "end": 466.4,
+      "text": " Suppose I put pink color on you."
+    },
+    {
+      "start": 466.4,
+      "end": 468.4,
+      "text": " So you will be pink."
+    },
+    {
+      "start": 468.4,
+      "end": 470.4,
+      "text": " But if I throw pink color all around you."
+    },
+    {
+      "start": 470.4,
+      "end": 472.4,
+      "text": " It will not be on you."
+    },
+    {
+      "start": 472.4,
+      "end": 474.4,
+      "text": " So this was a very strange example."
+    },
+    {
+      "start": 474.4,
+      "end": 476.4,
+      "text": " But I will tell you that padding is outside the content."
+    },
+    {
+      "start": 476.4,
+      "end": 478.4,
+      "text": " So if I have given padding."
+    },
+    {
+      "start": 478.4,
+      "end": 480.4,
+      "text": " So the background color comes in the padding area."
+    },
+    {
+      "start": 480.4,
+      "end": 482.4,
+      "text": " Because padding is inside the content."
+    },
+    {
+      "start": 482.4,
+      "end": 484.4,
+      "text": " And margin is outside the content."
+    },
+    {
+      "start": 484.4,
+      "end": 486.4,
+      "text": " Which is outside your element."
+    },
+    {
+      "start": 486.4,
+      "end": 488.4,
+      "text": " Content is inside the element."
+    },
+    {
+      "start": 488.4,
+      "end": 490.4,
+      "text": " See this is the whole element."
+    },
+    {
+      "start": 490.4,
+      "end": 492.4,
+      "text": " The content of the element is this."
+    },
+    {
+      "start": 492.4,
+      "end": 494.4,
+      "text": " So the background color will be in the padding area."
+    },
+    {
+      "start": 494.4,
+      "end": 496.4,
+      "text": " It will not be in the margin area."
+    },
+    {
+      "start": 496.4,
+      "end": 498.4,
+      "text": " You have to keep this in mind."
+    },
+    {
+      "start": 498.4,
+      "end": 500.4,
+      "text": " So here I have given margin."
+    },
+    {
+      "start": 500.4,
+      "end": 502.4,
+      "text": " So you see the margin of 5 pixels."
+    },
+    {
+      "start": 502.4,
+      "end": 504.4,
+      "text": " Now I will tell you how to add a border."
+    },
+    {
+      "start": 504.4,
+      "end": 506.4,
+      "text": " If I write here border."
+    },
+    {
+      "start": 506.4,
+      "end": 508.4,
+      "text": " I will tell you about the border later."
+    },
+    {
+      "start": 508.4,
+      "end": 510.4,
+      "text": " But for now, you understand that if I write like this."
+    },
+    {
+      "start": 510.4,
+      "end": 512.4,
+      "text": " Border 2 pixels solid blue."
+    },
+    {
+      "start": 512.4,
+      "end": 514.4,
+      "text": " So the border of 2 pixels came here."
+    },
+    {
+      "start": 514.4,
+      "end": 516.4,
+      "text": " And here you see that I have given a border of 2 pixels."
+    },
+    {
+      "start": 516.4,
+      "end": 518.4,
+      "text": " You can see that the border has come here."
+    },
+    {
+      "start": 518.4,
+      "end": 520.4,
+      "text": " So this border is visible to you."
+    },
+    {
+      "start": 520.4,
+      "end": 522.4,
+      "text": " And you can see here."
+    },
+    {
+      "start": 522.4,
+      "end": 524.4,
+      "text": " This is my content."
+    },
+    {
+      "start": 524.4,
+      "end": 526.4,
+      "text": " And this is the border."
+    },
+    {
+      "start": 526.4,
+      "end": 528.4,
+      "text": " So what happens here is that there is a DPI factor in our display."
+    },
+    {
+      "start": 528.4,
+      "end": 530.4,
+      "text": " Because of which the actual border will be visible to you."
+    },
+    {
+      "start": 530.4,
+      "end": 532.4,
+      "text": " But this is pretty much."
+    },
+    {
+      "start": 532.4,
+      "end": 534.4,
+      "text": " How you can see the margin, border and padding."
+    },
+    {
+      "start": 534.4,
+      "end": 536.4,
+      "text": " In real time of your element."
+    },
+    {
+      "start": 536.4,
+      "end": 538.4,
+      "text": " So I hope you understood this thing."
+    },
+    {
+      "start": 538.4,
+      "end": 540.4,
+      "text": " Now I tell you here."
+    },
+    {
+      "start": 540.4,
+      "end": 544.4,
+      "text": " How do you calculate the width of the element."
+    },
+    {
+      "start": 544.4,
+      "end": 546.4,
+      "text": " Now assume that I have given the width of this."
+    },
+    {
+      "start": 546.4,
+      "end": 548.4,
+      "text": " Let's say."
+    },
+    {
+      "start": 548.4,
+      "end": 550.4,
+      "text": " Or I give the height of this."
+    },
+    {
+      "start": 550.4,
+      "end": 552.4,
+      "text": " Let's say 200 pixels of this element."
+    },
+    {
+      "start": 552.4,
+      "end": 554.4,
+      "text": " So I gave the height of this to 200 pixels."
+    },
+    {
+      "start": 554.4,
+      "end": 556.4,
+      "text": " And its height is 200 pixels."
+    },
+    {
+      "start": 556.4,
+      "end": 558.4,
+      "text": " Now I will inspect you and show you one thing."
+    },
+    {
+      "start": 558.4,
+      "end": 560.4,
+      "text": " And I take you to the computed values here."
+    },
+    {
+      "start": 560.4,
+      "end": 562.4,
+      "text": " So see its height is 200 pixels."
+    },
+    {
+      "start": 562.4,
+      "end": 564.4,
+      "text": " And you see as soon as I put the arrow on the content."
+    },
+    {
+      "start": 564.4,
+      "end": 566.4,
+      "text": " So this is showing the content."
+    },
+    {
+      "start": 566.4,
+      "end": 568.4,
+      "text": " Padding is showing padding."
+    },
+    {
+      "start": 568.4,
+      "end": 570.4,
+      "text": " Border is showing border."
+    },
+    {
+      "start": 570.4,
+      "end": 572.4,
+      "text": " If you put it on the margin, then the margin is showing."
+    },
+    {
+      "start": 572.4,
+      "end": 574.4,
+      "text": " Now here you see that the element."
+    },
+    {
+      "start": 574.4,
+      "end": 576.4,
+      "text": " Its actual height is 200 pixels."
+    },
+    {
+      "start": 576.4,
+      "end": 578.4,
+      "text": " Then 10 will be added to it."
+    },
+    {
+      "start": 578.4,
+      "end": 580.4,
+      "text": " And 10 will be added from below."
+    },
+    {
+      "start": 580.4,
+      "end": 582.4,
+      "text": " And 10 will be added from below."
+    },
+    {
+      "start": 582.4,
+      "end": 584.4,
+      "text": " Then the border will be added."
+    },
+    {
+      "start": 584.4,
+      "end": 586.4,
+      "text": " Then the margin will be added."
+    },
+    {
+      "start": 586.4,
+      "end": 588.4,
+      "text": " So as soon as I add all these things."
+    },
+    {
+      "start": 588.4,
+      "end": 590.4,
+      "text": " So all this space will come out here."
+    },
+    {
+      "start": 590.4,
+      "end": 592.4,
+      "text": " But how much is the height of a particular element."
+    },
+    {
+      "start": 592.4,
+      "end": 594.4,
+      "text": " Or how much is the width."
+    },
+    {
+      "start": 594.4,
+      "end": 596.4,
+      "text": " So the total width and total height is taken out from this formula."
+    },
+    {
+      "start": 596.4,
+      "end": 598.4,
+      "text": " What we do is."
+    },
+    {
+      "start": 598.4,
+      "end": 600.4,
+      "text": " We will add both left and right padding."
+    },
+    {
+      "start": 600.4,
+      "end": 602.4,
+      "text": " Both left and right border."
+    },
+    {
+      "start": 602.4,
+      "end": 604.4,
+      "text": " And both left and right margin."
+    },
+    {
+      "start": 604.4,
+      "end": 606.4,
+      "text": " This is the total width."
+    },
+    {
+      "start": 606.4,
+      "end": 608.4,
+      "text": " I hope you understand this thing."
+    },
+    {
+      "start": 608.4,
+      "end": 610.4,
+      "text": " And if I just talk about the element."
+    },
+    {
+      "start": 610.4,
+      "end": 612.4,
+      "text": " How much space is surrounding the border."
+    },
+    {
+      "start": 612.4,
+      "end": 614.4,
+      "text": " So you will add this whole thing."
+    },
+    {
+      "start": 614.4,
+      "end": 616.4,
+      "text": " But now I want to tell you one thing."
+    },
+    {
+      "start": 616.4,
+      "end": 618.4,
+      "text": " That if I put a CSS property here."
+    },
+    {
+      "start": 618.4,
+      "end": 620.4,
+      "text": " Which I can directly put from here."
+    },
+    {
+      "start": 620.4,
+      "end": 622.4,
+      "text": " I can add it here in styles."
+    },
+    {
+      "start": 622.4,
+      "end": 624.4,
+      "text": " I will show you this too."
+    },
+    {
+      "start": 624.4,
+      "end": 626.4,
+      "text": " If I make the background red."
+    },
+    {
+      "start": 626.4,
+      "end": 628.4,
+      "text": " Then its background will be red temporarily."
+    },
+    {
+      "start": 628.4,
+      "end": 630.4,
+      "text": " But I will put it here now."
+    },
+    {
+      "start": 630.4,
+      "end": 632.4,
+      "text": " What I will do here."
+    },
+    {
+      "start": 632.4,
+      "end": 634.4,
+      "text": " I will write box sizing here."
+    },
+    {
+      "start": 634.4,
+      "end": 636.4,
+      "text": " And I will write border box here."
+    },
+    {
+      "start": 636.4,
+      "end": 638.4,
+      "text": " When I will write box sizing here."
+    },
+    {
+      "start": 638.4,
+      "end": 640.4,
+      "text": " You will see here."
+    },
+    {
+      "start": 640.4,
+      "end": 642.4,
+      "text": " Its actual height is 176."
+    },
+    {
+      "start": 642.4,
+      "end": 644.4,
+      "text": " 176.8 is because."
+    },
+    {
+      "start": 644.4,
+      "end": 646.4,
+      "text": " 176.8 plus 20 is 196.8."
+    },
+    {
+      "start": 646.4,
+      "end": 648.4,
+      "text": " And after that."
+    },
+    {
+      "start": 648.4,
+      "end": 650.4,
+      "text": " The border will be added."
+    },
+    {
+      "start": 650.4,
+      "end": 652.4,
+      "text": " And the total will be 200."
+    },
+    {
+      "start": 652.4,
+      "end": 654.4,
+      "text": " We don't include margin here."
+    },
+    {
+      "start": 654.4,
+      "end": 656.4,
+      "text": " Because margin is outside."
+    },
+    {
+      "start": 656.4,
+      "end": 658.4,
+      "text": " Margin is not included."
+    },
+    {
+      "start": 658.4,
+      "end": 660.4,
+      "text": " Whenever we set a height."
+    },
+    {
+      "start": 660.4,
+      "end": 662.4,
+      "text": " And here we give box sizing property."
+    },
+    {
+      "start": 662.4,
+      "end": 664.4,
+      "text": " Try to understand."
+    },
+    {
+      "start": 664.4,
+      "end": 666.4,
+      "text": " When I say."
+    },
+    {
+      "start": 666.4,
+      "end": 668.4,
+      "text": " Its height is 200."
+    },
+    {
+      "start": 668.4,
+      "end": 670.4,
+      "text": " Or width is 200."
+    },
+    {
+      "start": 670.4,
+      "end": 672.4,
+      "text": " So with width 200."
+    },
+    {
+      "start": 672.4,
+      "end": 674.4,
+      "text": " If I don't put this."
+    },
+    {
+      "start": 674.4,
+      "end": 676.4,
+      "text": " If I don't put box sizing border box."
+    },
+    {
+      "start": 676.4,
+      "end": 678.4,
+      "text": " Then what will happen."
+    },
+    {
+      "start": 678.4,
+      "end": 680.4,
+      "text": " Then the actual content."
+    },
+    {
+      "start": 680.4,
+      "end": 682.4,
+      "text": " Will be of its height."
+    },
+    {
+      "start": 682.4,
+      "end": 684.4,
+      "text": " Or if I talk about width."
+    },
+    {
+      "start": 684.4,
+      "end": 686.4,
+      "text": " Then it will be 200."
+    },
+    {
+      "start": 686.4,
+      "end": 688.4,
+      "text": " 200 will be the height of its content."
+    },
+    {
+      "start": 688.4,
+      "end": 690.4,
+      "text": " Then if you talk about the total space."
+    },
+    {
+      "start": 690.4,
+      "end": 692.4,
+      "text": " Then it will be added."
+    },
+    {
+      "start": 692.4,
+      "end": 694.4,
+      "text": " Padding will be added."
+    },
+    {
+      "start": 694.4,
+      "end": 696.4,
+      "text": " Then border will be added."
+    },
+    {
+      "start": 696.4,
+      "end": 698.4,
+      "text": " But if I say box sizing border box."
+    },
+    {
+      "start": 698.4,
+      "end": 700.4,
+      "text": " So basically I am saying."
+    },
+    {
+      "start": 700.4,
+      "end": 702.4,
+      "text": " The 200 height I have told."
+    },
+    {
+      "start": 702.4,
+      "end": 704.4,
+      "text": " This is by including border and padding."
+    },
+    {
+      "start": 704.4,
+      "end": 706.4,
+      "text": " But margin is not included."
+    },
+    {
+      "start": 706.4,
+      "end": 708.4,
+      "text": " I am telling 200 by including border and padding."
+    },
+    {
+      "start": 708.4,
+      "end": 710.4,
+      "text": " Box sizing border box."
+    },
+    {
+      "start": 710.4,
+      "end": 712.4,
+      "text": " Where I have done."
+    },
+    {
+      "start": 712.4,
+      "end": 714.4,
+      "text": " It means that the height of my element."
+    },
+    {
+      "start": 714.4,
+      "end": 716.4,
+      "text": " The height I have written here."
+    },
+    {
+      "start": 716.4,
+      "end": 718.4,
+      "text": " This height is my."
+    },
+    {
+      "start": 718.4,
+      "end": 720.4,
+      "text": " Border and padding."
+    },
+    {
+      "start": 720.4,
+      "end": 722.4,
+      "text": " I have written it by combining."
+    },
+    {
+      "start": 722.4,
+      "end": 724.4,
+      "text": " Content plus border plus padding."
+    },
+    {
+      "start": 724.4,
+      "end": 726.4,
+      "text": " Should be 200."
+    },
+    {
+      "start": 726.4,
+      "end": 728.4,
+      "text": " When I am saying box sizing border box."
+    },
+    {
+      "start": 728.4,
+      "end": 730.4,
+      "text": " So everyone tell me in the comment."
+    },
+    {
+      "start": 730.4,
+      "end": 732.4,
+      "text": " If we have written box sizing border box."
+    },
+    {
+      "start": 732.4,
+      "end": 734.4,
+      "text": " Then what am I saying."
+    },
+    {
+      "start": 734.4,
+      "end": 736.4,
+      "text": " I am saying to csh."
+    },
+    {
+      "start": 736.4,
+      "end": 738.4,
+      "text": " The height I am giving you."
+    },
+    {
+      "start": 738.4,
+      "end": 740.4,
+      "text": " This height I am giving."
+    },
+    {
+      "start": 740.4,
+      "end": 742.4,
+      "text": " By combining padding and border."
+    },
+    {
+      "start": 742.4,
+      "end": 744.4,
+      "text": " Content plus border plus padding."
+    },
+    {
+      "start": 744.4,
+      "end": 746.4,
+      "text": " That is 200."
+    },
+    {
+      "start": 746.4,
+      "end": 748.4,
+      "text": " This is the meaning of my height."
+    },
+    {
+      "start": 748.4,
+      "end": 750.4,
+      "text": " So this is how box sizing border box."
+    },
+    {
+      "start": 750.4,
+      "end": 752.4,
+      "text": " Changes the definition of height."
+    },
+    {
+      "start": 752.4,
+      "end": 754.4,
+      "text": " What is the definition of height?"
+    },
+    {
+      "start": 754.4,
+      "end": 756.4,
+      "text": " The definition of height is."
+    },
+    {
+      "start": 756.4,
+      "end": 758.4,
+      "text": " Padding will not be included in this."
+    },
+    {
+      "start": 758.4,
+      "end": 760.4,
+      "text": " This will be the height of this element."
+    },
+    {
+      "start": 760.4,
+      "end": 762.4,
+      "text": " As you can see here."
+    },
+    {
+      "start": 762.4,
+      "end": 764.4,
+      "text": " Now this is 176."
+    },
+    {
+      "start": 764.4,
+      "end": 766.4,
+      "text": " I can remove it from here."
+    },
+    {
+      "start": 766.4,
+      "end": 768.4,
+      "text": " I can remove it from here also."
+    },
+    {
+      "start": 768.4,
+      "end": 770.4,
+      "text": " If I uncheck the box sizing border box."
+    },
+    {
+      "start": 770.4,
+      "end": 772.4,
+      "text": " Then it will be 200."
+    },
+    {
+      "start": 772.4,
+      "end": 774.4,
+      "text": " Then I added this."
+    },
+    {
+      "start": 774.4,
+      "end": 776.4,
+      "text": " After combining both."
+    },
+    {
+      "start": 776.4,
+      "end": 778.4,
+      "text": " 200 plus 20 plus borders."
+    },
+    {
+      "start": 778.4,
+      "end": 780.4,
+      "text": " All the calculated."
+    },
+    {
+      "start": 780.4,
+      "end": 782.4,
+      "text": " All of them are sum."
+    },
+    {
+      "start": 782.4,
+      "end": 784.4,
+      "text": " But here I want to tell you one thing."
+    },
+    {
+      "start": 784.4,
+      "end": 786.4,
+      "text": " If I said box sizing border box."
+    },
+    {
+      "start": 786.4,
+      "end": 788.4,
+      "text": " What happens."
+    },
+    {
+      "start": 788.4,
+      "end": 790.4,
+      "text": " As soon as I write box sizing border box."
+    },
+    {
+      "start": 790.4,
+      "end": 792.4,
+      "text": " Here its height."
+    },
+    {
+      "start": 792.4,
+      "end": 794.4,
+      "text": " Will be less than 200."
+    },
+    {
+      "start": 794.4,
+      "end": 796.4,
+      "text": " And it will be adjusted in this way."
+    },
+    {
+      "start": 796.4,
+      "end": 798.4,
+      "text": " That padding and border will be 200."
+    },
+    {
+      "start": 798.4,
+      "end": 800.4,
+      "text": " I hope that makes a lot of sense."
+    },
+    {
+      "start": 800.4,
+      "end": 802.4,
+      "text": " I hope I explained to you."
+    },
+    {
+      "start": 802.4,
+      "end": 804.4,
+      "text": " This was a very important concept."
+    },
+    {
+      "start": 804.4,
+      "end": 806.4,
+      "text": " I wanted to tell you."
+    },
+    {
+      "start": 806.4,
+      "end": 808.4,
+      "text": " And now I am going to tell you."
+    },
+    {
+      "start": 808.4,
+      "end": 810.4,
+      "text": " You will enjoy it."
+    },
+    {
+      "start": 810.4,
+      "end": 812.4,
+      "text": " Because in that I will tell you."
+    },
+    {
+      "start": 812.4,
+      "end": 814.4,
+      "text": " About margin collapse."
+    },
+    {
+      "start": 814.4,
+      "end": 816.4,
+      "text": " And this concept."
+    },
+    {
+      "start": 816.4,
+      "end": 818.4,
+      "text": " You should know it."
+    },
+    {
+      "start": 818.4,
+      "end": 820.4,
+      "text": " I will take you again to the computer screen."
+    },
+    {
+      "start": 820.4,
+      "end": 822.4,
+      "text": " This was our code."
+    },
+    {
+      "start": 822.4,
+      "end": 824.4,
+      "text": " How much margin did I give here?"
+    },
+    {
+      "start": 824.4,
+      "end": 826.4,
+      "text": " 5 pixels margin."
+    },
+    {
+      "start": 826.4,
+      "end": 828.4,
+      "text": " I give exactly the same in border 2."
+    },
+    {
+      "start": 828.4,
+      "end": 830.4,
+      "text": " And let's increase the margin."
+    },
+    {
+      "start": 830.4,
+      "end": 832.4,
+      "text": " To make it fun."
+    },
+    {
+      "start": 832.4,
+      "end": 834.4,
+      "text": " So that the spacing increases."
+    },
+    {
+      "start": 834.4,
+      "end": 836.4,
+      "text": " And let's say I will keep the same thing."
+    },
+    {
+      "start": 836.4,
+      "end": 838.4,
+      "text": " I will keep the color red."
+    },
+    {
+      "start": 838.4,
+      "end": 840.4,
+      "text": " Same to same thing."
+    },
+    {
+      "start": 840.4,
+      "end": 842.4,
+      "text": " And I will also blacken the border."
+    },
+    {
+      "start": 842.4,
+      "end": 844.4,
+      "text": " So that it looks different."
+    },
+    {
+      "start": 844.4,
+      "end": 846.4,
+      "text": " The rest of the values are the same."
+    },
+    {
+      "start": 846.4,
+      "end": 848.4,
+      "text": " You can see in this box too."
+    },
+    {
+      "start": 848.4,
+      "end": 850.4,
+      "text": " Now you tell me honestly."
+    },
+    {
+      "start": 850.4,
+      "end": 852.4,
+      "text": " That margin 10 10 10 10 around this box."
+    },
+    {
+      "start": 852.4,
+      "end": 854.4,
+      "text": " 10 10 10 10 margin around this box."
+    },
+    {
+      "start": 854.4,
+      "end": 856.4,
+      "text": " Here we should have seen this space."
+    },
+    {
+      "start": 856.4,
+      "end": 858.4,
+      "text": " Double from this space."
+    },
+    {
+      "start": 858.4,
+      "end": 860.4,
+      "text": " Or not."
+    },
+    {
+      "start": 860.4,
+      "end": 862.4,
+      "text": " That around this."
+    },
+    {
+      "start": 862.4,
+      "end": 864.4,
+      "text": " The margin around this."
+    },
+    {
+      "start": 864.4,
+      "end": 866.4,
+      "text": " If I select this element."
+    },
+    {
+      "start": 866.4,
+      "end": 868.4,
+      "text": " Then 25 25 25."
+    },
+    {
+      "start": 868.4,
+      "end": 870.4,
+      "text": " 25 25 25."
+    },
+    {
+      "start": 870.4,
+      "end": 872.4,
+      "text": " Then this element."
+    },
+    {
+      "start": 872.4,
+      "end": 874.4,
+      "text": " Around this 25 25 25."
+    },
+    {
+      "start": 874.4,
+      "end": 876.4,
+      "text": " So this distance."
+    },
+    {
+      "start": 876.4,
+      "end": 878.4,
+      "text": " It should have been 50."
+    },
+    {
+      "start": 878.4,
+      "end": 880.4,
+      "text": " 25 is this much."
+    },
+    {
+      "start": 880.4,
+      "end": 882.4,
+      "text": " And this is also 25."
+    },
+    {
+      "start": 882.4,
+      "end": 884.4,
+      "text": " This is also 25."
+    },
+    {
+      "start": 884.4,
+      "end": 886.4,
+      "text": " Why is it not 50?"
+    },
+    {
+      "start": 886.4,
+      "end": 888.4,
+      "text": " The upper element should also be there."
+    },
+    {
+      "start": 888.4,
+      "end": 890.4,
+      "text": " Here comes the concept of margin collapse."
+    },
+    {
+      "start": 890.4,
+      "end": 892.4,
+      "text": " What is this concept of margin collapse?"
+    },
+    {
+      "start": 892.4,
+      "end": 894.4,
+      "text": " The concept of margin collapse."
+    },
+    {
+      "start": 894.4,
+      "end": 896.4,
+      "text": " Says that if the margin of two elements."
+    },
+    {
+      "start": 896.4,
+      "end": 898.4,
+      "text": " Is overlapping."
+    },
+    {
+      "start": 898.4,
+      "end": 900.4,
+      "text": " Then the maximum margin."
+    },
+    {
+      "start": 900.4,
+      "end": 902.4,
+      "text": " Will be applied only once."
+    },
+    {
+      "start": 902.4,
+      "end": 904.4,
+      "text": " Like if I have given a margin of 25."
+    },
+    {
+      "start": 904.4,
+      "end": 906.4,
+      "text": " Then there is a margin of 25."
+    },
+    {
+      "start": 906.4,
+      "end": 908.4,
+      "text": " How much is the maximum of 25 and 25?"
+    },
+    {
+      "start": 908.4,
+      "end": 910.4,
+      "text": " Both are equal."
+    },
+    {
+      "start": 910.4,
+      "end": 912.4,
+      "text": " So the margin of 25 will be applied once."
+    },
+    {
+      "start": 912.4,
+      "end": 914.4,
+      "text": " If I make one of them 35."
+    },
+    {
+      "start": 914.4,
+      "end": 916.4,
+      "text": " Then it will be applied 25."
+    },
+    {
+      "start": 916.4,
+      "end": 918.4,
+      "text": " This will be 35."
+    },
+    {
+      "start": 918.4,
+      "end": 920.4,
+      "text": " So this is called margin collapse."
+    },
+    {
+      "start": 920.4,
+      "end": 922.4,
+      "text": " If I show you a good example."
+    },
+    {
+      "start": 922.4,
+      "end": 924.4,
+      "text": " Of margin collapse."
+    },
+    {
+      "start": 924.4,
+      "end": 926.4,
+      "text": " In images."
+    },
+    {
+      "start": 926.4,
+      "end": 928.4,
+      "text": " I hope I will get a good image."
+    },
+    {
+      "start": 928.4,
+      "end": 930.4,
+      "text": " In which I can explain margin collapse."
+    },
+    {
+      "start": 930.4,
+      "end": 932.4,
+      "text": " Basically what happens."
+    },
+    {
+      "start": 932.4,
+      "end": 934.4,
+      "text": " If I have a box A."
+    },
+    {
+      "start": 934.4,
+      "end": 936.4,
+      "text": " I have a box B."
+    },
+    {
+      "start": 936.4,
+      "end": 938.4,
+      "text": " This image is very good for me."
+    },
+    {
+      "start": 938.4,
+      "end": 940.4,
+      "text": " Like I have a box A."
+    },
+    {
+      "start": 940.4,
+      "end": 942.4,
+      "text": " I have given a margin of 30 pixels in box A."
+    },
+    {
+      "start": 942.4,
+      "end": 944.4,
+      "text": " And 20 pixels in box B."
+    },
+    {
+      "start": 944.4,
+      "end": 946.4,
+      "text": " But it will look like this."
+    },
+    {
+      "start": 946.4,
+      "end": 948.4,
+      "text": " Because the maximum of both."
+    },
+    {
+      "start": 948.4,
+      "end": 950.4,
+      "text": " Will be applied once."
+    },
+    {
+      "start": 950.4,
+      "end": 952.4,
+      "text": " So this is how the margin will be applied."
+    },
+    {
+      "start": 952.4,
+      "end": 954.4,
+      "text": " You understand."
+    },
+    {
+      "start": 954.4,
+      "end": 956.4,
+      "text": " This is called margin collapse."
+    },
+    {
+      "start": 956.4,
+      "end": 958.4,
+      "text": " I hope you understood this concept."
+    },
+    {
+      "start": 958.4,
+      "end": 960.4,
+      "text": " What is margin collapse?"
+    },
+    {
+      "start": 960.4,
+      "end": 962.4,
+      "text": " What is the box model of CSS?"
+    },
+    {
+      "start": 962.4,
+      "end": 964.4,
+      "text": " How does the box model work?"
+    },
+    {
+      "start": 964.4,
+      "end": 966.4,
+      "text": " I tried to explain it to you."
+    },
+    {
+      "start": 966.4,
+      "end": 968.4,
+      "text": " How is the concept of margin collapse?"
+    },
+    {
+      "start": 968.4,
+      "end": 970.4,
+      "text": " Which troubles many CSS developers."
+    },
+    {
+      "start": 970.4,
+      "end": 972.4,
+      "text": " I know people like this."
+    },
+    {
+      "start": 972.4,
+      "end": 974.4,
+      "text": " Who tell me."
+    },
+    {
+      "start": 974.4,
+      "end": 976.4,
+      "text": " Is CSS bad?"
+    },
+    {
+      "start": 976.4,
+      "end": 978.4,
+      "text": " What has happened?"
+    },
+    {
+      "start": 978.4,
+      "end": 980.4,
+      "text": " Why is my margin looking wrong?"
+    },
+    {
+      "start": 980.4,
+      "end": 982.4,
+      "text": " You don't say all this."
+    },
+    {
+      "start": 982.4,
+      "end": 984.4,
+      "text": " Understand the concept of margin collapse."
+    },
+    {
+      "start": 984.4,
+      "end": 986.4,
+      "text": " Once you understand the concept of margin collapse."
+    },
+    {
+      "start": 986.4,
+      "end": 988.4,
+      "text": " You will enjoy it."
+    },
+    {
+      "start": 988.4,
+      "end": 990.4,
+      "text": " Then your development will be so smooth."
+    },
+    {
+      "start": 990.4,
+      "end": 992.4,
+      "text": " When do you want to apply the box sizing border box?"
+    },
+    {
+      "start": 992.4,
+      "end": 994.4,
+      "text": " What will happen if you apply it?"
+    },
+    {
+      "start": 994.4,
+      "end": 996.4,
+      "text": " You have to see all this."
+    },
+    {
+      "start": 996.4,
+      "end": 998.4,
+      "text": " Especially when we convert Figma files."
+    },
+    {
+      "start": 998.4,
+      "end": 1000.4,
+      "text": " HTML, CSS, JavaScript."
+    },
+    {
+      "start": 1000.4,
+      "end": 1002.4,
+      "text": " I hope you are enjoying this course."
+    },
+    {
+      "start": 1002.4,
+      "end": 1004.4,
+      "text": " I hope you are understanding all this."
+    },
+    {
+      "start": 1004.4,
+      "end": 1006.4,
+      "text": " If you have not accessed the playlist."
+    },
+    {
+      "start": 1006.4,
+      "end": 1008.4,
+      "text": " Then do it."
+    },
+    {
+      "start": 1008.4,
+      "end": 1010.4,
+      "text": " Click here to bookmark."
+    },
+    {
+      "start": 1010.4,
+      "end": 1012.4,
+      "text": " Click here to save."
+    },
+    {
+      "start": 1012.4,
+      "end": 1014.4,
+      "text": " I am updating the source code."
+    },
+    {
+      "start": 1014.4,
+      "end": 1016.4,
+      "text": " You will get the source code."
+    },
+    {
+      "start": 1016.4,
+      "end": 1018.4,
+      "text": " I hope you are enjoying the source code."
+    },
+    {
+      "start": 1018.4,
+      "end": 1020.4,
+      "text": " It is updating time to time."
+    },
+    {
+      "start": 1020.4,
+      "end": 1022.4,
+      "text": " Like the video."
+    },
+    {
+      "start": 1022.4,
+      "end": 1024.4,
+      "text": " Access the playlist."
+    },
+    {
+      "start": 1024.4,
+      "end": 1026.4,
+      "text": " Subscribe to the channel."
+    },
+    {
+      "start": 1026.4,
+      "end": 1028.4,
+      "text": " Share the channel."
+    },
+    {
+      "start": 1028.4,
+      "end": 1030.4,
+      "text": " And do the same."
+    },
+    {
+      "start": 1030.4,
+      "end": 1032.4,
+      "text": " And do the same."
+    },
+    {
+      "start": 1032.4,
+      "end": 1034.4,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "start": 1034.4,
+      "end": 1036.4,
+      "text": " And I will see you next time."
+    },
+    {
+      "start": 1058.4,
+      "end": 1060.4,
+      "text": " Thank you for watching it."
+    }
+  ],
+  "full_text": "Guys, in today's video we are going to talk about the box model in CSS. In any element, there is a content which is itself, then margin, then border and padding. This border, margin and padding are the concept of box model in CSS. In this video, we will understand all these things and see how margin, border, padding are set in CSS. So let's go to the computer screen. I am really very excited. Let's roll the intro. So guys, I have come inside my computer screen. And the first thing I will do here is show you this playlist. And you guys don't even click on the star here and don't even click here to access. You guys won't do that either. Do it, man. Click on the star here and click here to access. And I have also put the source code for you guys. Access it too. I want you to enjoy it too. Okay, so what do you guys do while enjoying it? The way I have made this folder here and what I will do by right-clicking shift, I will open it with code. As you can see, and this will open in my VS code. If your open with code option is not coming, which many people tell me that our open with code option is not coming. So I have a suggestion for you guys. What do you do? To install VS code again, run its setup again and see which options I have checked. Now I will come in the video and here I will make a file by making an index.html file and keep a boilerplate template. Here I will write CSS box model. After writing the CSS box model, I will make a style tag here. With the help of which I will make you guys. Oops, how did I make a style tag? Is it too fast? No, it's not fast. Okay, it will work. So what will I do while making a style tag here? I will put styles here and tell you how the box model works in CSS. So first of all, let's understand the concept of box model in CSS. What is the concept of box model in CSS? Look, everything in CSS is a box. Whatever elements we have made with HTML, they are all a box. Whether we make a container, whether we make a div, whether we make a span, they are all a box in our CSS. And there are some things in that box that I want to show you here. So if you can see on the computer screen, you will see that here I have explained the concept of CSS box model. CSS box model means that there is padding outside your content, there is a border outside it, and there is a margin outside it. So you should know this concept. One more thing I want to tell you is that, let's say I made a div.box here. I made a box here, I will write I am a box. And if I show you its preview, then it has become a box called I am a box. There is already some margin and padding outside this box, which you will know when I put a background on it. So what I will do is I will write dot box here, which means that I selected the class selector box and I will say background color is let's say aqua. So the background color of this box will be aqua. We can do the format document by doing it rightly, so that we will get good formatting. Now you see here there is some margin padding already in it. What I will do is using a universal selector, it happens that our browser plays a little smart from its side. It says that this developer does not have a brain, so I will put my brain. So it adds margin padding to its own mind, adds many more styles. And that's why we sometimes need to reset CSS. So I wrote m-0 here, sorry m colon 0, so margin 0. If you write p colon 0, then padding 0, these were shortcuts. And what will happen by doing this, it will stick to the top, like spacing was coming here, it is not coming now. So I wrote I am a box, so let's do one thing, let's write I am a box. And here I have written div.box and here I can add multiple classes, by doing box1 and box2, so I have made a box, a box1, and in this I have made a box and a box2. So whatever I will select the box and put the properties, it will also apply to this element and it will also apply to this. Because look, we can give multiple classes to one element, I told you before. Multiple classes can be given to one element, and here you can see I have given it a box and given it a box1. And I will simply write here I am another box, this is our box2, this was box1, this is our box2. Now what I will do inside box2, I will say dot box2 and dot box1. Now understand what I did here, look, I will write the property that I want to give to both the boxes. Or suppose I have ten boxes like this, then I would like to give it in the tenth of ten. I will write that as dot box. And some properties will be such that I would like to give individually in box1 and box2. So what I will do is I will give box1 class to this and box2 class to this. And if any element has to give more than one class, then it is given by putting space. Can we give more than one ID to any element? Tell me in the comment section below, let me see how much understanding you have got. Make two-way interaction and tell me in the comment section below. Can we put more than one ID in one element? By giving spaces, tell me below in the comment section. Classes can be put by giving spaces, I confirm this and tell you. Everyone should have a comment, I don't know. Now here you see I wrote dot box1. So what can I do, suppose I made the color yellow in this. I made the color yellow. What will happen by making the color yellow? By making the color yellow, I will make its color red. The font color will be yellow and the font color will be red here. I will show you, see here the font color has become yellow and the font color has become red here. Now what does the box model say? The box model says that the content of your CSS will be here, Outside it there will be padding, outside it there will be border and outside it there will be margin. And the total height or width of any element will be added to all this. This much space will be covered by the element. Total height and width, I did not say height and width, remember. Total height means that whatever space it will cover. So this thing should be told to you. In CSS box model, we have seen only this much. So I have put different classes here. Now what will I do, I will say that inside box1, I will give a little padding. And I want to give 10 pixel padding. So if I give 10 pixel padding, then 10 pixel padding will come from all sides. And to see this, you can inspect right click. So watch this carefully. You see here that I inspected by right clicking. So I hope you can see below. I have removed my mask for a while. I hope you can see here. Box and box1. So here you can see box and box1. If I hover over box1, then only this element is selected. Look up, look up, look up, look up, look here. Look here, it is selected. If I hover over it, then only box2 is selected. So by clicking on box1, this element is selected. I can come here. I removed it like this. Now I can come here and see everything about it. Color yellow, I can change this color temporarily. I will only change it temporarily. Because its source code is written here. So whatever I change here will be permanent. Whatever I change here will be temporary. So now I will not do it as I am telling you. I can do temporary changes and preview. How will it look if my box's color is white. If I reload it, then it is fine again. And by selecting this box, I will come here again on computed. Now as soon as I come on computed, I can see a box. And this box is exactly the same box that I have shown on codewithhari.com. So from this kind of box, you will know that How much is the width and height of this particular element, i.e. box1. After this, how much padding is there in it. I have given padding of 10 from all four sides. There is no border. There is no margin. So in this way, we have given all these things in this element. Let's put a border in it. So far I have put padding of 10. I am doing it in box1. Remember that I am only working in box1. Coming back a little bit. Now what I will do here. I will put a margin. I will put a margin of 5 pixels. And as soon as I put a margin of 5 pixels. What will happen is that it is outside the element. So the background of the element is not retained. What does this mean? It means that Now suppose I put a pink color on you. Suppose I put pink color on you. So you will be pink. But if I throw pink color all around you. It will not be on you. So this was a very strange example. But I will tell you that padding is outside the content. So if I have given padding. So the background color comes in the padding area. Because padding is inside the content. And margin is outside the content. Which is outside your element. Content is inside the element. See this is the whole element. The content of the element is this. So the background color will be in the padding area. It will not be in the margin area. You have to keep this in mind. So here I have given margin. So you see the margin of 5 pixels. Now I will tell you how to add a border. If I write here border. I will tell you about the border later. But for now, you understand that if I write like this. Border 2 pixels solid blue. So the border of 2 pixels came here. And here you see that I have given a border of 2 pixels. You can see that the border has come here. So this border is visible to you. And you can see here. This is my content. And this is the border. So what happens here is that there is a DPI factor in our display. Because of which the actual border will be visible to you. But this is pretty much. How you can see the margin, border and padding. In real time of your element. So I hope you understood this thing. Now I tell you here. How do you calculate the width of the element. Now assume that I have given the width of this. Let's say. Or I give the height of this. Let's say 200 pixels of this element. So I gave the height of this to 200 pixels. And its height is 200 pixels. Now I will inspect you and show you one thing. And I take you to the computed values here. So see its height is 200 pixels. And you see as soon as I put the arrow on the content. So this is showing the content. Padding is showing padding. Border is showing border. If you put it on the margin, then the margin is showing. Now here you see that the element. Its actual height is 200 pixels. Then 10 will be added to it. And 10 will be added from below. And 10 will be added from below. Then the border will be added. Then the margin will be added. So as soon as I add all these things. So all this space will come out here. But how much is the height of a particular element. Or how much is the width. So the total width and total height is taken out from this formula. What we do is. We will add both left and right padding. Both left and right border. And both left and right margin. This is the total width. I hope you understand this thing. And if I just talk about the element. How much space is surrounding the border. So you will add this whole thing. But now I want to tell you one thing. That if I put a CSS property here. Which I can directly put from here. I can add it here in styles. I will show you this too. If I make the background red. Then its background will be red temporarily. But I will put it here now. What I will do here. I will write box sizing here. And I will write border box here. When I will write box sizing here. You will see here. Its actual height is 176. 176.8 is because. 176.8 plus 20 is 196.8. And after that. The border will be added. And the total will be 200. We don't include margin here. Because margin is outside. Margin is not included. Whenever we set a height. And here we give box sizing property. Try to understand. When I say. Its height is 200. Or width is 200. So with width 200. If I don't put this. If I don't put box sizing border box. Then what will happen. Then the actual content. Will be of its height. Or if I talk about width. Then it will be 200. 200 will be the height of its content. Then if you talk about the total space. Then it will be added. Padding will be added. Then border will be added. But if I say box sizing border box. So basically I am saying. The 200 height I have told. This is by including border and padding. But margin is not included. I am telling 200 by including border and padding. Box sizing border box. Where I have done. It means that the height of my element. The height I have written here. This height is my. Border and padding. I have written it by combining. Content plus border plus padding. Should be 200. When I am saying box sizing border box. So everyone tell me in the comment. If we have written box sizing border box. Then what am I saying. I am saying to csh. The height I am giving you. This height I am giving. By combining padding and border. Content plus border plus padding. That is 200. This is the meaning of my height. So this is how box sizing border box. Changes the definition of height. What is the definition of height? The definition of height is. Padding will not be included in this. This will be the height of this element. As you can see here. Now this is 176. I can remove it from here. I can remove it from here also. If I uncheck the box sizing border box. Then it will be 200. Then I added this. After combining both. 200 plus 20 plus borders. All the calculated. All of them are sum. But here I want to tell you one thing. If I said box sizing border box. What happens. As soon as I write box sizing border box. Here its height. Will be less than 200. And it will be adjusted in this way. That padding and border will be 200. I hope that makes a lot of sense. I hope I explained to you. This was a very important concept. I wanted to tell you. And now I am going to tell you. You will enjoy it. Because in that I will tell you. About margin collapse. And this concept. You should know it. I will take you again to the computer screen. This was our code. How much margin did I give here? 5 pixels margin. I give exactly the same in border 2. And let's increase the margin. To make it fun. So that the spacing increases. And let's say I will keep the same thing. I will keep the color red. Same to same thing. And I will also blacken the border. So that it looks different. The rest of the values are the same. You can see in this box too. Now you tell me honestly. That margin 10 10 10 10 around this box. 10 10 10 10 margin around this box. Here we should have seen this space. Double from this space. Or not. That around this. The margin around this. If I select this element. Then 25 25 25. 25 25 25. Then this element. Around this 25 25 25. So this distance. It should have been 50. 25 is this much. And this is also 25. This is also 25. Why is it not 50? The upper element should also be there. Here comes the concept of margin collapse. What is this concept of margin collapse? The concept of margin collapse. Says that if the margin of two elements. Is overlapping. Then the maximum margin. Will be applied only once. Like if I have given a margin of 25. Then there is a margin of 25. How much is the maximum of 25 and 25? Both are equal. So the margin of 25 will be applied once. If I make one of them 35. Then it will be applied 25. This will be 35. So this is called margin collapse. If I show you a good example. Of margin collapse. In images. I hope I will get a good image. In which I can explain margin collapse. Basically what happens. If I have a box A. I have a box B. This image is very good for me. Like I have a box A. I have given a margin of 30 pixels in box A. And 20 pixels in box B. But it will look like this. Because the maximum of both. Will be applied once. So this is how the margin will be applied. You understand. This is called margin collapse. I hope you understood this concept. What is margin collapse? What is the box model of CSS? How does the box model work? I tried to explain it to you. How is the concept of margin collapse? Which troubles many CSS developers. I know people like this. Who tell me. Is CSS bad? What has happened? Why is my margin looking wrong? You don't say all this. Understand the concept of margin collapse. Once you understand the concept of margin collapse. You will enjoy it. Then your development will be so smooth. When do you want to apply the box sizing border box? What will happen if you apply it? You have to see all this. Especially when we convert Figma files. HTML, CSS, JavaScript. I hope you are enjoying this course. I hope you are understanding all this. If you have not accessed the playlist. Then do it. Click here to bookmark. Click here to save. I am updating the source code. You will get the source code. I hope you are enjoying the source code. It is updating time to time. Like the video. Access the playlist. Subscribe to the channel. Share the channel. And do the same. And do the same. Thank you so much for watching this video. And I will see you next time. Thank you for watching it."
+}

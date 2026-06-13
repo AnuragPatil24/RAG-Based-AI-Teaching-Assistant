@@ -1,0 +1,1425 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": " What's up guys, you are in the 11th video of the Sigma Web Development course."
+    },
+    {
+      "start": 3.68,
+      "end": 5.68,
+      "text": " We have completed 10 videos."
+    },
+    {
+      "start": 5.68,
+      "end": 8.32,
+      "text": " So one like is enough for the consistency of all of us."
+    },
+    {
+      "start": 8.32,
+      "end": 10.96,
+      "text": " In today's video, we will see about Semantic Tags."
+    },
+    {
+      "start": 10.96,
+      "end": 12.88,
+      "text": " Because they are very important for SEO."
+    },
+    {
+      "start": 12.88,
+      "end": 15.44,
+      "text": " And to understand the structure of the overall website,"
+    },
+    {
+      "start": 15.44,
+      "end": 18.400000000000002,
+      "text": " search engines are very happy to see this structure."
+    },
+    {
+      "start": 18.400000000000002,
+      "end": 22.72,
+      "text": " That means overall SEO of your website is going to be very good if you use these tags."
+    },
+    {
+      "start": 22.72,
+      "end": 24.8,
+      "text": " What are these tags? Why are these tags?"
+    },
+    {
+      "start": 24.8,
+      "end": 26.16,
+      "text": " How to use them?"
+    },
+    {
+      "start": 26.16,
+      "end": 28.16,
+      "text": " What are the benefits? We will see in this video."
+    },
+    {
+      "start": 28.16,
+      "end": 29.68,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "start": 29.759999999999998,
+      "end": 31.759999999999998,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 31.759999999999998,
+      "end": 40.24,
+      "text": " Intro"
+    },
+    {
+      "start": 40.24,
+      "end": 43.44,
+      "text": " So guys, I would like to tell you what are Semantic Tags?"
+    },
+    {
+      "start": 43.44,
+      "end": 46.96,
+      "text": " Here you can see that I have made a folder named Video 11."
+    },
+    {
+      "start": 46.96,
+      "end": 51.519999999999996,
+      "text": " And here I have set the title by putting a boilerplate template of index.html."
+    },
+    {
+      "start": 51.519999999999996,
+      "end": 55.68,
+      "text": " By putting an h1, I am going to set this image and preview it here."
+    },
+    {
+      "start": 55.76,
+      "end": 56.56,
+      "text": " So this is the image."
+    },
+    {
+      "start": 56.56,
+      "end": 59.76,
+      "text": " To explain a little, I will tell you what are Semantic Tags?"
+    },
+    {
+      "start": 59.76,
+      "end": 63.12,
+      "text": " Semantic Tags are for browsers and web crawlers"
+    },
+    {
+      "start": 63.12,
+      "end": 65.76,
+      "text": " who want to understand your website properly."
+    },
+    {
+      "start": 65.76,
+      "end": 69.2,
+      "text": " They tell them what is the content of your website?"
+    },
+    {
+      "start": 69.2,
+      "end": 72.0,
+      "text": " And what is the purpose of which place and which tag?"
+    },
+    {
+      "start": 72.0,
+      "end": 76.0,
+      "text": " If you don't use Semantic Tags in HTML,"
+    },
+    {
+      "start": 76.0,
+      "end": 77.92,
+      "text": " then your work will be done."
+    },
+    {
+      "start": 77.92,
+      "end": 81.76,
+      "text": " It's not like if you don't use Semantic Tags,"
+    },
+    {
+      "start": 81.76,
+      "end": 84.24000000000001,
+      "text": " then your website won't look good."
+    },
+    {
+      "start": 84.32,
+      "end": 86.32,
+      "text": " You can do a good design."
+    },
+    {
+      "start": 86.32,
+      "end": 90.8,
+      "text": " But we want to explain to Google and Bing search engines"
+    },
+    {
+      "start": 90.8,
+      "end": 92.8,
+      "text": " about our website."
+    },
+    {
+      "start": 92.8,
+      "end": 95.75999999999999,
+      "text": " And if we explain them about our website,"
+    },
+    {
+      "start": 95.75999999999999,
+      "end": 97.75999999999999,
+      "text": " then they will be able to understand our website."
+    },
+    {
+      "start": 97.75999999999999,
+      "end": 101.36,
+      "text": " And they will rank our website on Google, Bing,"
+    },
+    {
+      "start": 101.36,
+      "end": 102.96,
+      "text": " and respective search engines."
+    },
+    {
+      "start": 102.96,
+      "end": 105.84,
+      "text": " And we want that the crawlers should be able to understand our website."
+    },
+    {
+      "start": 105.84,
+      "end": 108.88,
+      "text": " And we want that whoever wants to understand our website,"
+    },
+    {
+      "start": 108.88,
+      "end": 110.08,
+      "text": " they should be able to understand it well."
+    },
+    {
+      "start": 110.08,
+      "end": 111.44,
+      "text": " That's why there are some special tags."
+    },
+    {
+      "start": 111.44,
+      "end": 115.2,
+      "text": " Like header, nav, main, article, figure."
+    },
+    {
+      "start": 115.2,
+      "end": 118.08,
+      "text": " All these are special tags in HTML"
+    },
+    {
+      "start": 118.08,
+      "end": 121.44,
+      "text": " which help you to structure your website."
+    },
+    {
+      "start": 121.44,
+      "end": 122.96,
+      "text": " Now if there is something in the header,"
+    },
+    {
+      "start": 122.96,
+      "end": 124.48,
+      "text": " then I know that it is a header."
+    },
+    {
+      "start": 124.48,
+      "end": 125.6,
+      "text": " That is, it is at the top."
+    },
+    {
+      "start": 125.6,
+      "end": 126.72,
+      "text": " If there is something in the footer,"
+    },
+    {
+      "start": 126.72,
+      "end": 129.28,
+      "text": " then I will understand that the website has started ending from here."
+    },
+    {
+      "start": 129.28,
+      "end": 130.8,
+      "text": " This footer has started here."
+    },
+    {
+      "start": 130.8,
+      "end": 132.4,
+      "text": " This footer could have been div."
+    },
+    {
+      "start": 132.4,
+      "end": 135.2,
+      "text": " But no, if I am using Semantic HTML,"
+    },
+    {
+      "start": 135.2,
+      "end": 137.36,
+      "text": " then I will use the footer tag."
+    },
+    {
+      "start": 137.36,
+      "end": 140.72,
+      "text": " Along with that, where I am in the span tag,"
+    },
+    {
+      "start": 140.72,
+      "end": 142.72,
+      "text": " I was making my navigation bar."
+    },
+    {
+      "start": 142.72,
+      "end": 145.52,
+      "text": " This time I will not make my navigation bar in the span tag."
+    },
+    {
+      "start": 145.52,
+      "end": 148.16,
+      "text": " I will make my navigation bar in the nav tag."
+    },
+    {
+      "start": 148.16,
+      "end": 150.07999999999998,
+      "text": " So these kinds of differences"
+    },
+    {
+      "start": 150.07999999999998,
+      "end": 153.04,
+      "text": " explain our search engines very well"
+    },
+    {
+      "start": 153.04,
+      "end": 154.8,
+      "text": " about what our website is about."
+    },
+    {
+      "start": 154.8,
+      "end": 155.36,
+      "text": " Okay?"
+    },
+    {
+      "start": 155.36,
+      "end": 159.76,
+      "text": " So I will show you some examples of semantic tags here."
+    },
+    {
+      "start": 159.76,
+      "end": 162.64,
+      "text": " And I hope you have understood what semantic tags are."
+    },
+    {
+      "start": 162.64,
+      "end": 165.04,
+      "text": " Now look, there are download folders like our computer."
+    },
+    {
+      "start": 165.04,
+      "end": 167.6,
+      "text": " Many of you must have a download folder"
+    },
+    {
+      "start": 167.6,
+      "end": 170.32,
+      "text": " that I don't know, I have come to the world's files."
+    },
+    {
+      "start": 170.4,
+      "end": 172.32,
+      "text": " 90% of the files of your computer"
+    },
+    {
+      "start": 172.32,
+      "end": 174.64,
+      "text": " are in the download folder of many people."
+    },
+    {
+      "start": 174.64,
+      "end": 176.07999999999998,
+      "text": " But we should not do this."
+    },
+    {
+      "start": 176.07999999999998,
+      "end": 178.07999999999998,
+      "text": " Some people go to such an extent"
+    },
+    {
+      "start": 178.07999999999998,
+      "end": 180.07999999999998,
+      "text": " that they start spreading files in their local disk C"
+    },
+    {
+      "start": 180.07999999999998,
+      "end": 183.12,
+      "text": " in the windows folder."
+    },
+    {
+      "start": 183.12,
+      "end": 187.28,
+      "text": " And some people keep files in system 32 too."
+    },
+    {
+      "start": 187.28,
+      "end": 191.84,
+      "text": " So if you spread your files in your computer,"
+    },
+    {
+      "start": 191.84,
+      "end": 194.16,
+      "text": " then definitely it is not arranged in one way."
+    },
+    {
+      "start": 194.16,
+      "end": 196.16,
+      "text": " But if you arrange it in folders,"
+    },
+    {
+      "start": 196.16,
+      "end": 199.6,
+      "text": " that you have this file in one folder."
+    },
+    {
+      "start": 199.6,
+      "end": 202.56,
+      "text": " If you want to keep a secret file in a folder,"
+    },
+    {
+      "start": 202.56,
+      "end": 204.0,
+      "text": " you put secret files."
+    },
+    {
+      "start": 204.0,
+      "end": 206.96,
+      "text": " You can make a folder called do not open disk."
+    },
+    {
+      "start": 206.96,
+      "end": 209.2,
+      "text": " If you can put some of your files in it,"
+    },
+    {
+      "start": 209.2,
+      "end": 211.2,
+      "text": " then it will be arranged in one way."
+    },
+    {
+      "start": 211.2,
+      "end": 212.56,
+      "text": " You have arranged images in one way,"
+    },
+    {
+      "start": 212.56,
+      "end": 215.12,
+      "text": " you have arranged videos in one way,"
+    },
+    {
+      "start": 215.12,
+      "end": 217.76,
+      "text": " and let's say you have arranged e-books in one way."
+    },
+    {
+      "start": 217.76,
+      "end": 219.76,
+      "text": " So whenever you go to find it, you will get it."
+    },
+    {
+      "start": 219.76,
+      "end": 222.88,
+      "text": " So it will be much better for you to understand"
+    },
+    {
+      "start": 222.88,
+      "end": 224.64,
+      "text": " that folder structure instead of"
+    },
+    {
+      "start": 224.64,
+      "end": 227.68,
+      "text": " if you are spreading your files throughout the computer."
+    },
+    {
+      "start": 227.76000000000002,
+      "end": 229.6,
+      "text": " You definitely don't want to spread your files"
+    },
+    {
+      "start": 229.6,
+      "end": 231.6,
+      "text": " throughout the computer."
+    },
+    {
+      "start": 231.6,
+      "end": 233.6,
+      "text": " So I hope you understood this thing"
+    },
+    {
+      "start": 233.6,
+      "end": 235.6,
+      "text": " that why we use semantic tags."
+    },
+    {
+      "start": 235.6,
+      "end": 237.6,
+      "text": " It is very good for our SEO."
+    },
+    {
+      "start": 237.6,
+      "end": 240.0,
+      "text": " So SEO is a word, I have not used it yet."
+    },
+    {
+      "start": 240.0,
+      "end": 242.64000000000001,
+      "text": " But SEO is a very important part of"
+    },
+    {
+      "start": 242.64000000000001,
+      "end": 243.84,
+      "text": " search engine optimization."
+    },
+    {
+      "start": 243.84,
+      "end": 245.36,
+      "text": " Using semantic tags."
+    },
+    {
+      "start": 245.36,
+      "end": 246.32,
+      "text": " So what happens?"
+    },
+    {
+      "start": 246.32,
+      "end": 248.88,
+      "text": " Basically, I make your website the way you make it."
+    },
+    {
+      "start": 248.88,
+      "end": 250.88,
+      "text": " You just use some special tags."
+    },
+    {
+      "start": 250.88,
+      "end": 253.76000000000002,
+      "text": " For example, let's say I am making this website."
+    },
+    {
+      "start": 253.76000000000002,
+      "end": 254.72,
+      "text": " What will I do now?"
+    },
+    {
+      "start": 254.72,
+      "end": 256.96000000000004,
+      "text": " I will comment this image here."
+    },
+    {
+      "start": 256.96,
+      "end": 258.96,
+      "text": " I will not comment this."
+    },
+    {
+      "start": 258.96,
+      "end": 260.96,
+      "text": " What I will do here is"
+    },
+    {
+      "start": 260.96,
+      "end": 262.96,
+      "text": " I will make a navbar."
+    },
+    {
+      "start": 262.96,
+      "end": 264.96,
+      "text": " First of all, I will say that this is my website header."
+    },
+    {
+      "start": 264.96,
+      "end": 266.96,
+      "text": " I have used a header tag."
+    },
+    {
+      "start": 266.96,
+      "end": 268.96,
+      "text": " I will make a navbar in it."
+    },
+    {
+      "start": 268.96,
+      "end": 270.96,
+      "text": " I will make an unordered list in it."
+    },
+    {
+      "start": 270.96,
+      "end": 272.96,
+      "text": " I will make an li in it."
+    },
+    {
+      "start": 272.96,
+      "end": 274.96,
+      "text": " I will write home here."
+    },
+    {
+      "start": 274.96,
+      "end": 276.96,
+      "text": " I am writing a lot of things like this."
+    },
+    {
+      "start": 276.96,
+      "end": 278.96,
+      "text": " And this is my header."
+    },
+    {
+      "start": 278.96,
+      "end": 280.96,
+      "text": " So anyone who comes to my website"
+    },
+    {
+      "start": 280.96,
+      "end": 282.96,
+      "text": " will understand that this is my header."
+    },
+    {
+      "start": 282.96,
+      "end": 284.96,
+      "text": " Home, about, contact, whatever I want to write,"
+    },
+    {
+      "start": 284.96,
+      "end": 286.96,
+      "text": " I can write it here."
+    },
+    {
+      "start": 286.96,
+      "end": 288.96,
+      "text": " So this is my header."
+    },
+    {
+      "start": 288.96,
+      "end": 290.96,
+      "text": " This is my navbar. It is clearly visible because I have used"
+    },
+    {
+      "start": 290.96,
+      "end": 292.96,
+      "text": " header and nav tags."
+    },
+    {
+      "start": 292.96,
+      "end": 294.96,
+      "text": " So I write about here."
+    },
+    {
+      "start": 294.96,
+      "end": 296.96,
+      "text": " And I write contact here."
+    },
+    {
+      "start": 296.96,
+      "end": 298.96,
+      "text": " So I wrote home here, about here,"
+    },
+    {
+      "start": 298.96,
+      "end": 300.96,
+      "text": " and I wrote contact here."
+    },
+    {
+      "start": 300.96,
+      "end": 302.96,
+      "text": " So I hope you understood this thing."
+    },
+    {
+      "start": 302.96,
+      "end": 304.96,
+      "text": " Now if I want a footer,"
+    },
+    {
+      "start": 304.96,
+      "end": 306.96,
+      "text": " if I want to make a footer,"
+    },
+    {
+      "start": 306.96,
+      "end": 308.96,
+      "text": " my main content will come here after the header."
+    },
+    {
+      "start": 308.96,
+      "end": 310.96,
+      "text": " So I will use the main tag."
+    },
+    {
+      "start": 310.96,
+      "end": 312.96,
+      "text": " And after this, my footer,"
+    },
+    {
+      "start": 312.96,
+      "end": 314.96,
+      "text": " I write copyright,"
+    },
+    {
+      "start": 314.96,
+      "end": 316.96,
+      "text": " cwh, and here I write"
+    },
+    {
+      "start": 316.96,
+      "end": 318.96,
+      "text": " all rights"
+    },
+    {
+      "start": 318.96,
+      "end": 320.96,
+      "text": " reserved. Okay?"
+    },
+    {
+      "start": 320.96,
+      "end": 322.96,
+      "text": " I can write like this. So here"
+    },
+    {
+      "start": 322.96,
+      "end": 324.96,
+      "text": " copyright, all rights reserved,"
+    },
+    {
+      "start": 324.96,
+      "end": 326.96,
+      "text": " I wrote all this here."
+    },
+    {
+      "start": 326.96,
+      "end": 328.96,
+      "text": " So what I will do is"
+    },
+    {
+      "start": 328.96,
+      "end": 330.96,
+      "text": " I will cut this. I will put it in the main tag."
+    },
+    {
+      "start": 330.96,
+      "end": 332.96,
+      "text": " This is my main content."
+    },
+    {
+      "start": 332.96,
+      "end": 334.96,
+      "text": " So first my header will come, then main content will come,"
+    },
+    {
+      "start": 334.96,
+      "end": 336.96,
+      "text": " then footer will come, as you can see here."
+    },
+    {
+      "start": 336.96,
+      "end": 338.96,
+      "text": " And here also you can see, this is the header,"
+    },
+    {
+      "start": 338.96,
+      "end": 340.96,
+      "text": " this is my main content, this is the footer."
+    },
+    {
+      "start": 340.96,
+      "end": 342.96,
+      "text": " So what I did here is I arranged it."
+    },
+    {
+      "start": 342.96,
+      "end": 344.96,
+      "text": " In the same way you arrange your files,"
+    },
+    {
+      "start": 344.96,
+      "end": 346.96,
+      "text": " in different folders, I"
+    },
+    {
+      "start": 346.96,
+      "end": 348.96,
+      "text": " arranged my HTML tags here."
+    },
+    {
+      "start": 348.96,
+      "end": 350.96,
+      "text": " So we understood about the header tag that"
+    },
+    {
+      "start": 350.96,
+      "end": 352.96,
+      "text": " it is used to represent the top section of a webpage,"
+    },
+    {
+      "start": 352.96,
+      "end": 354.96,
+      "text": " which is the header. Then after this,"
+    },
+    {
+      "start": 354.96,
+      "end": 356.96,
+      "text": " nav, which is in the navigation menu of our page,"
+    },
+    {
+      "start": 356.96,
+      "end": 358.96,
+      "text": " we will put it in the nav tag, ideally."
+    },
+    {
+      "start": 358.96,
+      "end": 360.96,
+      "text": " Article indicates"
+    },
+    {
+      "start": 360.96,
+      "end": 362.96,
+      "text": " a self-containing piece of content"
+    },
+    {
+      "start": 362.96,
+      "end": 364.96,
+      "text": " such as blog post or news article."
+    },
+    {
+      "start": 364.96,
+      "end": 366.96,
+      "text": " If you want to put a particular"
+    },
+    {
+      "start": 366.96,
+      "end": 368.96,
+      "text": " self-contained piece of content, then put it in the article tag."
+    },
+    {
+      "start": 368.96,
+      "end": 370.96,
+      "text": " Section represents a thematic grouping."
+    },
+    {
+      "start": 370.96,
+      "end": 372.96,
+      "text": " Suppose one section"
+    },
+    {
+      "start": 372.96,
+      "end": 374.96,
+      "text": " is talking about one thing of your page,"
+    },
+    {
+      "start": 374.96,
+      "end": 376.96,
+      "text": " then the other section will talk about something else."
+    },
+    {
+      "start": 376.96,
+      "end": 378.96,
+      "text": " Aside means if anything is"
+    },
+    {
+      "start": 378.96,
+      "end": 380.96,
+      "text": " lying on the side, then it is used as an aside tag."
+    },
+    {
+      "start": 380.96,
+      "end": 382.96,
+      "text": " So here you can see, typically used"
+    },
+    {
+      "start": 382.96,
+      "end": 384.96,
+      "text": " for sidebars or content that is"
+    },
+    {
+      "start": 384.96,
+      "end": 386.96,
+      "text": " tangentially related to the main content."
+    },
+    {
+      "start": 386.96,
+      "end": 388.96,
+      "text": " Like what you can do on the aside tag is"
+    },
+    {
+      "start": 388.96,
+      "end": 390.96,
+      "text": " that you have to put a side note,"
+    },
+    {
+      "start": 390.96,
+      "end": 392.96,
+      "text": " you have to put about the author, you must have seen many blogs"
+    },
+    {
+      "start": 392.96,
+      "end": 394.96,
+      "text": " in which side is also written about the author."
+    },
+    {
+      "start": 394.96,
+      "end": 396.96,
+      "text": " So you can put such things in the aside tag."
+    },
+    {
+      "start": 396.96,
+      "end": 398.96,
+      "text": " Then after this we have"
+    },
+    {
+      "start": 398.96,
+      "end": 400.96,
+      "text": " footer tag, I told you about it."
+    },
+    {
+      "start": 400.96,
+      "end": 402.96,
+      "text": " If you want to put copyright information,"
+    },
+    {
+      "start": 402.96,
+      "end": 404.96,
+      "text": " or if you want to put some"
+    },
+    {
+      "start": 404.96,
+      "end": 406.96,
+      "text": " important links of the website,"
+    },
+    {
+      "start": 406.96,
+      "end": 408.96,
+      "text": " then you can put it in the footer."
+    },
+    {
+      "start": 408.96,
+      "end": 410.96,
+      "text": " Then after this, figure and fig caption."
+    },
+    {
+      "start": 410.96,
+      "end": 412.96,
+      "text": " What is figure and fig caption?"
+    },
+    {
+      "start": 412.96,
+      "end": 414.96,
+      "text": " Whenever you want to use images, diagrams, charts,"
+    },
+    {
+      "start": 414.96,
+      "end": 416.96,
+      "text": " you can use figure and fig caption."
+    },
+    {
+      "start": 416.96,
+      "end": 418.96,
+      "text": " In the main, the main content area"
+    },
+    {
+      "start": 418.96,
+      "end": 420.96,
+      "text": " like the main content area of our page"
+    },
+    {
+      "start": 420.96,
+      "end": 422.96,
+      "text": " was this, we put it in the main tag."
+    },
+    {
+      "start": 422.96,
+      "end": 424.96,
+      "text": " Then there is also a time tag,"
+    },
+    {
+      "start": 424.96,
+      "end": 426.96,
+      "text": " which represents time related information."
+    },
+    {
+      "start": 426.96,
+      "end": 428.96,
+      "text": " So you can use the time tag,"
+    },
+    {
+      "start": 428.96,
+      "end": 430.96,
+      "text": " you can put date, time or anything in it."
+    },
+    {
+      "start": 430.96,
+      "end": 432.96,
+      "text": " So I hope you understood this thing."
+    },
+    {
+      "start": 432.96,
+      "end": 434.96,
+      "text": " So this SEO is used to enhance,"
+    },
+    {
+      "start": 434.96,
+      "end": 436.96,
+      "text": " accessibility is used to improve."
+    },
+    {
+      "start": 436.96,
+      "end": 438.96,
+      "text": " And if the browser"
+    },
+    {
+      "start": 438.96,
+      "end": 440.96,
+      "text": " wants to take a decision"
+    },
+    {
+      "start": 440.96,
+      "end": 442.96,
+      "text": " about any of our page,"
+    },
+    {
+      "start": 442.96,
+      "end": 444.96,
+      "text": " let's say there is a browser,"
+    },
+    {
+      "start": 444.96,
+      "end": 446.96,
+      "text": " it has a new feature that"
+    },
+    {
+      "start": 446.96,
+      "end": 448.96,
+      "text": " it will read our content aloud."
+    },
+    {
+      "start": 448.96,
+      "end": 450.96,
+      "text": " Like there is a feature in the edge."
+    },
+    {
+      "start": 450.96,
+      "end": 452.96,
+      "text": " So the browser can decide that I am"
+    },
+    {
+      "start": 452.96,
+      "end": 454.96,
+      "text": " reading the content aloud."
+    },
+    {
+      "start": 454.96,
+      "end": 456.96,
+      "text": " Now think about it, if someone wants to read this page aloud,"
+    },
+    {
+      "start": 456.96,
+      "end": 458.96,
+      "text": " then how will he read it aloud?"
+    },
+    {
+      "start": 458.96,
+      "end": 460.96,
+      "text": " You don't want to read aloud like this."
+    },
+    {
+      "start": 460.96,
+      "end": 462.96,
+      "text": " You want the main content to be read."
+    },
+    {
+      "start": 462.96,
+      "end": 464.96,
+      "text": " HTML, semantic tags,"
+    },
+    {
+      "start": 464.96,
+      "end": 466.96,
+      "text": " HTML5 introduced,"
+    },
+    {
+      "start": 466.96,
+      "end": 468.96,
+      "text": " arranged, semantic tags and so on."
+    },
+    {
+      "start": 468.96,
+      "end": 470.96,
+      "text": " The first versions of our HTML"
+    },
+    {
+      "start": 470.96,
+      "end": 472.96,
+      "text": " did not have semantic tags."
+    },
+    {
+      "start": 472.96,
+      "end": 474.96,
+      "text": " Semantic tags were introduced from HTML5."
+    },
+    {
+      "start": 474.96,
+      "end": 476.96,
+      "text": " And the most important reason"
+    },
+    {
+      "start": 476.96,
+      "end": 478.96,
+      "text": " to introduce semantic tags in HTML5"
+    },
+    {
+      "start": 478.96,
+      "end": 480.96,
+      "text": " is to arrange things."
+    },
+    {
+      "start": 480.96,
+      "end": 482.96,
+      "text": " So that the browser"
+    },
+    {
+      "start": 482.96,
+      "end": 484.96,
+      "text": " or the content that is being"
+    },
+    {
+      "start": 484.96,
+      "end": 486.96,
+      "text": " parsed, which is looking at the"
+    },
+    {
+      "start": 486.96,
+      "end": 488.96,
+      "text": " code of our content, whether it is a browser,"
+    },
+    {
+      "start": 488.96,
+      "end": 490.96,
+      "text": " crawler, google, bing,"
+    },
+    {
+      "start": 490.96,
+      "end": 492.96,
+      "text": " search engines or any preview"
+    },
+    {
+      "start": 492.96,
+      "end": 494.96,
+      "text": " you want to generate, like you put"
+    },
+    {
+      "start": 494.96,
+      "end": 496.96,
+      "text": " URL on Twitter, it wants to generate a preview."
+    },
+    {
+      "start": 496.96,
+      "end": 498.96,
+      "text": " If there are such things,"
+    },
+    {
+      "start": 498.96,
+      "end": 500.96,
+      "text": " then you will want your content"
+    },
+    {
+      "start": 500.96,
+      "end": 502.96,
+      "text": " to be understood well."
+    },
+    {
+      "start": 502.96,
+      "end": 504.96,
+      "text": " So if you want your content to be understood"
+    },
+    {
+      "start": 504.96,
+      "end": 506.96,
+      "text": " well, then you will use semantic tags."
+    },
+    {
+      "start": 506.96,
+      "end": 508.96,
+      "text": " Here this image is explaining"
+    },
+    {
+      "start": 508.96,
+      "end": 510.96,
+      "text": " very well that if you write HTML"
+    },
+    {
+      "start": 510.96,
+      "end": 512.96,
+      "text": " without semantic tags,"
+    },
+    {
+      "start": 512.96,
+      "end": 514.96,
+      "text": " then you will write like this."
+    },
+    {
+      "start": 514.96,
+      "end": 516.96,
+      "text": " This image you are seeing,"
+    },
+    {
+      "start": 516.96,
+      "end": 518.96,
+      "text": " this is a header, this is a nav, this is an aside."
+    },
+    {
+      "start": 518.96,
+      "end": 520.96,
+      "text": " How to throw one thing aside,"
+    },
+    {
+      "start": 520.96,
+      "end": 522.96,
+      "text": " we will do all this with CSS."
+    },
+    {
+      "start": 522.96,
+      "end": 524.96,
+      "text": " Don't be confused, this is not used for styling."
+    },
+    {
+      "start": 524.96,
+      "end": 526.96,
+      "text": " Because many people are confused"
+    },
+    {
+      "start": 526.96,
+      "end": 528.96,
+      "text": " that aside tag is used to"
+    },
+    {
+      "start": 528.96,
+      "end": 530.96,
+      "text": " aside things. No, it is not at all."
+    },
+    {
+      "start": 530.96,
+      "end": 532.96,
+      "text": " You will have to style"
+    },
+    {
+      "start": 532.96,
+      "end": 534.96,
+      "text": " things with CSS."
+    },
+    {
+      "start": 534.96,
+      "end": 536.96,
+      "text": " But here your content"
+    },
+    {
+      "start": 536.96,
+      "end": 538.96,
+      "text": " can be understood in a way,"
+    },
+    {
+      "start": 538.96,
+      "end": 540.96,
+      "text": " which is the main content,"
+    },
+    {
+      "start": 540.96,
+      "end": 542.96,
+      "text": " which is the header, which is the footer."
+    },
+    {
+      "start": 542.96,
+      "end": 544.96,
+      "text": " That's why semantic tags are made."
+    },
+    {
+      "start": 544.96,
+      "end": 546.96,
+      "text": " Semantic tags do not do any magic."
+    },
+    {
+      "start": 546.96,
+      "end": 548.96,
+      "text": " Semantic tags are made only for accessibility"
+    },
+    {
+      "start": 548.96,
+      "end": 550.96,
+      "text": " and to understand your page."
+    },
+    {
+      "start": 550.96,
+      "end": 552.96,
+      "text": " Now here are some examples that you can see."
+    },
+    {
+      "start": 552.96,
+      "end": 554.96,
+      "text": " I have given an example of header and footer tag."
+    },
+    {
+      "start": 554.96,
+      "end": 556.96,
+      "text": " What will happen inside the header?"
+    },
+    {
+      "start": 556.96,
+      "end": 558.96,
+      "text": " Here you see that you will ideally put"
+    },
+    {
+      "start": 558.96,
+      "end": 560.96,
+      "text": " your navigation bar inside the header"
+    },
+    {
+      "start": 560.96,
+      "end": 562.96,
+      "text": " and then style it with CSS."
+    },
+    {
+      "start": 562.96,
+      "end": 564.96,
+      "text": " I will show you a very quick styling."
+    },
+    {
+      "start": 564.96,
+      "end": 566.96,
+      "text": " We will talk about styling later."
+    },
+    {
+      "start": 566.96,
+      "end": 568.96,
+      "text": " But many people must be confused"
+    },
+    {
+      "start": 568.96,
+      "end": 570.96,
+      "text": " that how will this navigation bar be horizontal?"
+    },
+    {
+      "start": 570.96,
+      "end": 572.96,
+      "text": " If you want to make the navigation bar horizontal,"
+    },
+    {
+      "start": 572.96,
+      "end": 574.96,
+      "text": " then I will write some CSS here."
+    },
+    {
+      "start": 574.96,
+      "end": 576.96,
+      "text": " I will tell you why CSS works here."
+    },
+    {
+      "start": 576.96,
+      "end": 578.96,
+      "text": " So you see, I have flexed the display."
+    },
+    {
+      "start": 578.96,
+      "end": 580.96,
+      "text": " So it happened like this."
+    },
+    {
+      "start": 580.96,
+      "end": 582.96,
+      "text": " So a lot is going to happen in the coming videos."
+    },
+    {
+      "start": 582.96,
+      "end": 584.96,
+      "text": " So don't worry at all about this."
+    },
+    {
+      "start": 584.96,
+      "end": 586.96,
+      "text": " We didn't do this, we didn't do that."
+    },
+    {
+      "start": 586.96,
+      "end": 588.96,
+      "text": " I will tell you everything."
+    },
+    {
+      "start": 588.96,
+      "end": 590.96,
+      "text": " And what does this CSS mean here?"
+    },
+    {
+      "start": 590.96,
+      "end": 592.96,
+      "text": " Why did I write CSS by inspecting?"
+    },
+    {
+      "start": 592.96,
+      "end": 594.96,
+      "text": " I will tell you everything."
+    },
+    {
+      "start": 594.96,
+      "end": 596.96,
+      "text": " I will reload it."
+    },
+    {
+      "start": 596.96,
+      "end": 598.96,
+      "text": " We will see all this in the CSS section."
+    },
+    {
+      "start": 598.96,
+      "end": 600.96,
+      "text": " If you have not accessed this playlist yet,"
+    },
+    {
+      "start": 600.96,
+      "end": 602.96,
+      "text": " then do it."
+    },
+    {
+      "start": 602.96,
+      "end": 604.96,
+      "text": " Click here and save it."
+    },
+    {
+      "start": 604.96,
+      "end": 606.96,
+      "text": " I am uploading all the code."
+    },
+    {
+      "start": 606.96,
+      "end": 608.96,
+      "text": " So as you move forward in the videos,"
+    },
+    {
+      "start": 608.96,
+      "end": 610.96,
+      "text": " you will get all the code here video wise."
+    },
+    {
+      "start": 610.96,
+      "end": 612.96,
+      "text": " Do start this repository if you have not done it yet."
+    },
+    {
+      "start": 612.96,
+      "end": 614.96,
+      "text": " And like the video along with it."
+    },
+    {
+      "start": 614.96,
+      "end": 616.96,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "start": 616.96,
+      "end": 618.96,
+      "text": " And I will see you next time."
+    },
+    {
+      "start": 618.96,
+      "end": 640.96,
+      "text": " Outro Music."
+    }
+  ],
+  "full_text": "What's up guys, you are in the 11th video of the Sigma Web Development course. We have completed 10 videos. So one like is enough for the consistency of all of us. In today's video, we will see about Semantic Tags. Because they are very important for SEO. And to understand the structure of the overall website, search engines are very happy to see this structure. That means overall SEO of your website is going to be very good if you use these tags. What are these tags? Why are these tags? How to use them? What are the benefits? We will see in this video. Let's go to the computer screen. Let's roll the intro. Intro So guys, I would like to tell you what are Semantic Tags? Here you can see that I have made a folder named Video 11. And here I have set the title by putting a boilerplate template of index.html. By putting an h1, I am going to set this image and preview it here. So this is the image. To explain a little, I will tell you what are Semantic Tags? Semantic Tags are for browsers and web crawlers who want to understand your website properly. They tell them what is the content of your website? And what is the purpose of which place and which tag? If you don't use Semantic Tags in HTML, then your work will be done. It's not like if you don't use Semantic Tags, then your website won't look good. You can do a good design. But we want to explain to Google and Bing search engines about our website. And if we explain them about our website, then they will be able to understand our website. And they will rank our website on Google, Bing, and respective search engines. And we want that the crawlers should be able to understand our website. And we want that whoever wants to understand our website, they should be able to understand it well. That's why there are some special tags. Like header, nav, main, article, figure. All these are special tags in HTML which help you to structure your website. Now if there is something in the header, then I know that it is a header. That is, it is at the top. If there is something in the footer, then I will understand that the website has started ending from here. This footer has started here. This footer could have been div. But no, if I am using Semantic HTML, then I will use the footer tag. Along with that, where I am in the span tag, I was making my navigation bar. This time I will not make my navigation bar in the span tag. I will make my navigation bar in the nav tag. So these kinds of differences explain our search engines very well about what our website is about. Okay? So I will show you some examples of semantic tags here. And I hope you have understood what semantic tags are. Now look, there are download folders like our computer. Many of you must have a download folder that I don't know, I have come to the world's files. 90% of the files of your computer are in the download folder of many people. But we should not do this. Some people go to such an extent that they start spreading files in their local disk C in the windows folder. And some people keep files in system 32 too. So if you spread your files in your computer, then definitely it is not arranged in one way. But if you arrange it in folders, that you have this file in one folder. If you want to keep a secret file in a folder, you put secret files. You can make a folder called do not open disk. If you can put some of your files in it, then it will be arranged in one way. You have arranged images in one way, you have arranged videos in one way, and let's say you have arranged e-books in one way. So whenever you go to find it, you will get it. So it will be much better for you to understand that folder structure instead of if you are spreading your files throughout the computer. You definitely don't want to spread your files throughout the computer. So I hope you understood this thing that why we use semantic tags. It is very good for our SEO. So SEO is a word, I have not used it yet. But SEO is a very important part of search engine optimization. Using semantic tags. So what happens? Basically, I make your website the way you make it. You just use some special tags. For example, let's say I am making this website. What will I do now? I will comment this image here. I will not comment this. What I will do here is I will make a navbar. First of all, I will say that this is my website header. I have used a header tag. I will make a navbar in it. I will make an unordered list in it. I will make an li in it. I will write home here. I am writing a lot of things like this. And this is my header. So anyone who comes to my website will understand that this is my header. Home, about, contact, whatever I want to write, I can write it here. So this is my header. This is my navbar. It is clearly visible because I have used header and nav tags. So I write about here. And I write contact here. So I wrote home here, about here, and I wrote contact here. So I hope you understood this thing. Now if I want a footer, if I want to make a footer, my main content will come here after the header. So I will use the main tag. And after this, my footer, I write copyright, cwh, and here I write all rights reserved. Okay? I can write like this. So here copyright, all rights reserved, I wrote all this here. So what I will do is I will cut this. I will put it in the main tag. This is my main content. So first my header will come, then main content will come, then footer will come, as you can see here. And here also you can see, this is the header, this is my main content, this is the footer. So what I did here is I arranged it. In the same way you arrange your files, in different folders, I arranged my HTML tags here. So we understood about the header tag that it is used to represent the top section of a webpage, which is the header. Then after this, nav, which is in the navigation menu of our page, we will put it in the nav tag, ideally. Article indicates a self-containing piece of content such as blog post or news article. If you want to put a particular self-contained piece of content, then put it in the article tag. Section represents a thematic grouping. Suppose one section is talking about one thing of your page, then the other section will talk about something else. Aside means if anything is lying on the side, then it is used as an aside tag. So here you can see, typically used for sidebars or content that is tangentially related to the main content. Like what you can do on the aside tag is that you have to put a side note, you have to put about the author, you must have seen many blogs in which side is also written about the author. So you can put such things in the aside tag. Then after this we have footer tag, I told you about it. If you want to put copyright information, or if you want to put some important links of the website, then you can put it in the footer. Then after this, figure and fig caption. What is figure and fig caption? Whenever you want to use images, diagrams, charts, you can use figure and fig caption. In the main, the main content area like the main content area of our page was this, we put it in the main tag. Then there is also a time tag, which represents time related information. So you can use the time tag, you can put date, time or anything in it. So I hope you understood this thing. So this SEO is used to enhance, accessibility is used to improve. And if the browser wants to take a decision about any of our page, let's say there is a browser, it has a new feature that it will read our content aloud. Like there is a feature in the edge. So the browser can decide that I am reading the content aloud. Now think about it, if someone wants to read this page aloud, then how will he read it aloud? You don't want to read aloud like this. You want the main content to be read. HTML, semantic tags, HTML5 introduced, arranged, semantic tags and so on. The first versions of our HTML did not have semantic tags. Semantic tags were introduced from HTML5. And the most important reason to introduce semantic tags in HTML5 is to arrange things. So that the browser or the content that is being parsed, which is looking at the code of our content, whether it is a browser, crawler, google, bing, search engines or any preview you want to generate, like you put URL on Twitter, it wants to generate a preview. If there are such things, then you will want your content to be understood well. So if you want your content to be understood well, then you will use semantic tags. Here this image is explaining very well that if you write HTML without semantic tags, then you will write like this. This image you are seeing, this is a header, this is a nav, this is an aside. How to throw one thing aside, we will do all this with CSS. Don't be confused, this is not used for styling. Because many people are confused that aside tag is used to aside things. No, it is not at all. You will have to style things with CSS. But here your content can be understood in a way, which is the main content, which is the header, which is the footer. That's why semantic tags are made. Semantic tags do not do any magic. Semantic tags are made only for accessibility and to understand your page. Now here are some examples that you can see. I have given an example of header and footer tag. What will happen inside the header? Here you see that you will ideally put your navigation bar inside the header and then style it with CSS. I will show you a very quick styling. We will talk about styling later. But many people must be confused that how will this navigation bar be horizontal? If you want to make the navigation bar horizontal, then I will write some CSS here. I will tell you why CSS works here. So you see, I have flexed the display. So it happened like this. So a lot is going to happen in the coming videos. So don't worry at all about this. We didn't do this, we didn't do that. I will tell you everything. And what does this CSS mean here? Why did I write CSS by inspecting? I will tell you everything. I will reload it. We will see all this in the CSS section. If you have not accessed this playlist yet, then do it. Click here and save it. I am uploading all the code. So as you move forward in the videos, you will get all the code here video wise. Do start this repository if you have not done it yet. And like the video along with it. Thank you so much guys for watching this video. And I will see you next time. Outro Music."
+}

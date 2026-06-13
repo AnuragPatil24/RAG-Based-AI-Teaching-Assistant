@@ -1,0 +1,4950 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 2.64,
+      "text": " In the last video, you guys gave me a lot of love."
+    },
+    {
+      "start": 2.64,
+      "end": 5.04,
+      "text": " It's my pleasure to keep this course free."
+    },
+    {
+      "start": 5.04,
+      "end": 6.68,
+      "text": " I deserve a like for this free course."
+    },
+    {
+      "start": 6.68,
+      "end": 8.36,
+      "text": " You know, when I started web development,"
+    },
+    {
+      "start": 8.36,
+      "end": 10.76,
+      "text": " there was no comprehensive course of this quality."
+    },
+    {
+      "start": 10.76,
+      "end": 13.48,
+      "text": " Forget free or paid, there was no such course."
+    },
+    {
+      "start": 13.48,
+      "end": 17.68,
+      "text": " So I can understand how important it is for some people to be free of this course."
+    },
+    {
+      "start": 17.68,
+      "end": 20.04,
+      "text": " And trust me, I live up to the expectations."
+    },
+    {
+      "start": 20.04,
+      "end": 21.68,
+      "text": " With that said, like this video"
+    },
+    {
+      "start": 21.68,
+      "end": 24.44,
+      "text": " because in this video, we are going to make our first website."
+    },
+    {
+      "start": 24.44,
+      "end": 28.92,
+      "text": " And in this video, I am going to order iPhone 15 Pro Max."
+    },
+    {
+      "start": 28.92,
+      "end": 31.92,
+      "text": " Why? How? What will happen? We will see that in the next video."
+    },
+    {
+      "start": 31.92,
+      "end": 35.32,
+      "text": " For many of you, this will be the first website of your life."
+    },
+    {
+      "start": 35.32,
+      "end": 36.64,
+      "text": " So it's going to be fun."
+    },
+    {
+      "start": 36.64,
+      "end": 38.0,
+      "text": " You guys are excited, right?"
+    },
+    {
+      "start": 38.0,
+      "end": 39.400000000000006,
+      "text": " Write in the comment, I am excited."
+    },
+    {
+      "start": 39.400000000000006,
+      "end": 41.160000000000004,
+      "text": " And whatever I am excited will write in the comment,"
+    },
+    {
+      "start": 41.160000000000004,
+      "end": 43.52,
+      "text": " I will give heart to all those comments."
+    },
+    {
+      "start": 43.52,
+      "end": 47.92,
+      "text": " In this video, we will learn to link an HTML website with CSS and JavaScript."
+    },
+    {
+      "start": 47.92,
+      "end": 50.120000000000005,
+      "text": " Along with that, in this video, I am going to give you guys"
+    },
+    {
+      "start": 50.120000000000005,
+      "end": 53.24,
+      "text": " notes, cheat sheets, and many more resources."
+    },
+    {
+      "start": 53.24,
+      "end": 56.88,
+      "text": " I will tell you guys some techniques that I have learned in years."
+    },
+    {
+      "start": 56.88,
+      "end": 60.92,
+      "text": " And it will literally make your web development speed 10x."
+    },
+    {
+      "start": 60.92,
+      "end": 64.52000000000001,
+      "text": " In this video, we will also see how to make our VS Code awesome."
+    },
+    {
+      "start": 64.52000000000001,
+      "end": 67.56,
+      "text": " So that your VS Code screen will look killer."
+    },
+    {
+      "start": 67.56,
+      "end": 69.56,
+      "text": " In this video, I will also tell you guys"
+    },
+    {
+      "start": 69.56,
+      "end": 72.04,
+      "text": " how to earn money from web development."
+    },
+    {
+      "start": 72.04,
+      "end": 73.96000000000001,
+      "text": " So let's start with full energy."
+    },
+    {
+      "start": 73.96000000000001,
+      "end": 75.24000000000001,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 75.24,
+      "end": 84.83999999999999,
+      "text": " 🎶Music🎶"
+    },
+    {
+      "start": 84.83999999999999,
+      "end": 87.24,
+      "text": " Alright guys, so we have come to our computer screen."
+    },
+    {
+      "start": 87.24,
+      "end": 89.39999999999999,
+      "text": " Before moving forward in the video, I would like to tell you all"
+    },
+    {
+      "start": 89.39999999999999,
+      "end": 90.88,
+      "text": " that do access this playlist."
+    },
+    {
+      "start": 90.88,
+      "end": 93.6,
+      "text": " Secondly, we are very close to 5 million subscribers."
+    },
+    {
+      "start": 93.6,
+      "end": 96.47999999999999,
+      "text": " So if you haven't hit the subscribe button yet, then do it."
+    },
+    {
+      "start": 96.47999999999999,
+      "end": 99.36,
+      "text": " In today's video, we are going to make our first website,"
+    },
+    {
+      "start": 99.36,
+      "end": 101.88,
+      "text": " as I have already told you."
+    },
+    {
+      "start": 101.92,
+      "end": 106.0,
+      "text": " The first thing we will do is to customize our VS Code."
+    },
+    {
+      "start": 106.0,
+      "end": 110.92,
+      "text": " So this is the folder in which we started our web development series."
+    },
+    {
+      "start": 110.92,
+      "end": 114.16,
+      "text": " Now I have to give you guys the source code of this web development series."
+    },
+    {
+      "start": 114.16,
+      "end": 116.03999999999999,
+      "text": " So I will configure Git here."
+    },
+    {
+      "start": 116.03999999999999,
+      "end": 118.88,
+      "text": " Now it is not necessary for you to know about Git."
+    },
+    {
+      "start": 118.88,
+      "end": 122.39999999999999,
+      "text": " But I will fire the GitHub desktop here."
+    },
+    {
+      "start": 122.39999999999999,
+      "end": 127.08,
+      "text": " And what I will do here is that I will add a new repository."
+    },
+    {
+      "start": 127.08,
+      "end": 128.8,
+      "text": " I will click on add here."
+    },
+    {
+      "start": 128.8,
+      "end": 130.96,
+      "text": " I will click on create new repository."
+    },
+    {
+      "start": 131.0,
+      "end": 134.56,
+      "text": " I will name it Sigma Web Dev Codes."
+    },
+    {
+      "start": 134.56,
+      "end": 136.48000000000002,
+      "text": " And this is our folder."
+    },
+    {
+      "start": 136.48000000000002,
+      "end": 138.28,
+      "text": " So I will select this folder."
+    },
+    {
+      "start": 138.28,
+      "end": 140.68,
+      "text": " I will initialize this repository with readme."
+    },
+    {
+      "start": 140.68,
+      "end": 143.24,
+      "text": " And I will write source code for Sigma Web Development Codes here."
+    },
+    {
+      "start": 143.24,
+      "end": 144.72,
+      "text": " I will click on create repository."
+    },
+    {
+      "start": 144.72,
+      "end": 146.88,
+      "text": " By doing this, a repository will be created here"
+    },
+    {
+      "start": 146.88,
+      "end": 148.96,
+      "text": " whose name is Sigma Web Dev Codes."
+    },
+    {
+      "start": 148.96,
+      "end": 153.4,
+      "text": " I will put all the things that were relevant from the first video here."
+    },
+    {
+      "start": 153.4,
+      "end": 155.92000000000002,
+      "text": " So these two files were relevant from the first video."
+    },
+    {
+      "start": 155.92000000000002,
+      "end": 157.68,
+      "text": " So I will name it video 1."
+    },
+    {
+      "start": 157.68,
+      "end": 159.12,
+      "text": " Right click, new folder."
+    },
+    {
+      "start": 159.24,
+      "end": 160.88,
+      "text": " I will make it video 1 here."
+    },
+    {
+      "start": 160.88,
+      "end": 163.6,
+      "text": " And I will move these two files to the video 1 folder."
+    },
+    {
+      "start": 163.6,
+      "end": 165.52,
+      "text": " I am not pushing all these videos on Git."
+    },
+    {
+      "start": 165.52,
+      "end": 166.56,
+      "text": " These are sample videos."
+    },
+    {
+      "start": 166.56,
+      "end": 168.12,
+      "text": " You can use your sample videos."
+    },
+    {
+      "start": 168.12,
+      "end": 171.24,
+      "text": " So now whatever the source code will be, I will keep updating it here."
+    },
+    {
+      "start": 171.24,
+      "end": 173.24,
+      "text": " And I will keep pushing it on Git here."
+    },
+    {
+      "start": 173.24,
+      "end": 175.24,
+      "text": " Now how do we push it on Git here?"
+    },
+    {
+      "start": 175.24,
+      "end": 177.20000000000002,
+      "text": " You guys don't need to learn this."
+    },
+    {
+      "start": 177.20000000000002,
+      "end": 178.6,
+      "text": " But this procedure is very simple."
+    },
+    {
+      "start": 178.6,
+      "end": 179.48000000000002,
+      "text": " Why do we use Git?"
+    },
+    {
+      "start": 179.48000000000002,
+      "end": 183.52,
+      "text": " I would like to tell you that Git is used by web developers."
+    },
+    {
+      "start": 183.52,
+      "end": 185.44,
+      "text": " We use it by general coders."
+    },
+    {
+      "start": 185.6,
+      "end": 189.88,
+      "text": " When they have to collaborate their code with other people."
+    },
+    {
+      "start": 189.88,
+      "end": 192.44,
+      "text": " So what will happen is that you will work with many programmers."
+    },
+    {
+      "start": 192.44,
+      "end": 196.48,
+      "text": " And those programmers will collaborate with your source code."
+    },
+    {
+      "start": 196.48,
+      "end": 200.16,
+      "text": " And to do this kind of collaboration, they will also push some code."
+    },
+    {
+      "start": 200.16,
+      "end": 201.76,
+      "text": " You will also push some code."
+    },
+    {
+      "start": 201.76,
+      "end": 203.68,
+      "text": " Maybe one person is editing a file."
+    },
+    {
+      "start": 203.68,
+      "end": 205.04,
+      "text": " One person is editing another file."
+    },
+    {
+      "start": 205.04,
+      "end": 207.04,
+      "text": " So GitHub comes into use here."
+    },
+    {
+      "start": 207.04,
+      "end": 208.64,
+      "text": " And what is GitHub Desktop?"
+    },
+    {
+      "start": 208.64,
+      "end": 212.68,
+      "text": " GitHub Desktop is a utility to use Git."
+    },
+    {
+      "start": 212.72,
+      "end": 215.72,
+      "text": " The difference between Git and GitHub is that Git is an open source."
+    },
+    {
+      "start": 215.72,
+      "end": 217.92000000000002,
+      "text": " But GitHub is a Microsoft owned company."
+    },
+    {
+      "start": 217.92000000000002,
+      "end": 223.32,
+      "text": " Which helps you to host repositories on your web interface using Git."
+    },
+    {
+      "start": 223.32,
+      "end": 225.92000000000002,
+      "text": " I will tell you more about Git in the coming videos."
+    },
+    {
+      "start": 225.92000000000002,
+      "end": 229.64000000000001,
+      "text": " But I am pushing this repository on my GitHub account."
+    },
+    {
+      "start": 229.64000000000001,
+      "end": 232.56,
+      "text": " So you will get the link of the repository in the description."
+    },
+    {
+      "start": 232.56,
+      "end": 236.64000000000001,
+      "text": " So as I will give you links, you will get all the code if you follow it."
+    },
+    {
+      "start": 236.64000000000001,
+      "end": 238.08,
+      "text": " And I will talk about it later."
+    },
+    {
+      "start": 238.08,
+      "end": 240.56,
+      "text": " I am making this video, the course, impact."
+    },
+    {
+      "start": 240.56,
+      "end": 243.8,
+      "text": " So that absolute beginners can follow it."
+    },
+    {
+      "start": 243.8,
+      "end": 249.56,
+      "text": " So as I click on the published repository, this code will sync with my GitHub account."
+    },
+    {
+      "start": 249.56,
+      "end": 253.56,
+      "text": " So all the code that I am going to upload here will go to my GitHub account."
+    },
+    {
+      "start": 253.56,
+      "end": 254.44,
+      "text": " And it will keep on syncing."
+    },
+    {
+      "start": 254.44,
+      "end": 256.2,
+      "text": " The changes that will be here will be there."
+    },
+    {
+      "start": 256.2,
+      "end": 259.04,
+      "text": " If someone has made changes there, I can pull it here."
+    },
+    {
+      "start": 259.04,
+      "end": 262.04,
+      "text": " I can click here and pull it by doing fetch origin."
+    },
+    {
+      "start": 262.04,
+      "end": 263.32,
+      "text": " I will teach you all this."
+    },
+    {
+      "start": 263.32,
+      "end": 264.96,
+      "text": " I will dedicate a whole video to Git."
+    },
+    {
+      "start": 264.96,
+      "end": 266.04,
+      "text": " You don't take tension."
+    },
+    {
+      "start": 266.04,
+      "end": 268.36,
+      "text": " I did this thing so that I can give you code."
+    },
+    {
+      "start": 268.36,
+      "end": 270.28,
+      "text": " Now I will make a folder named video2 here."
+    },
+    {
+      "start": 270.28,
+      "end": 272.28,
+      "text": " And I will go inside this video2 folder."
+    },
+    {
+      "start": 272.28,
+      "end": 275.47999999999996,
+      "text": " I will press shift right click and open with VS code."
+    },
+    {
+      "start": 275.47999999999996,
+      "end": 276.64,
+      "text": " So here is open with code."
+    },
+    {
+      "start": 276.64,
+      "end": 280.76,
+      "text": " You will get this option if you have installed VS code as I said."
+    },
+    {
+      "start": 280.76,
+      "end": 283.76,
+      "text": " If you have made some changes and you have not checked,"
+    },
+    {
+      "start": 283.76,
+      "end": 286.28,
+      "text": " that checkbox which I showed you, you may have a problem."
+    },
+    {
+      "start": 286.28,
+      "end": 289.0,
+      "text": " So we will do this no, we will dismiss the notification."
+    },
+    {
+      "start": 289.0,
+      "end": 293.76,
+      "text": " Now whatever file I make here, like I will make index.html here,"
+    },
+    {
+      "start": 293.76,
+      "end": 295.76,
+      "text": " that file will be made here too."
+    },
+    {
+      "start": 295.76,
+      "end": 297.08,
+      "text": " So everyone knows about this now."
+    },
+    {
+      "start": 297.08,
+      "end": 298.68,
+      "text": " I know there are a lot of intermediate people here"
+    },
+    {
+      "start": 298.68,
+      "end": 301.56,
+      "text": " who are saying that we already know all these things."
+    },
+    {
+      "start": 301.56,
+      "end": 303.44,
+      "text": " But I am making this course according to this"
+    },
+    {
+      "start": 303.44,
+      "end": 305.24,
+      "text": " that all beginners can also follow along."
+    },
+    {
+      "start": 305.24,
+      "end": 306.64,
+      "text": " So I will make three files here."
+    },
+    {
+      "start": 306.64,
+      "end": 308.64,
+      "text": " One I made here index.html."
+    },
+    {
+      "start": 308.64,
+      "end": 311.64,
+      "text": " The second file I am going to make is style.css."
+    },
+    {
+      "start": 311.64,
+      "end": 314.64,
+      "text": " And I am going to make the third file script.js."
+    },
+    {
+      "start": 314.64,
+      "end": 316.96,
+      "text": " And the name of these files can be anything."
+    },
+    {
+      "start": 316.96,
+      "end": 320.15999999999997,
+      "text": " But I just want to keep these files self-explanatory."
+    },
+    {
+      "start": 320.15999999999997,
+      "end": 322.15999999999997,
+      "text": " By looking at their name, you will know what they are doing."
+    },
+    {
+      "start": 322.16,
+      "end": 327.16,
+      "text": " Index.html, script.js, JavaScript file, style.css,"
+    },
+    {
+      "start": 327.16,
+      "end": 328.40000000000003,
+      "text": " a style sheet."
+    },
+    {
+      "start": 328.40000000000003,
+      "end": 330.0,
+      "text": " So I made these three files here."
+    },
+    {
+      "start": 330.0,
+      "end": 332.72,
+      "text": " I will go to index.html and put an exclamation mark."
+    },
+    {
+      "start": 332.72,
+      "end": 335.0,
+      "text": " And as soon as I put an exclamation mark,"
+    },
+    {
+      "start": 335.0,
+      "end": 337.40000000000003,
+      "text": " you see this code has come here."
+    },
+    {
+      "start": 337.40000000000003,
+      "end": 340.64000000000004,
+      "text": " I will click on view word wrap so that you can see this code."
+    },
+    {
+      "start": 340.64000000000004,
+      "end": 343.28000000000003,
+      "text": " The horizontal scroll bar moves away from the word wrap."
+    },
+    {
+      "start": 343.28000000000003,
+      "end": 344.8,
+      "text": " I checked the word wrap here."
+    },
+    {
+      "start": 344.8,
+      "end": 349.20000000000005,
+      "text": " So now you see here that we will understand this code."
+    },
+    {
+      "start": 349.24,
+      "end": 352.71999999999997,
+      "text": " But for now, you understand that this code is HTML code."
+    },
+    {
+      "start": 352.71999999999997,
+      "end": 355.92,
+      "text": " We use it to make a website."
+    },
+    {
+      "start": 355.92,
+      "end": 358.8,
+      "text": " Now come to the extensions tab of VS Code."
+    },
+    {
+      "start": 358.8,
+      "end": 363.48,
+      "text": " Extensions are used to enhance the functionality of VS Code."
+    },
+    {
+      "start": 363.48,
+      "end": 368.24,
+      "text": " We use extensions to make VS Code better."
+    },
+    {
+      "start": 368.24,
+      "end": 373.4,
+      "text": " The extensions of VS Code help us write code."
+    },
+    {
+      "start": 373.4,
+      "end": 375.28,
+      "text": " So which extension will we use?"
+    },
+    {
+      "start": 375.28,
+      "end": 378.32,
+      "text": " First of all, I will put some extensions here"
+    },
+    {
+      "start": 378.32,
+      "end": 380.56,
+      "text": " which will make our VS Code killer."
+    },
+    {
+      "start": 380.56,
+      "end": 382.48,
+      "text": " If your friends see it, they will say,"
+    },
+    {
+      "start": 382.48,
+      "end": 383.92,
+      "text": " what is this?"
+    },
+    {
+      "start": 383.92,
+      "end": 388.4,
+      "text": " So what I will do here is VS Code icons."
+    },
+    {
+      "start": 388.4,
+      "end": 390.32,
+      "text": " There is an extension called VS Code icons"
+    },
+    {
+      "start": 390.32,
+      "end": 392.28,
+      "text": " which I will install as soon as I do."
+    },
+    {
+      "start": 392.28,
+      "end": 395.52,
+      "text": " You will get to know that whatever file it is,"
+    },
+    {
+      "start": 395.52,
+      "end": 396.96,
+      "text": " like you are seeing here, its icon has come."
+    },
+    {
+      "start": 396.96,
+      "end": 397.84,
+      "text": " The icon was not coming earlier."
+    },
+    {
+      "start": 397.84,
+      "end": 399.36,
+      "text": " If you look at the video behind,"
+    },
+    {
+      "start": 399.36,
+      "end": 402.52,
+      "text": " you can see all these icons here."
+    },
+    {
+      "start": 402.52,
+      "end": 404.76,
+      "text": " Thanks for installing VS Code icons."
+    },
+    {
+      "start": 404.76,
+      "end": 406.84,
+      "text": " I will activate it here."
+    },
+    {
+      "start": 406.84,
+      "end": 410.2,
+      "text": " And here you can see that our icons are looking good."
+    },
+    {
+      "start": 410.2,
+      "end": 411.88,
+      "text": " In the coming time, if we make a folder,"
+    },
+    {
+      "start": 411.88,
+      "end": 412.88,
+      "text": " like if I made a folder,"
+    },
+    {
+      "start": 412.88,
+      "end": 413.88,
+      "text": " then this kind of icon will come."
+    },
+    {
+      "start": 413.88,
+      "end": 415.35999999999996,
+      "text": " So these icons look good."
+    },
+    {
+      "start": 415.35999999999996,
+      "end": 417.15999999999997,
+      "text": " Come back to the extensions tab."
+    },
+    {
+      "start": 417.15999999999997,
+      "end": 419.12,
+      "text": " And here are a lot of good themes"
+    },
+    {
+      "start": 419.12,
+      "end": 420.67999999999995,
+      "text": " that you can use."
+    },
+    {
+      "start": 420.67999999999995,
+      "end": 423.08,
+      "text": " There are some themes, Jellyfish theme,"
+    },
+    {
+      "start": 423.08,
+      "end": 424.32,
+      "text": " one is GitHub theme,"
+    },
+    {
+      "start": 424.32,
+      "end": 425.55999999999995,
+      "text": " there are a lot of themes."
+    },
+    {
+      "start": 425.55999999999995,
+      "end": 427.0,
+      "text": " You can use these themes."
+    },
+    {
+      "start": 427.0,
+      "end": 429.76,
+      "text": " But I can only put one theme at a time."
+    },
+    {
+      "start": 429.76,
+      "end": 431.2,
+      "text": " This is the default VS Code theme"
+    },
+    {
+      "start": 431.2,
+      "end": 434.59999999999997,
+      "text": " which shows you VS Code in this way."
+    },
+    {
+      "start": 434.6,
+      "end": 436.96000000000004,
+      "text": " Now if I change my theme,"
+    },
+    {
+      "start": 436.96000000000004,
+      "end": 439.56,
+      "text": " then my VS Code will look different."
+    },
+    {
+      "start": 439.56,
+      "end": 442.0,
+      "text": " I will show you which one I will prefer"
+    },
+    {
+      "start": 442.0,
+      "end": 443.24,
+      "text": " when it comes to theme."
+    },
+    {
+      "start": 443.24,
+      "end": 444.88,
+      "text": " First of all, I will show you GitHub theme"
+    },
+    {
+      "start": 444.88,
+      "end": 447.20000000000005,
+      "text": " here how it looks."
+    },
+    {
+      "start": 447.20000000000005,
+      "end": 449.56,
+      "text": " So GitHub theme is an official theme"
+    },
+    {
+      "start": 449.56,
+      "end": 451.12,
+      "text": " provided by GitHub."
+    },
+    {
+      "start": 451.12,
+      "end": 452.68,
+      "text": " Now look here, GitHub dark,"
+    },
+    {
+      "start": 452.68,
+      "end": 454.40000000000003,
+      "text": " GitHub light,"
+    },
+    {
+      "start": 454.40000000000003,
+      "end": 455.84000000000003,
+      "text": " GitHub dimmed,"
+    },
+    {
+      "start": 455.84000000000003,
+      "end": 456.88,
+      "text": " GitHub colorblind."
+    },
+    {
+      "start": 456.88,
+      "end": 458.40000000000003,
+      "text": " I like this one a little better"
+    },
+    {
+      "start": 458.40000000000003,
+      "end": 460.20000000000005,
+      "text": " because the colors in it,"
+    },
+    {
+      "start": 460.20000000000005,
+      "end": 462.20000000000005,
+      "text": " sorry, I don't like this one."
+    },
+    {
+      "start": 462.20000000000005,
+      "end": 463.68,
+      "text": " I will choose GitHub dark here."
+    },
+    {
+      "start": 463.68,
+      "end": 464.64,
+      "text": " I will choose this one"
+    },
+    {
+      "start": 464.64,
+      "end": 466.84000000000003,
+      "text": " because the colors here are different."
+    },
+    {
+      "start": 466.84000000000003,
+      "end": 469.68,
+      "text": " Another theme that is liked"
+    },
+    {
+      "start": 469.68,
+      "end": 470.56,
+      "text": " is Jellyfish."
+    },
+    {
+      "start": 470.56,
+      "end": 472.04,
+      "text": " And here Jellyfish theme"
+    },
+    {
+      "start": 472.04,
+      "end": 473.48,
+      "text": " is liked by a lot of people."
+    },
+    {
+      "start": 473.48,
+      "end": 474.6,
+      "text": " If I install this,"
+    },
+    {
+      "start": 474.6,
+      "end": 476.24,
+      "text": " then your VS Code will look like this."
+    },
+    {
+      "start": 476.24,
+      "end": 477.56,
+      "text": " You can see Jellyfish"
+    },
+    {
+      "start": 477.56,
+      "end": 478.8,
+      "text": " will look like this."
+    },
+    {
+      "start": 478.8,
+      "end": 480.04,
+      "text": " After this, there is a material theme"
+    },
+    {
+      "start": 480.04,
+      "end": 481.36,
+      "text": " which is also very popular."
+    },
+    {
+      "start": 481.36,
+      "end": 484.24,
+      "text": " And if I use material theme here,"
+    },
+    {
+      "start": 484.24,
+      "end": 485.16,
+      "text": " material theme"
+    },
+    {
+      "start": 485.16,
+      "end": 486.48,
+      "text": " and material theme icons,"
+    },
+    {
+      "start": 486.48,
+      "end": 488.32,
+      "text": " we had to install this material theme."
+    },
+    {
+      "start": 488.32,
+      "end": 490.16,
+      "text": " If you have also installed material theme icons,"
+    },
+    {
+      "start": 490.16,
+      "end": 492.16,
+      "text": " then you can change your icons"
+    },
+    {
+      "start": 492.16,
+      "end": 493.56,
+      "text": " to control which extension."
+    },
+    {
+      "start": 493.56,
+      "end": 495.08,
+      "text": " And here we have installed"
+    },
+    {
+      "start": 495.08,
+      "end": 496.72,
+      "text": " a lot of extensions."
+    },
+    {
+      "start": 496.72,
+      "end": 497.44,
+      "text": " I will also tell you"
+    },
+    {
+      "start": 497.44,
+      "end": 499.08,
+      "text": " how to delete extensions."
+    },
+    {
+      "start": 499.08,
+      "end": 500.08,
+      "text": " Here I am showing VS Code"
+    },
+    {
+      "start": 500.08,
+      "end": 501.76,
+      "text": " material theme icons like this."
+    },
+    {
+      "start": 501.76,
+      "end": 502.92,
+      "text": " And if you want,"
+    },
+    {
+      "start": 502.92,
+      "end": 504.64,
+      "text": " you can use VS Code icons."
+    },
+    {
+      "start": 504.64,
+      "end": 507.0,
+      "text": " If I want the material theme icon"
+    },
+    {
+      "start": 507.0,
+      "end": 508.48,
+      "text": " to be removed,"
+    },
+    {
+      "start": 508.48,
+      "end": 509.72,
+      "text": " then what I will do here is"
+    },
+    {
+      "start": 509.72,
+      "end": 510.92,
+      "text": " I will remove it like this."
+    },
+    {
+      "start": 510.92,
+      "end": 514.0,
+      "text": " And all my extensions are visible here."
+    },
+    {
+      "start": 514.0,
+      "end": 515.88,
+      "text": " Like material theme icon."
+    },
+    {
+      "start": 515.88,
+      "end": 519.44,
+      "text": " And I want to use this one,"
+    },
+    {
+      "start": 519.44,
+      "end": 520.24,
+      "text": " then I will select it."
+    },
+    {
+      "start": 520.24,
+      "end": 520.76,
+      "text": " And if I want,"
+    },
+    {
+      "start": 520.76,
+      "end": 522.08,
+      "text": " I can also uninstall it."
+    },
+    {
+      "start": 522.08,
+      "end": 523.6800000000001,
+      "text": " And sometimes when we uninstall anything,"
+    },
+    {
+      "start": 523.6800000000001,
+      "end": 524.64,
+      "text": " then reload is required."
+    },
+    {
+      "start": 524.64,
+      "end": 526.76,
+      "text": " So I have to click on reload required."
+    },
+    {
+      "start": 526.76,
+      "end": 528.36,
+      "text": " And when I click on reload required,"
+    },
+    {
+      "start": 528.36,
+      "end": 529.9200000000001,
+      "text": " then my VS Code will be reloaded."
+    },
+    {
+      "start": 529.9200000000001,
+      "end": 530.76,
+      "text": " So you can customize your VS Code"
+    },
+    {
+      "start": 530.76,
+      "end": 532.32,
+      "text": " according to your needs."
+    },
+    {
+      "start": 532.32,
+      "end": 535.12,
+      "text": " I will select my VS Code icons"
+    },
+    {
+      "start": 535.12,
+      "end": 537.0400000000001,
+      "text": " here so that my icons"
+    },
+    {
+      "start": 537.0400000000001,
+      "end": 538.32,
+      "text": " look like this."
+    },
+    {
+      "start": 538.32,
+      "end": 539.1600000000001,
+      "text": " I like this a little."
+    },
+    {
+      "start": 539.1600000000001,
+      "end": 540.8000000000001,
+      "text": " I also like jellyfish theme a lot."
+    },
+    {
+      "start": 540.8000000000001,
+      "end": 542.0,
+      "text": " After this, there is another extension"
+    },
+    {
+      "start": 542.0,
+      "end": 543.2,
+      "text": " whose name is Prettier."
+    },
+    {
+      "start": 543.2,
+      "end": 544.96,
+      "text": " I will not install it either."
+    },
+    {
+      "start": 544.96,
+      "end": 547.2800000000001,
+      "text": " But I just want to tell you."
+    },
+    {
+      "start": 547.2800000000001,
+      "end": 549.12,
+      "text": " There is another extension ES7."
+    },
+    {
+      "start": 549.12,
+      "end": 550.0,
+      "text": " When we react,"
+    },
+    {
+      "start": 550.0,
+      "end": 550.84,
+      "text": " then you will know."
+    },
+    {
+      "start": 550.84,
+      "end": 552.6,
+      "text": " And yes, we will react in this course."
+    },
+    {
+      "start": 552.6,
+      "end": 553.88,
+      "text": " For all those asking."
+    },
+    {
+      "start": 553.88,
+      "end": 554.88,
+      "text": " Sorry for the spoilers,"
+    },
+    {
+      "start": 554.88,
+      "end": 556.32,
+      "text": " but we are going to react in this course."
+    },
+    {
+      "start": 556.32,
+      "end": 558.32,
+      "text": " So here is ES7 plus react,"
+    },
+    {
+      "start": 558.32,
+      "end": 559.96,
+      "text": " Redux, React Native Snippets."
+    },
+    {
+      "start": 559.96,
+      "end": 561.2,
+      "text": " This extension gives you"
+    },
+    {
+      "start": 561.2,
+      "end": 562.32,
+      "text": " React snippets."
+    },
+    {
+      "start": 562.32,
+      "end": 564.5600000000001,
+      "text": " We will use it when we react."
+    },
+    {
+      "start": 564.5600000000001,
+      "end": 566.48,
+      "text": " We will not install it for now."
+    },
+    {
+      "start": 566.48,
+      "end": 568.6,
+      "text": " But now the most important"
+    },
+    {
+      "start": 568.6,
+      "end": 571.6,
+      "text": " extension is called Live Preview."
+    },
+    {
+      "start": 571.6,
+      "end": 573.08,
+      "text": " We will install this extension"
+    },
+    {
+      "start": 573.08,
+      "end": 573.88,
+      "text": " called Live Preview."
+    },
+    {
+      "start": 573.88,
+      "end": 575.44,
+      "text": " Because this is a very useful extension."
+    },
+    {
+      "start": 575.44,
+      "end": 577.0,
+      "text": " All the extensions I told you"
+    },
+    {
+      "start": 577.0,
+      "end": 579.08,
+      "text": " mostly help you."
+    },
+    {
+      "start": 579.08,
+      "end": 581.64,
+      "text": " To change the look and feel of VS Code."
+    },
+    {
+      "start": 581.64,
+      "end": 583.96,
+      "text": " But the extension I am telling you today,"
+    },
+    {
+      "start": 583.96,
+      "end": 584.6,
+      "text": " Live Preview,"
+    },
+    {
+      "start": 584.6,
+      "end": 586.4000000000001,
+      "text": " you will actually use it."
+    },
+    {
+      "start": 586.4000000000001,
+      "end": 587.9200000000001,
+      "text": " Let's come to our HTML, CSS,"
+    },
+    {
+      "start": 587.9200000000001,
+      "end": 588.9200000000001,
+      "text": " and JavaScript files."
+    },
+    {
+      "start": 588.9200000000001,
+      "end": 590.48,
+      "text": " So here are our HTML, CSS,"
+    },
+    {
+      "start": 590.48,
+      "end": 591.76,
+      "text": " and JavaScript files."
+    },
+    {
+      "start": 591.76,
+      "end": 593.0,
+      "text": " This is the HTML file."
+    },
+    {
+      "start": 593.0,
+      "end": 594.2,
+      "text": " This is some code."
+    },
+    {
+      "start": 594.2,
+      "end": 596.48,
+      "text": " Which tells the website"
+    },
+    {
+      "start": 596.48,
+      "end": 598.48,
+      "text": " how to look."
+    },
+    {
+      "start": 598.48,
+      "end": 599.0400000000001,
+      "text": " Okay."
+    },
+    {
+      "start": 599.0400000000001,
+      "end": 600.08,
+      "text": " So here I am saying that"
+    },
+    {
+      "start": 600.08,
+      "end": 601.36,
+      "text": " the title should have a document."
+    },
+    {
+      "start": 601.36,
+      "end": 602.48,
+      "text": " I will write here."
+    },
+    {
+      "start": 602.48,
+      "end": 604.6800000000001,
+      "text": " Harry's first website."
+    },
+    {
+      "start": 605.96,
+      "end": 607.8000000000001,
+      "text": " Harry's course's first website."
+    },
+    {
+      "start": 607.8399999999999,
+      "end": 609.8,
+      "text": " Harry's course's first website."
+    },
+    {
+      "start": 609.8,
+      "end": 611.4799999999999,
+      "text": " Harry's first website will be a lie."
+    },
+    {
+      "start": 611.4799999999999,
+      "end": 612.1999999999999,
+      "text": " Your first website."
+    },
+    {
+      "start": 612.1999999999999,
+      "end": 613.4799999999999,
+      "text": " You have to write your name in this."
+    },
+    {
+      "start": 613.4799999999999,
+      "end": 613.88,
+      "text": " Okay."
+    },
+    {
+      "start": 613.88,
+      "end": 614.68,
+      "text": " Whatever your name is."
+    },
+    {
+      "start": 614.68,
+      "end": 615.8399999999999,
+      "text": " Key first website."
+    },
+    {
+      "start": 615.8399999999999,
+      "end": 617.56,
+      "text": " And if I write inside the body,"
+    },
+    {
+      "start": 617.56,
+      "end": 620.4,
+      "text": " Hey, this is my first website."
+    },
+    {
+      "start": 620.4,
+      "end": 621.52,
+      "text": " And everyone write congratulations"
+    },
+    {
+      "start": 621.52,
+      "end": 622.4,
+      "text": " in the comment below."
+    },
+    {
+      "start": 622.4,
+      "end": 623.68,
+      "text": " Everyone whose first website it is,"
+    },
+    {
+      "start": 623.68,
+      "end": 625.0,
+      "text": " write congratulations."
+    },
+    {
+      "start": 625.0,
+      "end": 626.92,
+      "text": " Congratulations for my first website."
+    },
+    {
+      "start": 626.92,
+      "end": 627.3199999999999,
+      "text": " Okay."
+    },
+    {
+      "start": 627.3199999999999,
+      "end": 628.76,
+      "text": " And congratulate each other."
+    },
+    {
+      "start": 628.76,
+      "end": 630.64,
+      "text": " Make the atmosphere in the comment section."
+    },
+    {
+      "start": 630.64,
+      "end": 632.4799999999999,
+      "text": " I also come in the comment section."
+    },
+    {
+      "start": 632.4799999999999,
+      "end": 633.04,
+      "text": " Okay."
+    },
+    {
+      "start": 633.04,
+      "end": 634.24,
+      "text": " And I give you all my heart."
+    },
+    {
+      "start": 634.24,
+      "end": 635.4799999999999,
+      "text": " Hey, this is my first website."
+    },
+    {
+      "start": 635.4799999999999,
+      "end": 635.8399999999999,
+      "text": " Okay."
+    },
+    {
+      "start": 635.84,
+      "end": 636.24,
+      "text": " Now."
+    },
+    {
+      "start": 636.96,
+      "end": 638.24,
+      "text": " How do I see it?"
+    },
+    {
+      "start": 638.24,
+      "end": 639.8000000000001,
+      "text": " The biggest question of people is"
+    },
+    {
+      "start": 639.8000000000001,
+      "end": 641.12,
+      "text": " that there are two ways to see."
+    },
+    {
+      "start": 641.12,
+      "end": 642.64,
+      "text": " The extension we have installed."
+    },
+    {
+      "start": 642.64,
+      "end": 643.72,
+      "text": " Live server."
+    },
+    {
+      "start": 643.72,
+      "end": 644.5600000000001,
+      "text": " Live preview."
+    },
+    {
+      "start": 644.5600000000001,
+      "end": 644.88,
+      "text": " Sorry."
+    },
+    {
+      "start": 644.88,
+      "end": 646.08,
+      "text": " First live server also worked."
+    },
+    {
+      "start": 646.08,
+      "end": 648.44,
+      "text": " But Microsoft has released live preview."
+    },
+    {
+      "start": 648.44,
+      "end": 649.84,
+      "text": " So the latest extension."
+    },
+    {
+      "start": 649.84,
+      "end": 651.0400000000001,
+      "text": " I will recommend it."
+    },
+    {
+      "start": 651.0400000000001,
+      "end": 652.1600000000001,
+      "text": " Live server also works."
+    },
+    {
+      "start": 652.1600000000001,
+      "end": 653.96,
+      "text": " But I am not going to run live server."
+    },
+    {
+      "start": 653.96,
+      "end": 655.52,
+      "text": " I am going to use live preview."
+    },
+    {
+      "start": 655.52,
+      "end": 656.76,
+      "text": " After installing live preview."
+    },
+    {
+      "start": 656.76,
+      "end": 658.12,
+      "text": " Here you see this icon."
+    },
+    {
+      "start": 658.12,
+      "end": 658.76,
+      "text": " You are seeing above."
+    },
+    {
+      "start": 658.76,
+      "end": 659.96,
+      "text": " If you click this."
+    },
+    {
+      "start": 659.96,
+      "end": 661.6,
+      "text": " Your website will look like this."
+    },
+    {
+      "start": 661.6,
+      "end": 662.2800000000001,
+      "text": " Now you say that"
+    },
+    {
+      "start": 662.2800000000001,
+      "end": 664.64,
+      "text": " I want to see this website here."
+    },
+    {
+      "start": 664.64,
+      "end": 665.12,
+      "text": " In the browser."
+    },
+    {
+      "start": 665.12,
+      "end": 667.52,
+      "text": " Because my website will be seen in the browser."
+    },
+    {
+      "start": 667.52,
+      "end": 670.24,
+      "text": " So if you want to see this in the browser."
+    },
+    {
+      "start": 670.24,
+      "end": 671.08,
+      "text": " Click here."
+    },
+    {
+      "start": 671.08,
+      "end": 671.88,
+      "text": " Open in browser."
+    },
+    {
+      "start": 671.88,
+      "end": 673.12,
+      "text": " So it will open in the browser."
+    },
+    {
+      "start": 673.12,
+      "end": 674.52,
+      "text": " And I will tell you a fun thing."
+    },
+    {
+      "start": 674.52,
+      "end": 675.72,
+      "text": " Listen to the fun thing too."
+    },
+    {
+      "start": 675.72,
+      "end": 676.84,
+      "text": " You can close it from here."
+    },
+    {
+      "start": 676.84,
+      "end": 678.04,
+      "text": " And you can write here."
+    },
+    {
+      "start": 678.04,
+      "end": 681.4,
+      "text": " Harry's course is good."
+    },
+    {
+      "start": 681.4,
+      "end": 682.12,
+      "text": " Assume you have written."
+    },
+    {
+      "start": 682.12,
+      "end": 682.64,
+      "text": " Okay."
+    },
+    {
+      "start": 682.64,
+      "end": 684.12,
+      "text": " I am praising my course."
+    },
+    {
+      "start": 684.12,
+      "end": 685.44,
+      "text": " But yes, what is it?"
+    },
+    {
+      "start": 685.44,
+      "end": 686.8,
+      "text": " Harry's course is good."
+    },
+    {
+      "start": 686.8,
+      "end": 687.12,
+      "text": " Okay."
+    },
+    {
+      "start": 687.12,
+      "end": 688.36,
+      "text": " I wrote it here."
+    },
+    {
+      "start": 688.36,
+      "end": 690.08,
+      "text": " And you noticed one thing here."
+    },
+    {
+      "start": 690.08,
+      "end": 693.24,
+      "text": " I did not reload this website."
+    },
+    {
+      "start": 693.24,
+      "end": 694.36,
+      "text": " But even after that."
+    },
+    {
+      "start": 694.36,
+      "end": 696.64,
+      "text": " He updated this content here."
+    },
+    {
+      "start": 696.64,
+      "end": 699.48,
+      "text": " Which I wrote in this VS code."
+    },
+    {
+      "start": 699.48,
+      "end": 701.6,
+      "text": " That is, whatever I will write here."
+    },
+    {
+      "start": 701.6,
+      "end": 702.5600000000001,
+      "text": " Without reloading."
+    },
+    {
+      "start": 702.5600000000001,
+      "end": 704.88,
+      "text": " It will be updated here."
+    },
+    {
+      "start": 704.88,
+      "end": 706.52,
+      "text": " Will it be done or not?"
+    },
+    {
+      "start": 706.52,
+      "end": 707.16,
+      "text": " Clap."
+    },
+    {
+      "start": 707.16,
+      "end": 709.72,
+      "text": " What should be the clap for us?"
+    },
+    {
+      "start": 709.72,
+      "end": 710.0,
+      "text": " Okay."
+    },
+    {
+      "start": 710.0,
+      "end": 710.88,
+      "text": " Will be done."
+    },
+    {
+      "start": 710.88,
+      "end": 712.04,
+      "text": " And here."
+    },
+    {
+      "start": 712.04,
+      "end": 714.76,
+      "text": " Hey, this is my first website."
+    },
+    {
+      "start": 714.76,
+      "end": 716.36,
+      "text": " Harry's course is good."
+    },
+    {
+      "start": 716.36,
+      "end": 717.92,
+      "text": " Now I will write here."
+    },
+    {
+      "start": 717.92,
+      "end": 719.88,
+      "text": " Sigma Harry's course is good."
+    },
+    {
+      "start": 719.88,
+      "end": 721.72,
+      "text": " Sigma Harry's course is good."
+    },
+    {
+      "start": 721.72,
+      "end": 723.48,
+      "text": " Sigma Harry's course is good."
+    },
+    {
+      "start": 723.48,
+      "end": 724.28,
+      "text": " Okay."
+    },
+    {
+      "start": 724.28,
+      "end": 726.1600000000001,
+      "text": " So here you have seen."
+    },
+    {
+      "start": 726.1600000000001,
+      "end": 729.12,
+      "text": " How this extension will help us."
+    },
+    {
+      "start": 729.12,
+      "end": 730.08,
+      "text": " If you reload it."
+    },
+    {
+      "start": 730.08,
+      "end": 731.12,
+      "text": " It will not make any difference."
+    },
+    {
+      "start": 731.12,
+      "end": 732.84,
+      "text": " Because it is being reloaded live."
+    },
+    {
+      "start": 732.84,
+      "end": 733.72,
+      "text": " So there are two things."
+    },
+    {
+      "start": 733.72,
+      "end": 735.24,
+      "text": " Sometimes we want."
+    },
+    {
+      "start": 735.24,
+      "end": 736.72,
+      "text": " Our page."
+    },
+    {
+      "start": 736.72,
+      "end": 738.1600000000001,
+      "text": " It will be our preview here."
+    },
+    {
+      "start": 738.1600000000001,
+      "end": 739.08,
+      "text": " I close it."
+    },
+    {
+      "start": 739.08,
+      "end": 741.0400000000001,
+      "text": " So that you can see the code wide."
+    },
+    {
+      "start": 741.0400000000001,
+      "end": 741.9200000000001,
+      "text": " Sometimes we want."
+    },
+    {
+      "start": 741.9200000000001,
+      "end": 742.76,
+      "text": " That our code."
+    },
+    {
+      "start": 742.76,
+      "end": 744.0400000000001,
+      "text": " We can see it here."
+    },
+    {
+      "start": 744.0400000000001,
+      "end": 745.64,
+      "text": " Because we want to see."
+    },
+    {
+      "start": 745.64,
+      "end": 746.76,
+      "text": " Its live preview."
+    },
+    {
+      "start": 746.76,
+      "end": 747.96,
+      "text": " So assume I am writing anything."
+    },
+    {
+      "start": 747.96,
+      "end": 749.44,
+      "text": " Harry's course is good."
+    },
+    {
+      "start": 749.44,
+      "end": 752.2,
+      "text": " And this is Sigma course."
+    },
+    {
+      "start": 752.2,
+      "end": 753.7600000000001,
+      "text": " And assume I write something else here."
+    },
+    {
+      "start": 753.7600000000001,
+      "end": 755.24,
+      "text": " I can write a lot of things here."
+    },
+    {
+      "start": 755.24,
+      "end": 756.0,
+      "text": " So I will write here."
+    },
+    {
+      "start": 756.0,
+      "end": 756.7600000000001,
+      "text": " I will keep watching here."
+    },
+    {
+      "start": 756.7600000000001,
+      "end": 758.12,
+      "text": " And I can make it small or big."
+    },
+    {
+      "start": 758.12,
+      "end": 758.96,
+      "text": " Something like this."
+    },
+    {
+      "start": 758.96,
+      "end": 761.4000000000001,
+      "text": " So I will see the live update here."
+    },
+    {
+      "start": 761.4000000000001,
+      "end": 762.44,
+      "text": " My old videos."
+    },
+    {
+      "start": 762.44,
+      "end": 763.44,
+      "text": " If you have ever seen."
+    },
+    {
+      "start": 763.44,
+      "end": 765.24,
+      "text": " So I used this extension."
+    },
+    {
+      "start": 765.24,
+      "end": 766.32,
+      "text": " Live server."
+    },
+    {
+      "start": 766.32,
+      "end": 768.2,
+      "text": " Either this extension was not destroyed."
+    },
+    {
+      "start": 768.2,
+      "end": 768.96,
+      "text": " Or I did not know."
+    },
+    {
+      "start": 768.96,
+      "end": 769.84,
+      "text": " Whatever it is, it is."
+    },
+    {
+      "start": 769.84,
+      "end": 770.2800000000001,
+      "text": " Okay."
+    },
+    {
+      "start": 770.2800000000001,
+      "end": 771.2800000000001,
+      "text": " Now if something new comes."
+    },
+    {
+      "start": 771.2800000000001,
+      "end": 772.6400000000001,
+      "text": " It takes time to find out."
+    },
+    {
+      "start": 772.6400000000001,
+      "end": 773.84,
+      "text": " But this is something."
+    },
+    {
+      "start": 773.84,
+      "end": 774.84,
+      "text": " That you should use."
+    },
+    {
+      "start": 774.84,
+      "end": 777.4000000000001,
+      "text": " Because I use AEC in my daily life."
+    },
+    {
+      "start": 777.4,
+      "end": 778.92,
+      "text": " I do web development."
+    },
+    {
+      "start": 778.92,
+      "end": 779.4,
+      "text": " Okay."
+    },
+    {
+      "start": 779.4,
+      "end": 780.24,
+      "text": " Many people asked."
+    },
+    {
+      "start": 780.24,
+      "end": 781.4399999999999,
+      "text": " Do you also do web development?"
+    },
+    {
+      "start": 781.4399999999999,
+      "end": 782.3199999999999,
+      "text": " Or just teach?"
+    },
+    {
+      "start": 782.3199999999999,
+      "end": 783.4,
+      "text": " I do it."
+    },
+    {
+      "start": 783.4,
+      "end": 784.4399999999999,
+      "text": " I make websites."
+    },
+    {
+      "start": 784.4399999999999,
+      "end": 786.0799999999999,
+      "text": " I not only make videos."
+    },
+    {
+      "start": 786.0799999999999,
+      "end": 787.9599999999999,
+      "text": " I also work by making websites."
+    },
+    {
+      "start": 787.9599999999999,
+      "end": 788.64,
+      "text": " And yes."
+    },
+    {
+      "start": 788.64,
+      "end": 790.8,
+      "text": " I earn a lot of money by making websites."
+    },
+    {
+      "start": 790.8,
+      "end": 792.36,
+      "text": " Now all this code that I am writing."
+    },
+    {
+      "start": 792.36,
+      "end": 793.84,
+      "text": " You will get all this on GitHub."
+    },
+    {
+      "start": 793.84,
+      "end": 795.28,
+      "text": " So you will go to the description of the video."
+    },
+    {
+      "start": 795.28,
+      "end": 795.92,
+      "text": " Whenever you go."
+    },
+    {
+      "start": 795.92,
+      "end": 796.68,
+      "text": " Any video."
+    },
+    {
+      "start": 796.68,
+      "end": 797.48,
+      "text": " The course."
+    },
+    {
+      "start": 797.48,
+      "end": 799.36,
+      "text": " You will go to any video description."
+    },
+    {
+      "start": 799.36,
+      "end": 801.72,
+      "text": " So you will get the code of that corresponding video."
+    },
+    {
+      "start": 801.72,
+      "end": 803.0799999999999,
+      "text": " You don't have to worry about that."
+    },
+    {
+      "start": 803.0799999999999,
+      "end": 804.3199999999999,
+      "text": " Now I will close this."
+    },
+    {
+      "start": 804.3199999999999,
+      "end": 806.4,
+      "text": " Because my preview is visible here."
+    },
+    {
+      "start": 806.4,
+      "end": 808.16,
+      "text": " Now understand HTML, CSS, JavaScript."
+    },
+    {
+      "start": 808.16,
+      "end": 809.36,
+      "text": " About which we talked."
+    },
+    {
+      "start": 809.36,
+      "end": 811.16,
+      "text": " About which we talked so much."
+    },
+    {
+      "start": 811.16,
+      "end": 812.16,
+      "text": " In the last video."
+    },
+    {
+      "start": 812.16,
+      "end": 812.8,
+      "text": " Now I will tell you."
+    },
+    {
+      "start": 812.8,
+      "end": 814.12,
+      "text": " How to link all these three?"
+    },
+    {
+      "start": 814.12,
+      "end": 814.72,
+      "text": " Now you will say."
+    },
+    {
+      "start": 814.72,
+      "end": 815.1999999999999,
+      "text": " Okay."
+    },
+    {
+      "start": 815.1999999999999,
+      "end": 816.56,
+      "text": " You made index.html."
+    },
+    {
+      "start": 816.56,
+      "end": 817.0799999999999,
+      "text": " Very good."
+    },
+    {
+      "start": 817.0799999999999,
+      "end": 818.4399999999999,
+      "text": " Here you can see the title."
+    },
+    {
+      "start": 818.4399999999999,
+      "end": 819.04,
+      "text": " Here see."
+    },
+    {
+      "start": 819.04,
+      "end": 821.16,
+      "text": " Harry's course."
+    },
+    {
+      "start": 821.16,
+      "end": 822.48,
+      "text": " First website."
+    },
+    {
+      "start": 822.48,
+      "end": 823.12,
+      "text": " Assume I name it."
+    },
+    {
+      "start": 823.12,
+      "end": 824.72,
+      "text": " Sigma web development course."
+    },
+    {
+      "start": 824.72,
+      "end": 825.52,
+      "text": " So this will change."
+    },
+    {
+      "start": 825.52,
+      "end": 826.52,
+      "text": " Sigma."
+    },
+    {
+      "start": 826.52,
+      "end": 831.0,
+      "text": " Sigma web development."
+    },
+    {
+      "start": 831.0,
+      "end": 832.6,
+      "text": " Course."
+    },
+    {
+      "start": 832.6,
+      "end": 833.0,
+      "text": " Here it is written."
+    },
+    {
+      "start": 833.0,
+      "end": 834.24,
+      "text": " Sigma web development course."
+    },
+    {
+      "start": 834.24,
+      "end": 835.4399999999999,
+      "text": " And you can see here."
+    },
+    {
+      "start": 835.48,
+      "end": 836.5600000000001,
+      "text": " That this has been updated."
+    },
+    {
+      "start": 836.5600000000001,
+      "end": 837.4000000000001,
+      "text": " So this will keep getting updated."
+    },
+    {
+      "start": 837.4000000000001,
+      "end": 838.4000000000001,
+      "text": " Live update will be done."
+    },
+    {
+      "start": 838.4000000000001,
+      "end": 839.6400000000001,
+      "text": " Now I want."
+    },
+    {
+      "start": 839.6400000000001,
+      "end": 840.72,
+      "text": " That my background."
+    },
+    {
+      "start": 840.72,
+      "end": 841.32,
+      "text": " It should be red."
+    },
+    {
+      "start": 841.32,
+      "end": 841.84,
+      "text": " Okay."
+    },
+    {
+      "start": 841.84,
+      "end": 842.6,
+      "text": " This kind of work."
+    },
+    {
+      "start": 842.6,
+      "end": 843.72,
+      "text": " Is done with CSS."
+    },
+    {
+      "start": 843.72,
+      "end": 844.8800000000001,
+      "text": " So I can write here."
+    },
+    {
+      "start": 844.8800000000001,
+      "end": 845.8800000000001,
+      "text": " Body."
+    },
+    {
+      "start": 845.8800000000001,
+      "end": 847.8000000000001,
+      "text": " And background color."
+    },
+    {
+      "start": 847.8000000000001,
+      "end": 848.32,
+      "text": " Red."
+    },
+    {
+      "start": 848.32,
+      "end": 848.6400000000001,
+      "text": " Okay."
+    },
+    {
+      "start": 848.6400000000001,
+      "end": 849.6400000000001,
+      "text": " This kind of syntax."
+    },
+    {
+      "start": 849.6400000000001,
+      "end": 850.2800000000001,
+      "text": " Is CSS."
+    },
+    {
+      "start": 850.2800000000001,
+      "end": 851.44,
+      "text": " I will teach CSS."
+    },
+    {
+      "start": 851.44,
+      "end": 852.5600000000001,
+      "text": " And I will teach it in such a way."
+    },
+    {
+      "start": 852.5600000000001,
+      "end": 854.12,
+      "text": " That you will not be able to forget it even if you want to."
+    },
+    {
+      "start": 854.12,
+      "end": 855.0400000000001,
+      "text": " Don't take tension."
+    },
+    {
+      "start": 855.0400000000001,
+      "end": 855.6,
+      "text": " What is written here."
+    },
+    {
+      "start": 855.6,
+      "end": 856.08,
+      "text": " Now understand."
+    },
+    {
+      "start": 856.08,
+      "end": 856.6400000000001,
+      "text": " This is CSS."
+    },
+    {
+      "start": 856.6400000000001,
+      "end": 858.44,
+      "text": " Which makes the color of the body red."
+    },
+    {
+      "start": 858.44,
+      "end": 859.0400000000001,
+      "text": " Okay."
+    },
+    {
+      "start": 859.0400000000001,
+      "end": 860.1600000000001,
+      "text": " And here."
+    },
+    {
+      "start": 860.1600000000001,
+      "end": 861.0,
+      "text": " You see."
+    },
+    {
+      "start": 861.0,
+      "end": 862.6800000000001,
+      "text": " That the color of the body will be red or not."
+    },
+    {
+      "start": 862.6800000000001,
+      "end": 863.5200000000001,
+      "text": " Tell in the comment section."
+    },
+    {
+      "start": 863.5200000000001,
+      "end": 864.6,
+      "text": " Now I will tell beginners."
+    },
+    {
+      "start": 864.64,
+      "end": 865.32,
+      "text": " That it will not be red."
+    },
+    {
+      "start": 865.32,
+      "end": 865.64,
+      "text": " Okay."
+    },
+    {
+      "start": 865.64,
+      "end": 866.08,
+      "text": " Why it will not be red."
+    },
+    {
+      "start": 866.08,
+      "end": 866.72,
+      "text": " Beginners will think."
+    },
+    {
+      "start": 866.72,
+      "end": 867.28,
+      "text": " It will be red."
+    },
+    {
+      "start": 867.28,
+      "end": 867.96,
+      "text": " But it will not be."
+    },
+    {
+      "start": 867.96,
+      "end": 869.32,
+      "text": " There is not such a good world."
+    },
+    {
+      "start": 869.32,
+      "end": 871.2,
+      "text": " This HTML file is running now."
+    },
+    {
+      "start": 871.2,
+      "end": 873.4,
+      "text": " It does not know about this CSS file."
+    },
+    {
+      "start": 873.4,
+      "end": 874.6,
+      "text": " Now what is going on in my house."
+    },
+    {
+      "start": 874.6,
+      "end": 875.64,
+      "text": " What does my neighbor know."
+    },
+    {
+      "start": 875.64,
+      "end": 877.88,
+      "text": " Now assume I made lentils here."
+    },
+    {
+      "start": 877.88,
+      "end": 879.0400000000001,
+      "text": " And I expect."
+    },
+    {
+      "start": 879.0400000000001,
+      "end": 880.5600000000001,
+      "text": " Assume my neighbor has made rice."
+    },
+    {
+      "start": 880.5600000000001,
+      "end": 882.0400000000001,
+      "text": " And assume I expect."
+    },
+    {
+      "start": 882.0400000000001,
+      "end": 883.6,
+      "text": " That I eat it together."
+    },
+    {
+      "start": 883.6,
+      "end": 884.12,
+      "text": " It does not happen."
+    },
+    {
+      "start": 884.12,
+      "end": 885.28,
+      "text": " You can eat it sometimes."
+    },
+    {
+      "start": 885.28,
+      "end": 886.32,
+      "text": " But you understand."
+    },
+    {
+      "start": 886.32,
+      "end": 886.9200000000001,
+      "text": " What I am saying."
+    },
+    {
+      "start": 886.9200000000001,
+      "end": 888.0,
+      "text": " So we will have to link."
+    },
+    {
+      "start": 888.0,
+      "end": 889.5600000000001,
+      "text": " You will have to link."
+    },
+    {
+      "start": 889.5600000000001,
+      "end": 890.5600000000001,
+      "text": " You have to go."
+    },
+    {
+      "start": 890.5600000000001,
+      "end": 892.0,
+      "text": " You have to tell the neighbor."
+    },
+    {
+      "start": 892.0,
+      "end": 892.88,
+      "text": " That brother will eat together."
+    },
+    {
+      "start": 892.88,
+      "end": 893.6,
+      "text": " I am making lentils."
+    },
+    {
+      "start": 893.6,
+      "end": 894.2,
+      "text": " You rice."
+    },
+    {
+      "start": 894.2,
+      "end": 895.76,
+      "text": " There will be a handshake here."
+    },
+    {
+      "start": 895.76,
+      "end": 897.12,
+      "text": " So how will that handshake happen."
+    },
+    {
+      "start": 897.12,
+      "end": 898.2,
+      "text": " In HTML."
+    },
+    {
+      "start": 898.2,
+      "end": 898.76,
+      "text": " You will tell."
+    },
+    {
+      "start": 898.76,
+      "end": 900.1600000000001,
+      "text": " Where is your CSS file."
+    },
+    {
+      "start": 900.1600000000001,
+      "end": 901.44,
+      "text": " So there is a link tag."
+    },
+    {
+      "start": 901.44,
+      "end": 903.76,
+      "text": " And the reason for not using notepad."
+    },
+    {
+      "start": 903.76,
+      "end": 904.88,
+      "text": " You will also know here."
+    },
+    {
+      "start": 904.88,
+      "end": 906.36,
+      "text": " As soon as I write link here."
+    },
+    {
+      "start": 906.36,
+      "end": 907.76,
+      "text": " See here link colon CSS."
+    },
+    {
+      "start": 907.76,
+      "end": 909.08,
+      "text": " As soon as I select this."
+    },
+    {
+      "start": 909.76,
+      "end": 910.2800000000001,
+      "text": " See here."
+    },
+    {
+      "start": 910.2800000000001,
+      "end": 911.4000000000001,
+      "text": " It did half my work."
+    },
+    {
+      "start": 911.4000000000001,
+      "end": 912.84,
+      "text": " Wrote RL is equal to style sheet."
+    },
+    {
+      "start": 912.84,
+      "end": 914.6400000000001,
+      "text": " I have to type this manually in notepad."
+    },
+    {
+      "start": 914.6400000000001,
+      "end": 916.32,
+      "text": " This is the syntax of HTML."
+    },
+    {
+      "start": 916.32,
+      "end": 917.0400000000001,
+      "text": " I had to write."
+    },
+    {
+      "start": 917.0400000000001,
+      "end": 917.96,
+      "text": " But here."
+    },
+    {
+      "start": 917.96,
+      "end": 919.0400000000001,
+      "text": " Automatically."
+    },
+    {
+      "start": 919.0400000000001,
+      "end": 919.96,
+      "text": " It has come."
+    },
+    {
+      "start": 919.96,
+      "end": 920.1600000000001,
+      "text": " Okay."
+    },
+    {
+      "start": 920.1600000000001,
+      "end": 921.0,
+      "text": " Now style.css."
+    },
+    {
+      "start": 921.0,
+      "end": 921.88,
+      "text": " This is my luck."
+    },
+    {
+      "start": 921.88,
+      "end": 923.2800000000001,
+      "text": " Its name is also style.css."
+    },
+    {
+      "start": 923.3199999999999,
+      "end": 925.1999999999999,
+      "text": " And here also style.css."
+    },
+    {
+      "start": 925.1999999999999,
+      "end": 926.64,
+      "text": " If its name was harry.css."
+    },
+    {
+      "start": 926.64,
+      "end": 928.16,
+      "text": " Then I would have written here harry.css."
+    },
+    {
+      "start": 928.16,
+      "end": 929.04,
+      "text": " And guess what."
+    },
+    {
+      "start": 929.72,
+      "end": 931.28,
+      "text": " Here now my background has become red."
+    },
+    {
+      "start": 931.28,
+      "end": 932.0,
+      "text": " Now if I want."
+    },
+    {
+      "start": 932.0,
+      "end": 933.4,
+      "text": " Color of my text should be white."
+    },
+    {
+      "start": 933.8,
+      "end": 935.4399999999999,
+      "text": " So I can make color text white here."
+    },
+    {
+      "start": 935.4399999999999,
+      "end": 936.52,
+      "text": " I can write here."
+    },
+    {
+      "start": 936.52,
+      "end": 937.28,
+      "text": " Color white."
+    },
+    {
+      "start": 937.56,
+      "end": 938.8,
+      "text": " Now nothing will work here."
+    },
+    {
+      "start": 938.8,
+      "end": 940.0,
+      "text": " I wrote color white."
+    },
+    {
+      "start": 940.24,
+      "end": 941.52,
+      "text": " So see this is white."
+    },
+    {
+      "start": 941.52,
+      "end": 943.36,
+      "text": " The valid CSS syntax will work."
+    },
+    {
+      "start": 943.36,
+      "end": 944.9599999999999,
+      "text": " And we will talk about it later."
+    },
+    {
+      "start": 944.9599999999999,
+      "end": 945.68,
+      "text": " In this course."
+    },
+    {
+      "start": 945.68,
+      "end": 947.0,
+      "text": " So this is our."
+    },
+    {
+      "start": 947.4399999999999,
+      "end": 948.36,
+      "text": " Which was our CSS."
+    },
+    {
+      "start": 948.36,
+      "end": 949.92,
+      "text": " Now how will this JavaScript work."
+    },
+    {
+      "start": 950.0799999999999,
+      "end": 951.68,
+      "text": " If I write alert here."
+    },
+    {
+      "start": 952.4799999999999,
+      "end": 953.52,
+      "text": " And I write here."
+    },
+    {
+      "start": 953.52,
+      "end": 955.52,
+      "text": " Welcome to Sigma."
+    },
+    {
+      "start": 956.0,
+      "end": 958.0,
+      "text": " Web Development Course."
+    },
+    {
+      "start": 958.3199999999999,
+      "end": 959.1999999999999,
+      "text": " Assume I wrote here."
+    },
+    {
+      "start": 959.1999999999999,
+      "end": 960.9599999999999,
+      "text": " Welcome to Sigma Web Development Course."
+    },
+    {
+      "start": 961.28,
+      "end": 961.68,
+      "text": " So."
+    },
+    {
+      "start": 961.92,
+      "end": 962.3199999999999,
+      "text": " What will happen."
+    },
+    {
+      "start": 962.3199999999999,
+      "end": 963.1999999999999,
+      "text": " Will there be an alert here?"
+    },
+    {
+      "start": 963.1999999999999,
+      "end": 964.12,
+      "text": " Why there is no alert?"
+    },
+    {
+      "start": 964.4,
+      "end": 965.7199999999999,
+      "text": " I will tell you that this."
+    },
+    {
+      "start": 966.0,
+      "end": 967.4,
+      "text": " Syntax is absolutely correct."
+    },
+    {
+      "start": 967.4,
+      "end": 968.4799999999999,
+      "text": " There is no problem in syntax."
+    },
+    {
+      "start": 968.4799999999999,
+      "end": 970.04,
+      "text": " And I will also read JavaScript very well."
+    },
+    {
+      "start": 970.2399999999999,
+      "end": 971.28,
+      "text": " So don't take this tension."
+    },
+    {
+      "start": 971.28,
+      "end": 971.9599999999999,
+      "text": " What did you write?"
+    },
+    {
+      "start": 972.2399999999999,
+      "end": 972.7199999999999,
+      "text": " Understand this."
+    },
+    {
+      "start": 972.7199999999999,
+      "end": 973.76,
+      "text": " JavaScript code is there."
+    },
+    {
+      "start": 973.76,
+      "end": 974.2399999999999,
+      "text": " Which."
+    },
+    {
+      "start": 974.4399999999999,
+      "end": 976.7199999999999,
+      "text": " Welcome to Sigma Web Development Course on the screen."
+    },
+    {
+      "start": 976.7199999999999,
+      "end": 978.12,
+      "text": " Will flash a very simple."
+    },
+    {
+      "start": 978.12,
+      "end": 979.64,
+      "text": " Why didn't he flash?"
+    },
+    {
+      "start": 980.0,
+      "end": 981.5999999999999,
+      "text": " Has my computer gone bad?"
+    },
+    {
+      "start": 982.2399999999999,
+      "end": 984.12,
+      "text": " No, my computer is absolutely right."
+    },
+    {
+      "start": 984.12,
+      "end": 985.1999999999999,
+      "text": " I want to tell you."
+    },
+    {
+      "start": 985.1999999999999,
+      "end": 986.8399999999999,
+      "text": " That I have to include the script."
+    },
+    {
+      "start": 986.8399999999999,
+      "end": 988.04,
+      "text": " And let's include the script."
+    },
+    {
+      "start": 988.04,
+      "end": 989.04,
+      "text": " Just before the body."
+    },
+    {
+      "start": 989.68,
+      "end": 990.0799999999999,
+      "text": " Okay."
+    },
+    {
+      "start": 990.3599999999999,
+      "end": 992.3199999999999,
+      "text": " Now as soon as I include the script here."
+    },
+    {
+      "start": 992.3199999999999,
+      "end": 993.3199999999999,
+      "text": " I will write in SRC."
+    },
+    {
+      "start": 993.64,
+      "end": 994.7199999999999,
+      "text": " Script.js"
+    },
+    {
+      "start": 994.88,
+      "end": 995.68,
+      "text": " How did I write this?"
+    },
+    {
+      "start": 995.68,
+      "end": 996.56,
+      "text": " First of all I wrote here."
+    },
+    {
+      "start": 996.56,
+      "end": 997.0799999999999,
+      "text": " Script."
+    },
+    {
+      "start": 997.68,
+      "end": 998.0799999999999,
+      "text": " Okay."
+    },
+    {
+      "start": 998.3599999999999,
+      "end": 999.5999999999999,
+      "text": " What did I write first here?"
+    },
+    {
+      "start": 999.5999999999999,
+      "end": 1000.1999999999999,
+      "text": " Script."
+    },
+    {
+      "start": 1000.92,
+      "end": 1001.8399999999999,
+      "text": " Emmet abbreviation."
+    },
+    {
+      "start": 1001.8399999999999,
+      "end": 1002.68,
+      "text": " What is Emmet?"
+    },
+    {
+      "start": 1003.12,
+      "end": 1004.4399999999999,
+      "text": " Emmet is a plugin."
+    },
+    {
+      "start": 1004.4399999999999,
+      "end": 1006.12,
+      "text": " Which is built in VS code."
+    },
+    {
+      "start": 1006.12,
+      "end": 1007.3199999999999,
+      "text": " As you select."
+    },
+    {
+      "start": 1007.3199999999999,
+      "end": 1007.7199999999999,
+      "text": " Your."
+    },
+    {
+      "start": 1008.04,
+      "end": 1008.88,
+      "text": " Will be auto-complete."
+    },
+    {
+      "start": 1008.88,
+      "end": 1010.3199999999999,
+      "text": " Now if I am writing a script here."
+    },
+    {
+      "start": 1010.32,
+      "end": 1012.32,
+      "text": " And here I am selecting colon SRC."
+    },
+    {
+      "start": 1012.32,
+      "end": 1012.72,
+      "text": " So here."
+    },
+    {
+      "start": 1012.96,
+      "end": 1014.96,
+      "text": " It means that I want to give a source file."
+    },
+    {
+      "start": 1014.96,
+      "end": 1016.96,
+      "text": " If you want you can type it manually."
+    },
+    {
+      "start": 1017.2,
+      "end": 1018.72,
+      "text": " But the suggestions that are getting here."
+    },
+    {
+      "start": 1018.72,
+      "end": 1020.1600000000001,
+      "text": " These make your writing."
+    },
+    {
+      "start": 1020.5600000000001,
+      "end": 1022.1600000000001,
+      "text": " Make the powers faster."
+    },
+    {
+      "start": 1022.72,
+      "end": 1024.56,
+      "text": " Make you a great developer."
+    },
+    {
+      "start": 1025.16,
+      "end": 1027.3600000000001,
+      "text": " And increase your powers."
+    },
+    {
+      "start": 1027.3600000000001,
+      "end": 1029.3600000000001,
+      "text": " So that you can't get into trouble."
+    },
+    {
+      "start": 1029.3600000000001,
+      "end": 1030.3600000000001,
+      "text": " And as soon as possible."
+    },
+    {
+      "start": 1030.3600000000001,
+      "end": 1031.64,
+      "text": " Your as a developer."
+    },
+    {
+      "start": 1031.64,
+      "end": 1032.76,
+      "text": " Can be self-sufficient."
+    },
+    {
+      "start": 1033.28,
+      "end": 1034.52,
+      "text": " SRC is equal to."
+    },
+    {
+      "start": 1035.24,
+      "end": 1036.16,
+      "text": " Script.js"
+    },
+    {
+      "start": 1036.16,
+      "end": 1037.04,
+      "text": " You can see here."
+    },
+    {
+      "start": 1037.04,
+      "end": 1037.88,
+      "text": " I have included."
+    },
+    {
+      "start": 1037.88,
+      "end": 1039.04,
+      "text": " Now I will come here."
+    },
+    {
+      "start": 1039.04,
+      "end": 1040.16,
+      "text": " So you see here."
+    },
+    {
+      "start": 1040.2,
+      "end": 1041.68,
+      "text": " Welcome to SIGMA web development course."
+    },
+    {
+      "start": 1041.68,
+      "end": 1042.8000000000002,
+      "text": " Everyone write in the comment."
+    },
+    {
+      "start": 1042.8000000000002,
+      "end": 1043.92,
+      "text": " My soul has been satisfied."
+    },
+    {
+      "start": 1043.92,
+      "end": 1044.8000000000002,
+      "text": " Write."
+    },
+    {
+      "start": 1044.8000000000002,
+      "end": 1045.52,
+      "text": " Because I know."
+    },
+    {
+      "start": 1045.52,
+      "end": 1046.52,
+      "text": " Your soul has been satisfied."
+    },
+    {
+      "start": 1046.52,
+      "end": 1047.3200000000002,
+      "text": " Looking at this box."
+    },
+    {
+      "start": 1047.3200000000002,
+      "end": 1048.6000000000001,
+      "text": " JavaScript also worked."
+    },
+    {
+      "start": 1048.6000000000001,
+      "end": 1049.88,
+      "text": " CSS was running."
+    },
+    {
+      "start": 1049.88,
+      "end": 1050.96,
+      "text": " JavaScript also worked."
+    },
+    {
+      "start": 1050.96,
+      "end": 1051.96,
+      "text": " Now your soul is satisfied."
+    },
+    {
+      "start": 1051.96,
+      "end": 1052.72,
+      "text": " I will reload it."
+    },
+    {
+      "start": 1052.72,
+      "end": 1053.24,
+      "text": " Will come again."
+    },
+    {
+      "start": 1053.24,
+      "end": 1053.72,
+      "text": " I will do OK."
+    },
+    {
+      "start": 1053.72,
+      "end": 1054.24,
+      "text": " Will be closed."
+    },
+    {
+      "start": 1054.24,
+      "end": 1056.24,
+      "text": " So as soon as I visit this website."
+    },
+    {
+      "start": 1056.24,
+      "end": 1058.24,
+      "text": " Here I will get to see an alert."
+    },
+    {
+      "start": 1058.24,
+      "end": 1059.24,
+      "text": " This is called an alert."
+    },
+    {
+      "start": 1059.24,
+      "end": 1059.92,
+      "text": " In JavaScript."
+    },
+    {
+      "start": 1059.92,
+      "end": 1061.1200000000001,
+      "text": " I will tell you what happens next."
+    },
+    {
+      "start": 1061.1200000000001,
+      "end": 1061.72,
+      "text": " JavaScript."
+    },
+    {
+      "start": 1061.72,
+      "end": 1062.3600000000001,
+      "text": " Don't say this."
+    },
+    {
+      "start": 1062.3600000000001,
+      "end": 1063.48,
+      "text": " You didn't tell the alert."
+    },
+    {
+      "start": 1063.48,
+      "end": 1064.96,
+      "text": " Don't want to start weirdly."
+    },
+    {
+      "start": 1064.96,
+      "end": 1065.76,
+      "text": " I will finish HTML."
+    },
+    {
+      "start": 1065.76,
+      "end": 1066.24,
+      "text": " Then CSS."
+    },
+    {
+      "start": 1066.24,
+      "end": 1066.96,
+      "text": " Then JavaScript."
+    },
+    {
+      "start": 1066.96,
+      "end": 1068.76,
+      "text": " So you guys don't worry at all."
+    },
+    {
+      "start": 1068.76,
+      "end": 1069.76,
+      "text": " And along with this."
+    },
+    {
+      "start": 1069.76,
+      "end": 1071.32,
+      "text": " The best practices."
+    },
+    {
+      "start": 1071.32,
+      "end": 1073.12,
+      "text": " I am telling you."
+    },
+    {
+      "start": 1073.12,
+      "end": 1074.24,
+      "text": " You keep them in mind."
+    },
+    {
+      "start": 1074.24,
+      "end": 1075.72,
+      "text": " Because what I am telling you."
+    },
+    {
+      "start": 1075.72,
+      "end": 1077.24,
+      "text": " It is coming from my experience."
+    },
+    {
+      "start": 1077.24,
+      "end": 1078.72,
+      "text": " It is coming from a lot of time experience."
+    },
+    {
+      "start": 1078.72,
+      "end": 1080.12,
+      "text": " And definitely will help you."
+    },
+    {
+      "start": 1080.12,
+      "end": 1081.32,
+      "text": " Like I said live server."
+    },
+    {
+      "start": 1081.32,
+      "end": 1082.8799999999999,
+      "text": " You can use it if you want."
+    },
+    {
+      "start": 1082.8799999999999,
+      "end": 1084.0,
+      "text": " Nothing wrong in that."
+    },
+    {
+      "start": 1084.0,
+      "end": 1084.8799999999999,
+      "text": " Use live preview."
+    },
+    {
+      "start": 1084.8799999999999,
+      "end": 1085.84,
+      "text": " From Microsoft."
+    },
+    {
+      "start": 1085.84,
+      "end": 1086.16,
+      "text": " Okay."
+    },
+    {
+      "start": 1086.16,
+      "end": 1086.68,
+      "text": " Awesome."
+    },
+    {
+      "start": 1086.68,
+      "end": 1087.72,
+      "text": " Now I want you all."
+    },
+    {
+      "start": 1087.72,
+      "end": 1089.68,
+      "text": " Write SIGMA batch OP in the comment."
+    },
+    {
+      "start": 1089.68,
+      "end": 1091.24,
+      "text": " If everyone is enjoying the course."
+    },
+    {
+      "start": 1091.24,
+      "end": 1092.92,
+      "text": " Then put SIGMA batch OP in the comment."
+    },
+    {
+      "start": 1092.92,
+      "end": 1094.68,
+      "text": " It will be fun to see."
+    },
+    {
+      "start": 1094.68,
+      "end": 1095.6,
+      "text": " Yes, this is a batch."
+    },
+    {
+      "start": 1095.6,
+      "end": 1096.8,
+      "text": " What happened if it is a free course?"
+    },
+    {
+      "start": 1096.8,
+      "end": 1097.52,
+      "text": " It is a batch."
+    },
+    {
+      "start": 1097.52,
+      "end": 1098.96,
+      "text": " So write SIGMA course OP."
+    },
+    {
+      "start": 1098.96,
+      "end": 1100.2,
+      "text": " It will be fun to put a batch tag."
+    },
+    {
+      "start": 1100.2,
+      "end": 1101.52,
+      "text": " Now a lot of people had a comment."
+    },
+    {
+      "start": 1101.52,
+      "end": 1102.32,
+      "text": " In the last video."
+    },
+    {
+      "start": 1102.32,
+      "end": 1104.48,
+      "text": " How to do this mouse wheel."
+    },
+    {
+      "start": 1104.48,
+      "end": 1106.52,
+      "text": " So you have to go to settings."
+    },
+    {
+      "start": 1106.52,
+      "end": 1107.88,
+      "text": " You have to write mouse wheel here."
+    },
+    {
+      "start": 1107.88,
+      "end": 1108.96,
+      "text": " And here you have to."
+    },
+    {
+      "start": 1108.96,
+      "end": 1110.72,
+      "text": " Check the editor mouse wheel zoom."
+    },
+    {
+      "start": 1110.72,
+      "end": 1112.16,
+      "text": " Then you press the control."
+    },
+    {
+      "start": 1112.16,
+      "end": 1113.3600000000001,
+      "text": " From the mouse wheel."
+    },
+    {
+      "start": 1113.3600000000001,
+      "end": 1114.6000000000001,
+      "text": " I have pressed the control here."
+    },
+    {
+      "start": 1114.6000000000001,
+      "end": 1116.32,
+      "text": " As soon as I do this mouse wheel."
+    },
+    {
+      "start": 1116.32,
+      "end": 1118.24,
+      "text": " I will be able to zoom in."
+    },
+    {
+      "start": 1118.24,
+      "end": 1120.8400000000001,
+      "text": " And if I do the command palette by right clicking here."
+    },
+    {
+      "start": 1120.8400000000001,
+      "end": 1122.96,
+      "text": " Then I can also toggle the screencast mode here."
+    },
+    {
+      "start": 1122.96,
+      "end": 1124.48,
+      "text": " Then whatever I will write here."
+    },
+    {
+      "start": 1124.48,
+      "end": 1125.6000000000001,
+      "text": " You will get to see that."
+    },
+    {
+      "start": 1125.6000000000001,
+      "end": 1127.64,
+      "text": " I have not toggled the screencast mode in this video."
+    },
+    {
+      "start": 1127.64,
+      "end": 1129.8400000000001,
+      "text": " Because you already know what I am typing."
+    },
+    {
+      "start": 1129.8400000000001,
+      "end": 1130.3600000000001,
+      "text": " Okay."
+    },
+    {
+      "start": 1130.3600000000001,
+      "end": 1132.5600000000002,
+      "text": " So I can also toggle the screencast mode like this."
+    },
+    {
+      "start": 1132.5600000000002,
+      "end": 1133.4,
+      "text": " That is, I can turn it on."
+    },
+    {
+      "start": 1133.4,
+      "end": 1135.0800000000002,
+      "text": " So that you can see all the things below."
+    },
+    {
+      "start": 1135.0800000000002,
+      "end": 1135.8000000000002,
+      "text": " What I am doing."
+    },
+    {
+      "start": 1135.8000000000002,
+      "end": 1136.6000000000001,
+      "text": " In the last video."
+    },
+    {
+      "start": 1136.6000000000001,
+      "end": 1140.3600000000001,
+      "text": " We talked about how websites work."
+    },
+    {
+      "start": 1140.3600000000001,
+      "end": 1141.96,
+      "text": " And what we did."
+    },
+    {
+      "start": 1141.96,
+      "end": 1143.3600000000001,
+      "text": " You understood very well."
+    },
+    {
+      "start": 1143.3600000000001,
+      "end": 1146.5600000000002,
+      "text": " Now I will take the example of iPhone 15 Pro Max."
+    },
+    {
+      "start": 1146.5600000000002,
+      "end": 1148.3600000000001,
+      "text": " And I will show you by ordering one."
+    },
+    {
+      "start": 1148.3600000000001,
+      "end": 1151.3200000000002,
+      "text": " How will the client-server interaction be?"
+    },
+    {
+      "start": 1151.3200000000002,
+      "end": 1154.64,
+      "text": " Whenever a user orders an iPhone."
+    },
+    {
+      "start": 1154.64,
+      "end": 1156.1200000000001,
+      "text": " Okay, so you will find it interesting."
+    },
+    {
+      "start": 1156.1200000000001,
+      "end": 1157.3200000000002,
+      "text": " I will show you here."
+    },
+    {
+      "start": 1157.64,
+      "end": 1160.1200000000001,
+      "text": " So guys, how does the website work here?"
+    },
+    {
+      "start": 1160.1200000000001,
+      "end": 1162.24,
+      "text": " I have come to explain on apple.com."
+    },
+    {
+      "start": 1162.24,
+      "end": 1164.3600000000001,
+      "text": " Now see, apple.com is a website."
+    },
+    {
+      "start": 1164.3600000000001,
+      "end": 1167.44,
+      "text": " Okay, the data must have come from their server."
+    },
+    {
+      "start": 1167.44,
+      "end": 1169.1200000000001,
+      "text": " Okay, whatever these HTML files are."
+    },
+    {
+      "start": 1169.1200000000001,
+      "end": 1171.8000000000002,
+      "text": " I will click on pre-order here quickly."
+    },
+    {
+      "start": 1171.8000000000002,
+      "end": 1174.3600000000001,
+      "text": " And after this, I will simply."
+    },
+    {
+      "start": 1174.3600000000001,
+      "end": 1175.92,
+      "text": " When I am recording, it has not even come."
+    },
+    {
+      "start": 1175.92,
+      "end": 1178.24,
+      "text": " By the way, it is saying that it will come by September."
+    },
+    {
+      "start": 1178.24,
+      "end": 1180.3200000000002,
+      "text": " I will select iPhone 15 Pro Max."
+    },
+    {
+      "start": 1180.3200000000002,
+      "end": 1181.5600000000002,
+      "text": " Let's take any color."
+    },
+    {
+      "start": 1181.5600000000002,
+      "end": 1182.5600000000002,
+      "text": " Let's take black titanium."
+    },
+    {
+      "start": 1182.5600000000002,
+      "end": 1183.6000000000001,
+      "text": " What is going on?"
+    },
+    {
+      "start": 1183.6000000000001,
+      "end": 1184.88,
+      "text": " Let's take 250 GB."
+    },
+    {
+      "start": 1184.88,
+      "end": 1185.96,
+      "text": " Let's take no trade-in."
+    },
+    {
+      "start": 1185.96,
+      "end": 1186.96,
+      "text": " No Apple coverage."
+    },
+    {
+      "start": 1186.96,
+      "end": 1189.24,
+      "text": " After this, you see what they have done here."
+    },
+    {
+      "start": 1189.24,
+      "end": 1192.72,
+      "text": " Communication is going on with their servers."
+    },
+    {
+      "start": 1192.72,
+      "end": 1195.92,
+      "text": " So in short, this is the HTML, CSS, JavaScript."
+    },
+    {
+      "start": 1195.92,
+      "end": 1198.48,
+      "text": " You can see, I have sourced its view page here."
+    },
+    {
+      "start": 1198.48,
+      "end": 1200.28,
+      "text": " So I can see it here like this."
+    },
+    {
+      "start": 1200.28,
+      "end": 1201.92,
+      "text": " And this is our original website."
+    },
+    {
+      "start": 1201.92,
+      "end": 1203.44,
+      "text": " That is, on which we were working."
+    },
+    {
+      "start": 1203.44,
+      "end": 1205.6000000000001,
+      "text": " Now I will check out quickly here."
+    },
+    {
+      "start": 1205.6000000000001,
+      "end": 1207.0,
+      "text": " I will continue as a guest."
+    },
+    {
+      "start": 1207.0,
+      "end": 1208.32,
+      "text": " I will show you a fun thing."
+    },
+    {
+      "start": 1208.32,
+      "end": 1210.44,
+      "text": " As soon as I click on inspect and click on network."
+    },
+    {
+      "start": 1210.44,
+      "end": 1214.28,
+      "text": " You see, 2 and 4 communication is going on with Apple's servers."
+    },
+    {
+      "start": 1214.28,
+      "end": 1218.04,
+      "text": " Which means that as I am doing action here."
+    },
+    {
+      "start": 1218.04,
+      "end": 1220.8,
+      "text": " JavaScript is communicating to the server."
+    },
+    {
+      "start": 1220.8,
+      "end": 1223.84,
+      "text": " And there, appropriate action server is taking."
+    },
+    {
+      "start": 1223.84,
+      "end": 1224.96,
+      "text": " And is sending me data."
+    },
+    {
+      "start": 1224.96,
+      "end": 1226.68,
+      "text": " I will say here, I would like to be delivered."
+    },
+    {
+      "start": 1226.68,
+      "end": 1228.16,
+      "text": " Continue to shipping address."
+    },
+    {
+      "start": 1228.16,
+      "end": 1229.76,
+      "text": " I will put the name and all."
+    },
+    {
+      "start": 1229.76,
+      "end": 1231.6,
+      "text": " Will deliver on 19th October."
+    },
+    {
+      "start": 1231.6,
+      "end": 1233.32,
+      "text": " If the shipping date comes, I will tell you."
+    },
+    {
+      "start": 1233.32,
+      "end": 1234.6399999999999,
+      "text": " I will keep the update to you."
+    },
+    {
+      "start": 1234.6399999999999,
+      "end": 1236.04,
+      "text": " Yes, everything is fine."
+    },
+    {
+      "start": 1236.04,
+      "end": 1237.28,
+      "text": " Terms and conditions."
+    },
+    {
+      "start": 1237.28,
+      "end": 1238.8,
+      "text": " I read it, I agree completely."
+    },
+    {
+      "start": 1238.8,
+      "end": 1239.8,
+      "text": " Place your order."
+    },
+    {
+      "start": 1239.8,
+      "end": 1241.6,
+      "text": " I agreed, I placed your order."
+    },
+    {
+      "start": 1241.6,
+      "end": 1242.44,
+      "text": " Like the video."
+    },
+    {
+      "start": 1242.44,
+      "end": 1245.44,
+      "text": " Because I order iPhones to explain web development to you."
+    },
+    {
+      "start": 1245.44,
+      "end": 1247.44,
+      "text": " Here we have OTP."
+    },
+    {
+      "start": 1247.44,
+      "end": 1249.0800000000002,
+      "text": " I will confirm OTP."
+    },
+    {
+      "start": 1249.0800000000002,
+      "end": 1251.8,
+      "text": " And my purchase has been done here."
+    },
+    {
+      "start": 1251.8,
+      "end": 1257.6000000000001,
+      "text": " In total, I requested something from the Apple.com server."
+    },
+    {
+      "start": 1257.6000000000001,
+      "end": 1260.3600000000001,
+      "text": " I said, give me an iPhone 15 Pro Max."
+    },
+    {
+      "start": 1260.3600000000001,
+      "end": 1262.44,
+      "text": " Apple.com said, take it bro."
+    },
+    {
+      "start": 1262.44,
+      "end": 1265.64,
+      "text": " So this kind of communication between the server and the client."
+    },
+    {
+      "start": 1265.64,
+      "end": 1267.44,
+      "text": " This is done through JavaScript."
+    },
+    {
+      "start": 1267.44,
+      "end": 1268.96,
+      "text": " Without loading the page."
+    },
+    {
+      "start": 1268.96,
+      "end": 1270.96,
+      "text": " Like you saw, I selected iPhone here."
+    },
+    {
+      "start": 1270.96,
+      "end": 1273.44,
+      "text": " After that, I clicked different things."
+    },
+    {
+      "start": 1273.44,
+      "end": 1274.92,
+      "text": " So all those things."
+    },
+    {
+      "start": 1274.92,
+      "end": 1276.04,
+      "text": " How are they done?"
+    },
+    {
+      "start": 1276.04,
+      "end": 1277.92,
+      "text": " They are done with the help of JavaScript."
+    },
+    {
+      "start": 1277.92,
+      "end": 1279.32,
+      "text": " How is the styling done?"
+    },
+    {
+      "start": 1279.32,
+      "end": 1280.44,
+      "text": " With the help of CSS."
+    },
+    {
+      "start": 1280.44,
+      "end": 1282.92,
+      "text": " And all that is written is HTML."
+    },
+    {
+      "start": 1282.92,
+      "end": 1284.92,
+      "text": " I hope you will remember this example."
+    },
+    {
+      "start": 1284.92,
+      "end": 1286.72,
+      "text": " And if the phone comes, I will definitely show you."
+    },
+    {
+      "start": 1286.72,
+      "end": 1289.44,
+      "text": " Otherwise, many people will say, this is fake."
+    },
+    {
+      "start": 1289.44,
+      "end": 1290.96,
+      "text": " I will show you when this phone comes."
+    },
+    {
+      "start": 1290.96,
+      "end": 1292.44,
+      "text": " Then I will unbox in front of you."
+    },
+    {
+      "start": 1292.44,
+      "end": 1294.44,
+      "text": " So this is how your websites work."
+    },
+    {
+      "start": 1294.44,
+      "end": 1296.04,
+      "text": " How to communicate with a client server."
+    },
+    {
+      "start": 1296.04,
+      "end": 1298.44,
+      "text": " I hope you understood from this example."
+    },
+    {
+      "start": 1298.92,
+      "end": 1299.92,
+      "text": " Tell me in the comment section."
+    },
+    {
+      "start": 1299.92,
+      "end": 1301.92,
+      "text": " If I want to give away this iPhone."
+    },
+    {
+      "start": 1301.92,
+      "end": 1303.92,
+      "text": " What will be the best thing?"
+    },
+    {
+      "start": 1303.92,
+      "end": 1305.44,
+      "text": " So that you also know."
+    },
+    {
+      "start": 1305.44,
+      "end": 1306.44,
+      "text": " I have done a genuine giveaway."
+    },
+    {
+      "start": 1306.44,
+      "end": 1307.92,
+      "text": " And I can also do a giveaway."
+    },
+    {
+      "start": 1307.92,
+      "end": 1308.92,
+      "text": " You tell me in the comment section."
+    },
+    {
+      "start": 1308.92,
+      "end": 1310.92,
+      "text": " I don't know about all this."
+    },
+    {
+      "start": 1310.92,
+      "end": 1312.44,
+      "text": " So if you have knowledge about this, tell me."
+    },
+    {
+      "start": 1312.44,
+      "end": 1313.92,
+      "text": " Now I want to tell you."
+    },
+    {
+      "start": 1313.92,
+      "end": 1315.92,
+      "text": " Where will you get notes and cheat sheets?"
+    },
+    {
+      "start": 1315.92,
+      "end": 1317.44,
+      "text": " If you go to codewithali.com."
+    },
+    {
+      "start": 1317.44,
+      "end": 1318.44,
+      "text": " Slash notes."
+    },
+    {
+      "start": 1318.44,
+      "end": 1320.44,
+      "text": " Then you will get to see notes."
+    },
+    {
+      "start": 1320.44,
+      "end": 1323.44,
+      "text": " And you can download notes here."
+    },
+    {
+      "start": 1323.44,
+      "end": 1326.44,
+      "text": " Along with that, you will get to see cheat sheets below."
+    },
+    {
+      "start": 1326.44,
+      "end": 1329.44,
+      "text": " For example, if I want to access the HTML cheat sheet."
+    },
+    {
+      "start": 1329.44,
+      "end": 1331.44,
+      "text": " Then I can access the cheat sheet here."
+    },
+    {
+      "start": 1331.44,
+      "end": 1333.44,
+      "text": " There are all the elements here."
+    },
+    {
+      "start": 1333.44,
+      "end": 1335.44,
+      "text": " But now you are in this course."
+    },
+    {
+      "start": 1335.44,
+      "end": 1337.44,
+      "text": " I will tell you about all the elements."
+    },
+    {
+      "start": 1337.44,
+      "end": 1340.44,
+      "text": " Along with that, if you want to download my handwritten notes."
+    },
+    {
+      "start": 1340.44,
+      "end": 1343.44,
+      "text": " So from here you can download PDF notes."
+    },
+    {
+      "start": 1343.44,
+      "end": 1345.44,
+      "text": " I have written this handwritten."
+    },
+    {
+      "start": 1345.44,
+      "end": 1346.44,
+      "text": " You will enjoy reading."
+    },
+    {
+      "start": 1346.44,
+      "end": 1348.44,
+      "text": " In this course, I will tell you everything."
+    },
+    {
+      "start": 1348.44,
+      "end": 1349.44,
+      "text": " But if you download these notes."
+    },
+    {
+      "start": 1349.44,
+      "end": 1351.44,
+      "text": " You will enjoy even more."
+    },
+    {
+      "start": 1351.44,
+      "end": 1353.44,
+      "text": " I will make your learning experience so buttery."
+    },
+    {
+      "start": 1353.44,
+      "end": 1355.44,
+      "text": " That you will also say that it was fun."
+    },
+    {
+      "start": 1355.44,
+      "end": 1357.44,
+      "text": " I want you all to do one thing."
+    },
+    {
+      "start": 1357.44,
+      "end": 1359.44,
+      "text": " Put the initial review of this course."
+    },
+    {
+      "start": 1359.44,
+      "end": 1361.44,
+      "text": " In this first video."
+    },
+    {
+      "start": 1361.44,
+      "end": 1363.44,
+      "text": " I want you all to go to this video."
+    },
+    {
+      "start": 1363.44,
+      "end": 1364.44,
+      "text": " And in this video."
+    },
+    {
+      "start": 1364.44,
+      "end": 1365.44,
+      "text": " In the comment section."
+    },
+    {
+      "start": 1365.44,
+      "end": 1367.44,
+      "text": " Post the initial review."
+    },
+    {
+      "start": 1367.44,
+      "end": 1369.44,
+      "text": " I want you to write in the comment section."
+    },
+    {
+      "start": 1369.44,
+      "end": 1371.44,
+      "text": " Of this first video."
+    },
+    {
+      "start": 1371.44,
+      "end": 1373.44,
+      "text": " How did you like this course?"
+    },
+    {
+      "start": 1373.44,
+      "end": 1375.44,
+      "text": " And give me stars out of 5."
+    },
+    {
+      "start": 1375.44,
+      "end": 1377.44,
+      "text": " Tell me by rating it star."
+    },
+    {
+      "start": 1377.44,
+      "end": 1378.44,
+      "text": " We are talking about the initial review."
+    },
+    {
+      "start": 1378.44,
+      "end": 1380.44,
+      "text": " I know the course has not gone too far."
+    },
+    {
+      "start": 1380.44,
+      "end": 1382.44,
+      "text": " But what quality and all these things."
+    },
+    {
+      "start": 1382.44,
+      "end": 1384.44,
+      "text": " After seeing everything, I have to comment below."
+    },
+    {
+      "start": 1384.44,
+      "end": 1385.44,
+      "text": " If you do this work."
+    },
+    {
+      "start": 1385.44,
+      "end": 1386.44,
+      "text": " I will like it from the heart."
+    },
+    {
+      "start": 1386.44,
+      "end": 1387.44,
+      "text": " Go to the first video."
+    },
+    {
+      "start": 1387.44,
+      "end": 1388.44,
+      "text": " And rate this course."
+    },
+    {
+      "start": 1388.44,
+      "end": 1389.44,
+      "text": " Now we will talk."
+    },
+    {
+      "start": 1389.44,
+      "end": 1391.44,
+      "text": " After doing this course."
+    },
+    {
+      "start": 1391.44,
+      "end": 1393.44,
+      "text": " How can you earn money?"
+    },
+    {
+      "start": 1393.44,
+      "end": 1394.44,
+      "text": " So the first way."
+    },
+    {
+      "start": 1394.44,
+      "end": 1396.44,
+      "text": " It is very simple to earn money from web development."
+    },
+    {
+      "start": 1396.44,
+      "end": 1397.44,
+      "text": " You do freelance."
+    },
+    {
+      "start": 1397.44,
+      "end": 1398.44,
+      "text": " Freelance as a web developer."
+    },
+    {
+      "start": 1398.44,
+      "end": 1399.44,
+      "text": " You make websites."
+    },
+    {
+      "start": 1399.44,
+      "end": 1401.44,
+      "text": " There are many websites."
+    },
+    {
+      "start": 1401.44,
+      "end": 1402.44,
+      "text": " Which you can make."
+    },
+    {
+      "start": 1402.44,
+      "end": 1403.44,
+      "text": " And by making them."
+    },
+    {
+      "start": 1403.44,
+      "end": 1405.44,
+      "text": " You will get a lot of good money."
+    },
+    {
+      "start": 1405.44,
+      "end": 1407.44,
+      "text": " Many people integrate APIs."
+    },
+    {
+      "start": 1407.44,
+      "end": 1409.44,
+      "text": " And by integrating APIs."
+    },
+    {
+      "start": 1409.44,
+      "end": 1410.44,
+      "text": " Many people earn a lot of good money."
+    },
+    {
+      "start": 1410.44,
+      "end": 1412.44,
+      "text": " Many people say that chat gpt has come."
+    },
+    {
+      "start": 1412.44,
+      "end": 1413.44,
+      "text": " Now chat gpt has come."
+    },
+    {
+      "start": 1413.44,
+      "end": 1414.44,
+      "text": " So nothing will happen."
+    },
+    {
+      "start": 1414.44,
+      "end": 1415.44,
+      "text": " Everything is done by chat gpt."
+    },
+    {
+      "start": 1415.44,
+      "end": 1416.44,
+      "text": " But this is not true."
+    },
+    {
+      "start": 1416.44,
+      "end": 1418.44,
+      "text": " Making a website for you."
+    },
+    {
+      "start": 1418.44,
+      "end": 1420.44,
+      "text": " It makes it easier according to me."
+    },
+    {
+      "start": 1420.44,
+      "end": 1422.44,
+      "text": " And when you use chat gpt."
+    },
+    {
+      "start": 1422.44,
+      "end": 1424.44,
+      "text": " You become a giga chat developer."
+    },
+    {
+      "start": 1428.44,
+      "end": 1430.44,
+      "text": " So use chat gpt as much as possible."
+    },
+    {
+      "start": 1430.44,
+      "end": 1432.44,
+      "text": " And you can save your time."
+    },
+    {
+      "start": 1432.44,
+      "end": 1434.44,
+      "text": " In fact, I tell the truth."
+    },
+    {
+      "start": 1434.44,
+      "end": 1435.44,
+      "text": " Since the time chat gpt has come."
+    },
+    {
+      "start": 1435.44,
+      "end": 1436.44,
+      "text": " I am able to deliver more."
+    },
+    {
+      "start": 1436.44,
+      "end": 1438.44,
+      "text": " To my freelancing clients."
+    },
+    {
+      "start": 1438.44,
+      "end": 1440.44,
+      "text": " All the websites I had to make from the beginning."
+    },
+    {
+      "start": 1440.44,
+      "end": 1442.44,
+      "text": " I do more than half work from chat gpt."
+    },
+    {
+      "start": 1442.44,
+      "end": 1444.44,
+      "text": " And the work that chat gpt is not able to do."
+    },
+    {
+      "start": 1444.44,
+      "end": 1445.44,
+      "text": " I do it."
+    },
+    {
+      "start": 1445.44,
+      "end": 1447.44,
+      "text": " Finally I do the package."
+    },
+    {
+      "start": 1447.44,
+      "end": 1448.44,
+      "text": " And I don't have to answer anyone."
+    },
+    {
+      "start": 1448.44,
+      "end": 1450.44,
+      "text": " What did I use from chat gpt?"
+    },
+    {
+      "start": 1450.44,
+      "end": 1452.44,
+      "text": " What did I do without chat gpt?"
+    },
+    {
+      "start": 1452.44,
+      "end": 1454.44,
+      "text": " You can easily deliver everything."
+    },
+    {
+      "start": 1454.44,
+      "end": 1456.44,
+      "text": " Use chat gpt."
+    },
+    {
+      "start": 1456.44,
+      "end": 1458.44,
+      "text": " Chat gpt can't do everything."
+    },
+    {
+      "start": 1458.44,
+      "end": 1460.44,
+      "text": " You have to use chat gpt."
+    },
+    {
+      "start": 1460.44,
+      "end": 1462.44,
+      "text": " And after that, make a website."
+    },
+    {
+      "start": 1462.44,
+      "end": 1463.44,
+      "text": " And deliver it to the freelancing client."
+    },
+    {
+      "start": 1463.44,
+      "end": 1465.44,
+      "text": " Where will you get freelancing clients?"
+    },
+    {
+      "start": 1465.44,
+      "end": 1467.44,
+      "text": " You can go to a website like fiverr."
+    },
+    {
+      "start": 1467.44,
+      "end": 1469.44,
+      "text": " Yes, I know that it is difficult to get work on fiverr."
+    },
+    {
+      "start": 1469.44,
+      "end": 1471.44,
+      "text": " But you can go to the buyer request."
+    },
+    {
+      "start": 1471.44,
+      "end": 1473.44,
+      "text": " Fiverr has a buyer request option."
+    },
+    {
+      "start": 1473.44,
+      "end": 1474.44,
+      "text": " Search it."
+    },
+    {
+      "start": 1474.44,
+      "end": 1475.44,
+      "text": " If you go here."
+    },
+    {
+      "start": 1475.44,
+      "end": 1477.44,
+      "text": " You can match with the buyer."
+    },
+    {
+      "start": 1477.44,
+      "end": 1478.44,
+      "text": " If I show you images."
+    },
+    {
+      "start": 1478.44,
+      "end": 1480.44,
+      "text": " So here is a buyer request."
+    },
+    {
+      "start": 1480.44,
+      "end": 1482.44,
+      "text": " You can give your pitch to these people."
+    },
+    {
+      "start": 1482.44,
+      "end": 1484.44,
+      "text": " I have done this thing."
+    },
+    {
+      "start": 1484.44,
+      "end": 1485.44,
+      "text": " And I have to do this work."
+    },
+    {
+      "start": 1485.44,
+      "end": 1486.44,
+      "text": " You will get work."
+    },
+    {
+      "start": 1486.44,
+      "end": 1487.44,
+      "text": " It will start from here."
+    },
+    {
+      "start": 1487.44,
+      "end": 1490.44,
+      "text": " As your gig gets good reviews."
+    },
+    {
+      "start": 1490.44,
+      "end": 1492.44,
+      "text": " You will earn more money."
+    },
+    {
+      "start": 1492.44,
+      "end": 1493.44,
+      "text": " Like suppose you have a gig on fiverr."
+    },
+    {
+      "start": 1493.44,
+      "end": 1495.44,
+      "text": " No one has ever ordered on it."
+    },
+    {
+      "start": 1495.44,
+      "end": 1498.44,
+      "text": " Then you will never get work easily."
+    },
+    {
+      "start": 1498.44,
+      "end": 1501.44,
+      "text": " But suppose 5-6 people have ordered on your gig."
+    },
+    {
+      "start": 1501.44,
+      "end": 1503.44,
+      "text": " And everyone gave you 5 stars."
+    },
+    {
+      "start": 1503.44,
+      "end": 1505.44,
+      "text": " Then things become easy for you."
+    },
+    {
+      "start": 1505.44,
+      "end": 1507.44,
+      "text": " Because the buyers want."
+    },
+    {
+      "start": 1507.44,
+      "end": 1509.44,
+      "text": " The credibility of the people they are getting work from."
+    },
+    {
+      "start": 1509.44,
+      "end": 1510.44,
+      "text": " Should be good."
+    },
+    {
+      "start": 1510.44,
+      "end": 1511.44,
+      "text": " Because they also need work."
+    },
+    {
+      "start": 1511.44,
+      "end": 1513.44,
+      "text": " And they are also giving money."
+    },
+    {
+      "start": 1513.44,
+      "end": 1515.44,
+      "text": " So they also want that their money should not be wasted."
+    },
+    {
+      "start": 1515.44,
+      "end": 1517.44,
+      "text": " So here fiverr, upwork."
+    },
+    {
+      "start": 1517.44,
+      "end": 1519.44,
+      "text": " There are many other freelancing websites."
+    },
+    {
+      "start": 1519.44,
+      "end": 1520.44,
+      "text": " On which you can try."
+    },
+    {
+      "start": 1520.44,
+      "end": 1521.44,
+      "text": " But before trying."
+    },
+    {
+      "start": 1521.44,
+      "end": 1523.44,
+      "text": " You should know how to make good websites."
+    },
+    {
+      "start": 1523.44,
+      "end": 1524.44,
+      "text": " And today."
+    },
+    {
+      "start": 1524.44,
+      "end": 1525.44,
+      "text": " Responsive."
+    },
+    {
+      "start": 1525.44,
+      "end": 1527.44,
+      "text": " Using cutting edge technologies."
+    },
+    {
+      "start": 1527.44,
+      "end": 1529.44,
+      "text": " You want to integrate chatgpt."
+    },
+    {
+      "start": 1529.44,
+      "end": 1531.44,
+      "text": " You will get such work."
+    },
+    {
+      "start": 1531.44,
+      "end": 1532.44,
+      "text": " No one will tell you."
+    },
+    {
+      "start": 1532.44,
+      "end": 1533.44,
+      "text": " Make me a design."
+    },
+    {
+      "start": 1533.44,
+      "end": 1535.44,
+      "text": " Make you a simple navbar."
+    },
+    {
+      "start": 1535.44,
+      "end": 1537.44,
+      "text": " I am saying most of the clients."
+    },
+    {
+      "start": 1537.44,
+      "end": 1538.44,
+      "text": " Don't do all this work."
+    },
+    {
+      "start": 1538.44,
+      "end": 1539.44,
+      "text": " Nowadays everyone does chatgpt."
+    },
+    {
+      "start": 1539.44,
+      "end": 1542.44,
+      "text": " You can make complex websites."
+    },
+    {
+      "start": 1542.44,
+      "end": 1543.44,
+      "text": " You can earn more money."
+    },
+    {
+      "start": 1543.44,
+      "end": 1544.44,
+      "text": " Then the second thing is."
+    },
+    {
+      "start": 1544.44,
+      "end": 1546.44,
+      "text": " Get a job as a web developer."
+    },
+    {
+      "start": 1546.44,
+      "end": 1548.44,
+      "text": " If you get a job as a web developer."
+    },
+    {
+      "start": 1548.44,
+      "end": 1550.44,
+      "text": " If you become a good web developer."
+    },
+    {
+      "start": 1550.44,
+      "end": 1551.44,
+      "text": " Then you will get a job."
+    },
+    {
+      "start": 1551.44,
+      "end": 1552.44,
+      "text": " And it's not like jobs have become less."
+    },
+    {
+      "start": 1552.44,
+      "end": 1555.44,
+      "text": " In fact, the demand for senior developers is increasing."
+    },
+    {
+      "start": 1555.44,
+      "end": 1557.44,
+      "text": " And their backers are also increasing."
+    },
+    {
+      "start": 1557.44,
+      "end": 1559.44,
+      "text": " People are earning more money in coding."
+    },
+    {
+      "start": 1559.44,
+      "end": 1560.44,
+      "text": " Than they were earning before."
+    },
+    {
+      "start": 1560.44,
+      "end": 1562.44,
+      "text": " If you are a very basic developer."
+    },
+    {
+      "start": 1562.44,
+      "end": 1564.44,
+      "text": " Then yes, chatgpt will replace you."
+    },
+    {
+      "start": 1564.44,
+      "end": 1566.44,
+      "text": " After this, you can sell your services."
+    },
+    {
+      "start": 1566.44,
+      "end": 1568.44,
+      "text": " By making an Instagram account."
+    },
+    {
+      "start": 1568.44,
+      "end": 1571.44,
+      "text": " If you upload any kind of images on Instagram."
+    },
+    {
+      "start": 1571.44,
+      "end": 1573.44,
+      "text": " And if you take a little bit of traction."
+    },
+    {
+      "start": 1573.44,
+      "end": 1575.44,
+      "text": " Where you talk."
+    },
+    {
+      "start": 1575.44,
+      "end": 1576.44,
+      "text": " About websites."
+    },
+    {
+      "start": 1576.44,
+      "end": 1577.44,
+      "text": " About all these things."
+    },
+    {
+      "start": 1577.44,
+      "end": 1578.44,
+      "text": " Then clients start approaching you."
+    },
+    {
+      "start": 1578.44,
+      "end": 1580.44,
+      "text": " Many clients approach me."
+    },
+    {
+      "start": 1580.44,
+      "end": 1582.44,
+      "text": " Who tell me that I want to make a website."
+    },
+    {
+      "start": 1582.44,
+      "end": 1584.44,
+      "text": " I am not saying that you should have a lot of followers."
+    },
+    {
+      "start": 1584.44,
+      "end": 1586.44,
+      "text": " You can start with very few followers."
+    },
+    {
+      "start": 1586.44,
+      "end": 1589.44,
+      "text": " After this, you can give people one-to-one help."
+    },
+    {
+      "start": 1589.44,
+      "end": 1591.44,
+      "text": " You will get this from clients' Instagram."
+    },
+    {
+      "start": 1591.44,
+      "end": 1592.44,
+      "text": " Or from social media."
+    },
+    {
+      "start": 1592.44,
+      "end": 1593.44,
+      "text": " At the end of your reel."
+    },
+    {
+      "start": 1593.44,
+      "end": 1595.44,
+      "text": " You can say that if you want to learn anything."
+    },
+    {
+      "start": 1595.44,
+      "end": 1596.44,
+      "text": " Then you come to my DM."
+    },
+    {
+      "start": 1596.44,
+      "end": 1597.44,
+      "text": " I will tell you."
+    },
+    {
+      "start": 1597.44,
+      "end": 1600.44,
+      "text": " And you get clients very easily."
+    },
+    {
+      "start": 1600.44,
+      "end": 1602.44,
+      "text": " Trust me if it helps you."
+    },
+    {
+      "start": 1602.44,
+      "end": 1604.44,
+      "text": " After this, you can sell a course."
+    },
+    {
+      "start": 1604.44,
+      "end": 1607.44,
+      "text": " Which I was going to sell this course."
+    },
+    {
+      "start": 1607.44,
+      "end": 1609.44,
+      "text": " I have uploaded it for free."
+    },
+    {
+      "start": 1609.44,
+      "end": 1611.44,
+      "text": " But this course was going to be paid to you."
+    },
+    {
+      "start": 1611.44,
+      "end": 1612.44,
+      "text": " This is the truth."
+    },
+    {
+      "start": 1612.44,
+      "end": 1614.44,
+      "text": " And whenever you get this course paid."
+    },
+    {
+      "start": 1614.44,
+      "end": 1616.44,
+      "text": " Then definitely everyone would have paid for this course."
+    },
+    {
+      "start": 1616.44,
+      "end": 1619.44,
+      "text": " Now it is not necessary that you have to make a course for web development."
+    },
+    {
+      "start": 1619.44,
+      "end": 1621.44,
+      "text": " There are many things inside web development."
+    },
+    {
+      "start": 1621.44,
+      "end": 1623.44,
+      "text": " Like how to use chat gpt api."
+    },
+    {
+      "start": 1623.44,
+      "end": 1624.44,
+      "text": " Make a course for that."
+    },
+    {
+      "start": 1624.44,
+      "end": 1626.44,
+      "text": " Make a course for chat gpt."
+    },
+    {
+      "start": 1626.44,
+      "end": 1627.44,
+      "text": " If you want to make a website."
+    },
+    {
+      "start": 1627.44,
+      "end": 1629.44,
+      "text": " Then it will be easy for you to sell from the course."
+    },
+    {
+      "start": 1629.44,
+      "end": 1631.44,
+      "text": " The course economy is very huge."
+    },
+    {
+      "start": 1631.44,
+      "end": 1632.44,
+      "text": " Many people contacted me."
+    },
+    {
+      "start": 1632.44,
+      "end": 1634.44,
+      "text": " To buy this course."
+    },
+    {
+      "start": 1634.44,
+      "end": 1636.44,
+      "text": " That I should launch this course on their platform."
+    },
+    {
+      "start": 1636.44,
+      "end": 1637.44,
+      "text": " As a paid course."
+    },
+    {
+      "start": 1637.44,
+      "end": 1638.44,
+      "text": " But I didn't do it."
+    },
+    {
+      "start": 1638.44,
+      "end": 1640.44,
+      "text": " Because I wanted to give this course for free."
+    },
+    {
+      "start": 1640.44,
+      "end": 1641.44,
+      "text": " I had decided."
+    },
+    {
+      "start": 1641.44,
+      "end": 1642.44,
+      "text": " I had posted it."
+    },
+    {
+      "start": 1642.44,
+      "end": 1644.44,
+      "text": " Till the last moment people contacted me."
+    },
+    {
+      "start": 1644.44,
+      "end": 1646.44,
+      "text": " That don't put the course for free."
+    },
+    {
+      "start": 1646.44,
+      "end": 1647.44,
+      "text": " But I put it."
+    },
+    {
+      "start": 1647.44,
+      "end": 1649.44,
+      "text": " So you have to write sigma batch op in the comment section."
+    },
+    {
+      "start": 1649.44,
+      "end": 1651.44,
+      "text": " And you have to hit the like too."
+    },
+    {
+      "start": 1651.44,
+      "end": 1653.44,
+      "text": " Now in total, by uploading this course for free."
+    },
+    {
+      "start": 1653.44,
+      "end": 1655.44,
+      "text": " Many course sellers have been harmed."
+    },
+    {
+      "start": 1655.44,
+      "end": 1658.44,
+      "text": " Because when you get iphone 15, 16, 19 pro max for free."
+    },
+    {
+      "start": 1658.44,
+      "end": 1660.44,
+      "text": " Then who will ask blackberry."
+    },
+    {
+      "start": 1660.44,
+      "end": 1661.44,
+      "text": " That too paid blackberry."
+    },
+    {
+      "start": 1661.44,
+      "end": 1662.44,
+      "text": " And I am saying this because."
+    },
+    {
+      "start": 1662.44,
+      "end": 1664.44,
+      "text": " The more hard work I have put in it."
+    },
+    {
+      "start": 1664.44,
+      "end": 1666.44,
+      "text": " And the more experience I have put."
+    },
+    {
+      "start": 1666.44,
+      "end": 1667.44,
+      "text": " Only I know that."
+    },
+    {
+      "start": 1667.44,
+      "end": 1669.44,
+      "text": " In the coming videos, you will also know."
+    },
+    {
+      "start": 1669.44,
+      "end": 1670.44,
+      "text": " So that's why stay tuned."
+    },
+    {
+      "start": 1670.44,
+      "end": 1673.44,
+      "text": " You will get a lot of things in this course."
+    },
+    {
+      "start": 1673.44,
+      "end": 1674.44,
+      "text": " In the coming videos."
+    },
+    {
+      "start": 1674.44,
+      "end": 1675.44,
+      "text": " I am aware of the fact."
+    },
+    {
+      "start": 1675.44,
+      "end": 1677.44,
+      "text": " That we are taking a very slow start."
+    },
+    {
+      "start": 1677.44,
+      "end": 1678.44,
+      "text": " But remember what I said."
+    },
+    {
+      "start": 1678.44,
+      "end": 1679.44,
+      "text": " We will raise the bar like anything."
+    },
+    {
+      "start": 1679.44,
+      "end": 1680.44,
+      "text": " So access the playlist."
+    },
+    {
+      "start": 1680.44,
+      "end": 1681.44,
+      "text": " Like the video."
+    },
+    {
+      "start": 1681.44,
+      "end": 1683.44,
+      "text": " Give your village land to me."
+    },
+    {
+      "start": 1683.44,
+      "end": 1685.44,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "start": 1685.44,
+      "end": 1687.44,
+      "text": " And I will see you next time."
+    },
+    {
+      "start": 1699.44,
+      "end": 1710.44,
+      "text": " Outro Music."
+    }
+  ],
+  "full_text": "In the last video, you guys gave me a lot of love. It's my pleasure to keep this course free. I deserve a like for this free course. You know, when I started web development, there was no comprehensive course of this quality. Forget free or paid, there was no such course. So I can understand how important it is for some people to be free of this course. And trust me, I live up to the expectations. With that said, like this video because in this video, we are going to make our first website. And in this video, I am going to order iPhone 15 Pro Max. Why? How? What will happen? We will see that in the next video. For many of you, this will be the first website of your life. So it's going to be fun. You guys are excited, right? Write in the comment, I am excited. And whatever I am excited will write in the comment, I will give heart to all those comments. In this video, we will learn to link an HTML website with CSS and JavaScript. Along with that, in this video, I am going to give you guys notes, cheat sheets, and many more resources. I will tell you guys some techniques that I have learned in years. And it will literally make your web development speed 10x. In this video, we will also see how to make our VS Code awesome. So that your VS Code screen will look killer. In this video, I will also tell you guys how to earn money from web development. So let's start with full energy. Let's roll the intro. 🎶Music🎶 Alright guys, so we have come to our computer screen. Before moving forward in the video, I would like to tell you all that do access this playlist. Secondly, we are very close to 5 million subscribers. So if you haven't hit the subscribe button yet, then do it. In today's video, we are going to make our first website, as I have already told you. The first thing we will do is to customize our VS Code. So this is the folder in which we started our web development series. Now I have to give you guys the source code of this web development series. So I will configure Git here. Now it is not necessary for you to know about Git. But I will fire the GitHub desktop here. And what I will do here is that I will add a new repository. I will click on add here. I will click on create new repository. I will name it Sigma Web Dev Codes. And this is our folder. So I will select this folder. I will initialize this repository with readme. And I will write source code for Sigma Web Development Codes here. I will click on create repository. By doing this, a repository will be created here whose name is Sigma Web Dev Codes. I will put all the things that were relevant from the first video here. So these two files were relevant from the first video. So I will name it video 1. Right click, new folder. I will make it video 1 here. And I will move these two files to the video 1 folder. I am not pushing all these videos on Git. These are sample videos. You can use your sample videos. So now whatever the source code will be, I will keep updating it here. And I will keep pushing it on Git here. Now how do we push it on Git here? You guys don't need to learn this. But this procedure is very simple. Why do we use Git? I would like to tell you that Git is used by web developers. We use it by general coders. When they have to collaborate their code with other people. So what will happen is that you will work with many programmers. And those programmers will collaborate with your source code. And to do this kind of collaboration, they will also push some code. You will also push some code. Maybe one person is editing a file. One person is editing another file. So GitHub comes into use here. And what is GitHub Desktop? GitHub Desktop is a utility to use Git. The difference between Git and GitHub is that Git is an open source. But GitHub is a Microsoft owned company. Which helps you to host repositories on your web interface using Git. I will tell you more about Git in the coming videos. But I am pushing this repository on my GitHub account. So you will get the link of the repository in the description. So as I will give you links, you will get all the code if you follow it. And I will talk about it later. I am making this video, the course, impact. So that absolute beginners can follow it. So as I click on the published repository, this code will sync with my GitHub account. So all the code that I am going to upload here will go to my GitHub account. And it will keep on syncing. The changes that will be here will be there. If someone has made changes there, I can pull it here. I can click here and pull it by doing fetch origin. I will teach you all this. I will dedicate a whole video to Git. You don't take tension. I did this thing so that I can give you code. Now I will make a folder named video2 here. And I will go inside this video2 folder. I will press shift right click and open with VS code. So here is open with code. You will get this option if you have installed VS code as I said. If you have made some changes and you have not checked, that checkbox which I showed you, you may have a problem. So we will do this no, we will dismiss the notification. Now whatever file I make here, like I will make index.html here, that file will be made here too. So everyone knows about this now. I know there are a lot of intermediate people here who are saying that we already know all these things. But I am making this course according to this that all beginners can also follow along. So I will make three files here. One I made here index.html. The second file I am going to make is style.css. And I am going to make the third file script.js. And the name of these files can be anything. But I just want to keep these files self-explanatory. By looking at their name, you will know what they are doing. Index.html, script.js, JavaScript file, style.css, a style sheet. So I made these three files here. I will go to index.html and put an exclamation mark. And as soon as I put an exclamation mark, you see this code has come here. I will click on view word wrap so that you can see this code. The horizontal scroll bar moves away from the word wrap. I checked the word wrap here. So now you see here that we will understand this code. But for now, you understand that this code is HTML code. We use it to make a website. Now come to the extensions tab of VS Code. Extensions are used to enhance the functionality of VS Code. We use extensions to make VS Code better. The extensions of VS Code help us write code. So which extension will we use? First of all, I will put some extensions here which will make our VS Code killer. If your friends see it, they will say, what is this? So what I will do here is VS Code icons. There is an extension called VS Code icons which I will install as soon as I do. You will get to know that whatever file it is, like you are seeing here, its icon has come. The icon was not coming earlier. If you look at the video behind, you can see all these icons here. Thanks for installing VS Code icons. I will activate it here. And here you can see that our icons are looking good. In the coming time, if we make a folder, like if I made a folder, then this kind of icon will come. So these icons look good. Come back to the extensions tab. And here are a lot of good themes that you can use. There are some themes, Jellyfish theme, one is GitHub theme, there are a lot of themes. You can use these themes. But I can only put one theme at a time. This is the default VS Code theme which shows you VS Code in this way. Now if I change my theme, then my VS Code will look different. I will show you which one I will prefer when it comes to theme. First of all, I will show you GitHub theme here how it looks. So GitHub theme is an official theme provided by GitHub. Now look here, GitHub dark, GitHub light, GitHub dimmed, GitHub colorblind. I like this one a little better because the colors in it, sorry, I don't like this one. I will choose GitHub dark here. I will choose this one because the colors here are different. Another theme that is liked is Jellyfish. And here Jellyfish theme is liked by a lot of people. If I install this, then your VS Code will look like this. You can see Jellyfish will look like this. After this, there is a material theme which is also very popular. And if I use material theme here, material theme and material theme icons, we had to install this material theme. If you have also installed material theme icons, then you can change your icons to control which extension. And here we have installed a lot of extensions. I will also tell you how to delete extensions. Here I am showing VS Code material theme icons like this. And if you want, you can use VS Code icons. If I want the material theme icon to be removed, then what I will do here is I will remove it like this. And all my extensions are visible here. Like material theme icon. And I want to use this one, then I will select it. And if I want, I can also uninstall it. And sometimes when we uninstall anything, then reload is required. So I have to click on reload required. And when I click on reload required, then my VS Code will be reloaded. So you can customize your VS Code according to your needs. I will select my VS Code icons here so that my icons look like this. I like this a little. I also like jellyfish theme a lot. After this, there is another extension whose name is Prettier. I will not install it either. But I just want to tell you. There is another extension ES7. When we react, then you will know. And yes, we will react in this course. For all those asking. Sorry for the spoilers, but we are going to react in this course. So here is ES7 plus react, Redux, React Native Snippets. This extension gives you React snippets. We will use it when we react. We will not install it for now. But now the most important extension is called Live Preview. We will install this extension called Live Preview. Because this is a very useful extension. All the extensions I told you mostly help you. To change the look and feel of VS Code. But the extension I am telling you today, Live Preview, you will actually use it. Let's come to our HTML, CSS, and JavaScript files. So here are our HTML, CSS, and JavaScript files. This is the HTML file. This is some code. Which tells the website how to look. Okay. So here I am saying that the title should have a document. I will write here. Harry's first website. Harry's course's first website. Harry's course's first website. Harry's first website will be a lie. Your first website. You have to write your name in this. Okay. Whatever your name is. Key first website. And if I write inside the body, Hey, this is my first website. And everyone write congratulations in the comment below. Everyone whose first website it is, write congratulations. Congratulations for my first website. Okay. And congratulate each other. Make the atmosphere in the comment section. I also come in the comment section. Okay. And I give you all my heart. Hey, this is my first website. Okay. Now. How do I see it? The biggest question of people is that there are two ways to see. The extension we have installed. Live server. Live preview. Sorry. First live server also worked. But Microsoft has released live preview. So the latest extension. I will recommend it. Live server also works. But I am not going to run live server. I am going to use live preview. After installing live preview. Here you see this icon. You are seeing above. If you click this. Your website will look like this. Now you say that I want to see this website here. In the browser. Because my website will be seen in the browser. So if you want to see this in the browser. Click here. Open in browser. So it will open in the browser. And I will tell you a fun thing. Listen to the fun thing too. You can close it from here. And you can write here. Harry's course is good. Assume you have written. Okay. I am praising my course. But yes, what is it? Harry's course is good. Okay. I wrote it here. And you noticed one thing here. I did not reload this website. But even after that. He updated this content here. Which I wrote in this VS code. That is, whatever I will write here. Without reloading. It will be updated here. Will it be done or not? Clap. What should be the clap for us? Okay. Will be done. And here. Hey, this is my first website. Harry's course is good. Now I will write here. Sigma Harry's course is good. Sigma Harry's course is good. Sigma Harry's course is good. Okay. So here you have seen. How this extension will help us. If you reload it. It will not make any difference. Because it is being reloaded live. So there are two things. Sometimes we want. Our page. It will be our preview here. I close it. So that you can see the code wide. Sometimes we want. That our code. We can see it here. Because we want to see. Its live preview. So assume I am writing anything. Harry's course is good. And this is Sigma course. And assume I write something else here. I can write a lot of things here. So I will write here. I will keep watching here. And I can make it small or big. Something like this. So I will see the live update here. My old videos. If you have ever seen. So I used this extension. Live server. Either this extension was not destroyed. Or I did not know. Whatever it is, it is. Okay. Now if something new comes. It takes time to find out. But this is something. That you should use. Because I use AEC in my daily life. I do web development. Okay. Many people asked. Do you also do web development? Or just teach? I do it. I make websites. I not only make videos. I also work by making websites. And yes. I earn a lot of money by making websites. Now all this code that I am writing. You will get all this on GitHub. So you will go to the description of the video. Whenever you go. Any video. The course. You will go to any video description. So you will get the code of that corresponding video. You don't have to worry about that. Now I will close this. Because my preview is visible here. Now understand HTML, CSS, JavaScript. About which we talked. About which we talked so much. In the last video. Now I will tell you. How to link all these three? Now you will say. Okay. You made index.html. Very good. Here you can see the title. Here see. Harry's course. First website. Assume I name it. Sigma web development course. So this will change. Sigma. Sigma web development. Course. Here it is written. Sigma web development course. And you can see here. That this has been updated. So this will keep getting updated. Live update will be done. Now I want. That my background. It should be red. Okay. This kind of work. Is done with CSS. So I can write here. Body. And background color. Red. Okay. This kind of syntax. Is CSS. I will teach CSS. And I will teach it in such a way. That you will not be able to forget it even if you want to. Don't take tension. What is written here. Now understand. This is CSS. Which makes the color of the body red. Okay. And here. You see. That the color of the body will be red or not. Tell in the comment section. Now I will tell beginners. That it will not be red. Okay. Why it will not be red. Beginners will think. It will be red. But it will not be. There is not such a good world. This HTML file is running now. It does not know about this CSS file. Now what is going on in my house. What does my neighbor know. Now assume I made lentils here. And I expect. Assume my neighbor has made rice. And assume I expect. That I eat it together. It does not happen. You can eat it sometimes. But you understand. What I am saying. So we will have to link. You will have to link. You have to go. You have to tell the neighbor. That brother will eat together. I am making lentils. You rice. There will be a handshake here. So how will that handshake happen. In HTML. You will tell. Where is your CSS file. So there is a link tag. And the reason for not using notepad. You will also know here. As soon as I write link here. See here link colon CSS. As soon as I select this. See here. It did half my work. Wrote RL is equal to style sheet. I have to type this manually in notepad. This is the syntax of HTML. I had to write. But here. Automatically. It has come. Okay. Now style.css. This is my luck. Its name is also style.css. And here also style.css. If its name was harry.css. Then I would have written here harry.css. And guess what. Here now my background has become red. Now if I want. Color of my text should be white. So I can make color text white here. I can write here. Color white. Now nothing will work here. I wrote color white. So see this is white. The valid CSS syntax will work. And we will talk about it later. In this course. So this is our. Which was our CSS. Now how will this JavaScript work. If I write alert here. And I write here. Welcome to Sigma. Web Development Course. Assume I wrote here. Welcome to Sigma Web Development Course. So. What will happen. Will there be an alert here? Why there is no alert? I will tell you that this. Syntax is absolutely correct. There is no problem in syntax. And I will also read JavaScript very well. So don't take this tension. What did you write? Understand this. JavaScript code is there. Which. Welcome to Sigma Web Development Course on the screen. Will flash a very simple. Why didn't he flash? Has my computer gone bad? No, my computer is absolutely right. I want to tell you. That I have to include the script. And let's include the script. Just before the body. Okay. Now as soon as I include the script here. I will write in SRC. Script.js How did I write this? First of all I wrote here. Script. Okay. What did I write first here? Script. Emmet abbreviation. What is Emmet? Emmet is a plugin. Which is built in VS code. As you select. Your. Will be auto-complete. Now if I am writing a script here. And here I am selecting colon SRC. So here. It means that I want to give a source file. If you want you can type it manually. But the suggestions that are getting here. These make your writing. Make the powers faster. Make you a great developer. And increase your powers. So that you can't get into trouble. And as soon as possible. Your as a developer. Can be self-sufficient. SRC is equal to. Script.js You can see here. I have included. Now I will come here. So you see here. Welcome to SIGMA web development course. Everyone write in the comment. My soul has been satisfied. Write. Because I know. Your soul has been satisfied. Looking at this box. JavaScript also worked. CSS was running. JavaScript also worked. Now your soul is satisfied. I will reload it. Will come again. I will do OK. Will be closed. So as soon as I visit this website. Here I will get to see an alert. This is called an alert. In JavaScript. I will tell you what happens next. JavaScript. Don't say this. You didn't tell the alert. Don't want to start weirdly. I will finish HTML. Then CSS. Then JavaScript. So you guys don't worry at all. And along with this. The best practices. I am telling you. You keep them in mind. Because what I am telling you. It is coming from my experience. It is coming from a lot of time experience. And definitely will help you. Like I said live server. You can use it if you want. Nothing wrong in that. Use live preview. From Microsoft. Okay. Awesome. Now I want you all. Write SIGMA batch OP in the comment. If everyone is enjoying the course. Then put SIGMA batch OP in the comment. It will be fun to see. Yes, this is a batch. What happened if it is a free course? It is a batch. So write SIGMA course OP. It will be fun to put a batch tag. Now a lot of people had a comment. In the last video. How to do this mouse wheel. So you have to go to settings. You have to write mouse wheel here. And here you have to. Check the editor mouse wheel zoom. Then you press the control. From the mouse wheel. I have pressed the control here. As soon as I do this mouse wheel. I will be able to zoom in. And if I do the command palette by right clicking here. Then I can also toggle the screencast mode here. Then whatever I will write here. You will get to see that. I have not toggled the screencast mode in this video. Because you already know what I am typing. Okay. So I can also toggle the screencast mode like this. That is, I can turn it on. So that you can see all the things below. What I am doing. In the last video. We talked about how websites work. And what we did. You understood very well. Now I will take the example of iPhone 15 Pro Max. And I will show you by ordering one. How will the client-server interaction be? Whenever a user orders an iPhone. Okay, so you will find it interesting. I will show you here. So guys, how does the website work here? I have come to explain on apple.com. Now see, apple.com is a website. Okay, the data must have come from their server. Okay, whatever these HTML files are. I will click on pre-order here quickly. And after this, I will simply. When I am recording, it has not even come. By the way, it is saying that it will come by September. I will select iPhone 15 Pro Max. Let's take any color. Let's take black titanium. What is going on? Let's take 250 GB. Let's take no trade-in. No Apple coverage. After this, you see what they have done here. Communication is going on with their servers. So in short, this is the HTML, CSS, JavaScript. You can see, I have sourced its view page here. So I can see it here like this. And this is our original website. That is, on which we were working. Now I will check out quickly here. I will continue as a guest. I will show you a fun thing. As soon as I click on inspect and click on network. You see, 2 and 4 communication is going on with Apple's servers. Which means that as I am doing action here. JavaScript is communicating to the server. And there, appropriate action server is taking. And is sending me data. I will say here, I would like to be delivered. Continue to shipping address. I will put the name and all. Will deliver on 19th October. If the shipping date comes, I will tell you. I will keep the update to you. Yes, everything is fine. Terms and conditions. I read it, I agree completely. Place your order. I agreed, I placed your order. Like the video. Because I order iPhones to explain web development to you. Here we have OTP. I will confirm OTP. And my purchase has been done here. In total, I requested something from the Apple.com server. I said, give me an iPhone 15 Pro Max. Apple.com said, take it bro. So this kind of communication between the server and the client. This is done through JavaScript. Without loading the page. Like you saw, I selected iPhone here. After that, I clicked different things. So all those things. How are they done? They are done with the help of JavaScript. How is the styling done? With the help of CSS. And all that is written is HTML. I hope you will remember this example. And if the phone comes, I will definitely show you. Otherwise, many people will say, this is fake. I will show you when this phone comes. Then I will unbox in front of you. So this is how your websites work. How to communicate with a client server. I hope you understood from this example. Tell me in the comment section. If I want to give away this iPhone. What will be the best thing? So that you also know. I have done a genuine giveaway. And I can also do a giveaway. You tell me in the comment section. I don't know about all this. So if you have knowledge about this, tell me. Now I want to tell you. Where will you get notes and cheat sheets? If you go to codewithali.com. Slash notes. Then you will get to see notes. And you can download notes here. Along with that, you will get to see cheat sheets below. For example, if I want to access the HTML cheat sheet. Then I can access the cheat sheet here. There are all the elements here. But now you are in this course. I will tell you about all the elements. Along with that, if you want to download my handwritten notes. So from here you can download PDF notes. I have written this handwritten. You will enjoy reading. In this course, I will tell you everything. But if you download these notes. You will enjoy even more. I will make your learning experience so buttery. That you will also say that it was fun. I want you all to do one thing. Put the initial review of this course. In this first video. I want you all to go to this video. And in this video. In the comment section. Post the initial review. I want you to write in the comment section. Of this first video. How did you like this course? And give me stars out of 5. Tell me by rating it star. We are talking about the initial review. I know the course has not gone too far. But what quality and all these things. After seeing everything, I have to comment below. If you do this work. I will like it from the heart. Go to the first video. And rate this course. Now we will talk. After doing this course. How can you earn money? So the first way. It is very simple to earn money from web development. You do freelance. Freelance as a web developer. You make websites. There are many websites. Which you can make. And by making them. You will get a lot of good money. Many people integrate APIs. And by integrating APIs. Many people earn a lot of good money. Many people say that chat gpt has come. Now chat gpt has come. So nothing will happen. Everything is done by chat gpt. But this is not true. Making a website for you. It makes it easier according to me. And when you use chat gpt. You become a giga chat developer. So use chat gpt as much as possible. And you can save your time. In fact, I tell the truth. Since the time chat gpt has come. I am able to deliver more. To my freelancing clients. All the websites I had to make from the beginning. I do more than half work from chat gpt. And the work that chat gpt is not able to do. I do it. Finally I do the package. And I don't have to answer anyone. What did I use from chat gpt? What did I do without chat gpt? You can easily deliver everything. Use chat gpt. Chat gpt can't do everything. You have to use chat gpt. And after that, make a website. And deliver it to the freelancing client. Where will you get freelancing clients? You can go to a website like fiverr. Yes, I know that it is difficult to get work on fiverr. But you can go to the buyer request. Fiverr has a buyer request option. Search it. If you go here. You can match with the buyer. If I show you images. So here is a buyer request. You can give your pitch to these people. I have done this thing. And I have to do this work. You will get work. It will start from here. As your gig gets good reviews. You will earn more money. Like suppose you have a gig on fiverr. No one has ever ordered on it. Then you will never get work easily. But suppose 5-6 people have ordered on your gig. And everyone gave you 5 stars. Then things become easy for you. Because the buyers want. The credibility of the people they are getting work from. Should be good. Because they also need work. And they are also giving money. So they also want that their money should not be wasted. So here fiverr, upwork. There are many other freelancing websites. On which you can try. But before trying. You should know how to make good websites. And today. Responsive. Using cutting edge technologies. You want to integrate chatgpt. You will get such work. No one will tell you. Make me a design. Make you a simple navbar. I am saying most of the clients. Don't do all this work. Nowadays everyone does chatgpt. You can make complex websites. You can earn more money. Then the second thing is. Get a job as a web developer. If you get a job as a web developer. If you become a good web developer. Then you will get a job. And it's not like jobs have become less. In fact, the demand for senior developers is increasing. And their backers are also increasing. People are earning more money in coding. Than they were earning before. If you are a very basic developer. Then yes, chatgpt will replace you. After this, you can sell your services. By making an Instagram account. If you upload any kind of images on Instagram. And if you take a little bit of traction. Where you talk. About websites. About all these things. Then clients start approaching you. Many clients approach me. Who tell me that I want to make a website. I am not saying that you should have a lot of followers. You can start with very few followers. After this, you can give people one-to-one help. You will get this from clients' Instagram. Or from social media. At the end of your reel. You can say that if you want to learn anything. Then you come to my DM. I will tell you. And you get clients very easily. Trust me if it helps you. After this, you can sell a course. Which I was going to sell this course. I have uploaded it for free. But this course was going to be paid to you. This is the truth. And whenever you get this course paid. Then definitely everyone would have paid for this course. Now it is not necessary that you have to make a course for web development. There are many things inside web development. Like how to use chat gpt api. Make a course for that. Make a course for chat gpt. If you want to make a website. Then it will be easy for you to sell from the course. The course economy is very huge. Many people contacted me. To buy this course. That I should launch this course on their platform. As a paid course. But I didn't do it. Because I wanted to give this course for free. I had decided. I had posted it. Till the last moment people contacted me. That don't put the course for free. But I put it. So you have to write sigma batch op in the comment section. And you have to hit the like too. Now in total, by uploading this course for free. Many course sellers have been harmed. Because when you get iphone 15, 16, 19 pro max for free. Then who will ask blackberry. That too paid blackberry. And I am saying this because. The more hard work I have put in it. And the more experience I have put. Only I know that. In the coming videos, you will also know. So that's why stay tuned. You will get a lot of things in this course. In the coming videos. I am aware of the fact. That we are taking a very slow start. But remember what I said. We will raise the bar like anything. So access the playlist. Like the video. Give your village land to me. Thank you so much guys for watching this video. And I will see you next time. Outro Music."
+}

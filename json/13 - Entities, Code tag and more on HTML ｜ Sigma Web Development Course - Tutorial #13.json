@@ -1,0 +1,1630 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": " Guys, we have seen almost everything in HTML."
+    },
+    {
+      "start": 2.6,
+      "end": 5.28,
+      "text": " In today's video, we will conclude HTML"
+    },
+    {
+      "start": 5.28,
+      "end": 7.48,
+      "text": " and talk about some such miscellaneous things"
+    },
+    {
+      "start": 7.48,
+      "end": 10.040000000000001,
+      "text": " which will help you a lot in your web development journey."
+    },
+    {
+      "start": 10.040000000000001,
+      "end": 12.52,
+      "text": " After that, we will start CSS from the coming videos."
+    },
+    {
+      "start": 12.52,
+      "end": 14.72,
+      "text": " I am very excited to conclude HTML."
+    },
+    {
+      "start": 14.72,
+      "end": 18.92,
+      "text": " You guys like this video and write Sigma patch op in the comment section below."
+    },
+    {
+      "start": 18.92,
+      "end": 20.28,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "start": 20.28,
+      "end": 21.72,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 30.72,
+      "end": 33.56,
+      "text": " So guys, as you can see, I have come to my computer screen."
+    },
+    {
+      "start": 33.56,
+      "end": 36.2,
+      "text": " And without wasting time, I will create a new folder here."
+    },
+    {
+      "start": 36.2,
+      "end": 37.88,
+      "text": " I will name it video 13."
+    },
+    {
+      "start": 37.88,
+      "end": 41.0,
+      "text": " I will come in this, right click and open the VS code."
+    },
+    {
+      "start": 41.0,
+      "end": 45.120000000000005,
+      "text": " And I will make a file index.html."
+    },
+    {
+      "start": 45.120000000000005,
+      "end": 45.8,
+      "text": " Okay."
+    },
+    {
+      "start": 45.8,
+      "end": 49.04,
+      "text": " Now here I have given the file index.html."
+    },
+    {
+      "start": 49.04,
+      "end": 50.92,
+      "text": " Now I want to tell you one thing."
+    },
+    {
+      "start": 50.92,
+      "end": 55.400000000000006,
+      "text": " There are many things in HTML that you have to explore yourself."
+    },
+    {
+      "start": 55.400000000000006,
+      "end": 59.400000000000006,
+      "text": " I will tell you some things here and after this video, I will conclude HTML."
+    },
+    {
+      "start": 59.4,
+      "end": 61.24,
+      "text": " If you want in HTML,"
+    },
+    {
+      "start": 61.24,
+      "end": 65.36,
+      "text": " I will turn on Word Wrap and toggle Screencast Mode."
+    },
+    {
+      "start": 65.36,
+      "end": 67.56,
+      "text": " Suppose you want to write this in HTML,"
+    },
+    {
+      "start": 67.56,
+      "end": 69.12,
+      "text": " 3 is greater than 4."
+    },
+    {
+      "start": 69.12,
+      "end": 70.52,
+      "text": " Suppose you want to write this."
+    },
+    {
+      "start": 70.52,
+      "end": 72.72,
+      "text": " If you try to write this in HTML,"
+    },
+    {
+      "start": 72.72,
+      "end": 74.32,
+      "text": " I will show you the preview of this."
+    },
+    {
+      "start": 74.32,
+      "end": 76.4,
+      "text": " So it came here by writing 3 is greater than 4."
+    },
+    {
+      "start": 76.4,
+      "end": 78.32,
+      "text": " Now suppose I write here,"
+    },
+    {
+      "start": 78.32,
+      "end": 81.28,
+      "text": " this is the code for paragraph."
+    },
+    {
+      "start": 81.28,
+      "end": 81.84,
+      "text": " Okay."
+    },
+    {
+      "start": 81.84,
+      "end": 83.88,
+      "text": " And I write something like this."
+    },
+    {
+      "start": 83.88,
+      "end": 85.72,
+      "text": " Now I have written this here."
+    },
+    {
+      "start": 85.72,
+      "end": 88.0,
+      "text": " I want it to appear."
+    },
+    {
+      "start": 88.2,
+      "end": 90.8,
+      "text": " But you see here, it will not appear."
+    },
+    {
+      "start": 90.8,
+      "end": 91.8,
+      "text": " Why not?"
+    },
+    {
+      "start": 91.8,
+      "end": 94.6,
+      "text": " Because how will it know that I want to write the code for paragraph"
+    },
+    {
+      "start": 94.6,
+      "end": 97.8,
+      "text": " or I want to use this P tag as a syntax."
+    },
+    {
+      "start": 97.8,
+      "end": 100.72,
+      "text": " So HTML entities are to be avoided from this."
+    },
+    {
+      "start": 100.72,
+      "end": 103.24,
+      "text": " Now let me tell you what HTML entities are."
+    },
+    {
+      "start": 103.24,
+      "end": 106.08,
+      "text": " If you write ampersand lt semicolon here,"
+    },
+    {
+      "start": 106.08,
+      "end": 107.36,
+      "text": " lt for less than,"
+    },
+    {
+      "start": 107.36,
+      "end": 110.32,
+      "text": " then you can write it as lt semicolon."
+    },
+    {
+      "start": 110.32,
+      "end": 113.6,
+      "text": " Now if you write ampersand lt semicolon here,"
+    },
+    {
+      "start": 113.6,
+      "end": 116.6,
+      "text": " and replace it with ampersand lt semicolon,"
+    },
+    {
+      "start": 116.6,
+      "end": 120.47999999999999,
+      "text": " and you replace the greater than with ampersand gt semicolon."
+    },
+    {
+      "start": 120.47999999999999,
+      "end": 122.47999999999999,
+      "text": " I will show you this thing."
+    },
+    {
+      "start": 122.47999999999999,
+      "end": 125.88,
+      "text": " If you replace it with ampersand gt semicolon,"
+    },
+    {
+      "start": 125.88,
+      "end": 127.16,
+      "text": " then what will happen?"
+    },
+    {
+      "start": 127.16,
+      "end": 131.44,
+      "text": " That it will appear here as it is written."
+    },
+    {
+      "start": 131.44,
+      "end": 133.72,
+      "text": " As you can see, I will zoom in and show you."
+    },
+    {
+      "start": 133.72,
+      "end": 134.32,
+      "text": " Okay."
+    },
+    {
+      "start": 134.32,
+      "end": 137.72,
+      "text": " So what happens is that HTML entities are used"
+    },
+    {
+      "start": 137.72,
+      "end": 141.79999999999998,
+      "text": " to write those things that may collide with the syntax of HTML."
+    },
+    {
+      "start": 141.79999999999998,
+      "end": 143.35999999999999,
+      "text": " What does it mean to collide?"
+    },
+    {
+      "start": 143.36,
+      "end": 146.28,
+      "text": " If we write the code of paragraph tag here,"
+    },
+    {
+      "start": 146.28,
+      "end": 148.96,
+      "text": " then how will HTML know that this is the code of paragraph tag?"
+    },
+    {
+      "start": 148.96,
+      "end": 151.72000000000003,
+      "text": " Or if you want to write this thing as it is."
+    },
+    {
+      "start": 151.72000000000003,
+      "end": 153.20000000000002,
+      "text": " There is also a pre tag for this."
+    },
+    {
+      "start": 153.20000000000002,
+      "end": 155.16000000000003,
+      "text": " If you put anything in the pre tag,"
+    },
+    {
+      "start": 155.16000000000003,
+      "end": 156.08,
+      "text": " and you write here,"
+    },
+    {
+      "start": 156.08,
+      "end": 158.8,
+      "text": " then P, this is a para."
+    },
+    {
+      "start": 158.8,
+      "end": 160.96,
+      "text": " So if you write it like this,"
+    },
+    {
+      "start": 160.96,
+      "end": 162.56,
+      "text": " then it will come here as it is."
+    },
+    {
+      "start": 162.56,
+      "end": 163.44000000000003,
+      "text": " As you can see."
+    },
+    {
+      "start": 163.44000000000003,
+      "end": 163.92000000000002,
+      "text": " Okay."
+    },
+    {
+      "start": 163.92000000000002,
+      "end": 165.60000000000002,
+      "text": " It will come as it is."
+    },
+    {
+      "start": 165.60000000000002,
+      "end": 167.20000000000002,
+      "text": " And along with that,"
+    },
+    {
+      "start": 167.20000000000002,
+      "end": 168.96,
+      "text": " if you write new lines here,"
+    },
+    {
+      "start": 168.96,
+      "end": 172.44000000000003,
+      "text": " this is after few new lines."
+    },
+    {
+      "start": 172.44000000000003,
+      "end": 172.88000000000002,
+      "text": " Okay."
+    },
+    {
+      "start": 172.88,
+      "end": 174.72,
+      "text": " And some more."
+    },
+    {
+      "start": 174.72,
+      "end": 175.88,
+      "text": " If you write like this,"
+    },
+    {
+      "start": 175.88,
+      "end": 177.48,
+      "text": " then it will come as it is."
+    },
+    {
+      "start": 177.48,
+      "end": 179.04,
+      "text": " Keeping all the spaces intact."
+    },
+    {
+      "start": 179.04,
+      "end": 180.96,
+      "text": " Keeping all the new lines intact."
+    },
+    {
+      "start": 180.96,
+      "end": 182.84,
+      "text": " But it is not that tags will show up here."
+    },
+    {
+      "start": 182.84,
+      "end": 185.24,
+      "text": " For tags, we will have to use entities."
+    },
+    {
+      "start": 185.24,
+      "end": 187.24,
+      "text": " So this happens in pre tag HTML."
+    },
+    {
+      "start": 187.24,
+      "end": 188.35999999999999,
+      "text": " So we have seen entities,"
+    },
+    {
+      "start": 188.35999999999999,
+      "end": 189.44,
+      "text": " we have seen pre tag."
+    },
+    {
+      "start": 189.44,
+      "end": 191.12,
+      "text": " If you want to put a copyright symbol,"
+    },
+    {
+      "start": 191.12,
+      "end": 194.32,
+      "text": " then you can write ampersand copy semicolon."
+    },
+    {
+      "start": 194.32,
+      "end": 196.8,
+      "text": " And as you write ampersand copy semicolon here,"
+    },
+    {
+      "start": 196.8,
+      "end": 198.84,
+      "text": " then you will get to see the copyright symbol here."
+    },
+    {
+      "start": 198.84,
+      "end": 199.88,
+      "text": " As you can see."
+    },
+    {
+      "start": 199.88,
+      "end": 200.44,
+      "text": " Okay."
+    },
+    {
+      "start": 200.44,
+      "end": 203.2,
+      "text": " So you can do such things with the help of HTML entities."
+    },
+    {
+      "start": 203.2,
+      "end": 205.04,
+      "text": " So you try out all these examples."
+    },
+    {
+      "start": 205.04,
+      "end": 206.68,
+      "text": " Non-breaking spaces."
+    },
+    {
+      "start": 206.68,
+      "end": 207.48,
+      "text": " Along with that,"
+    },
+    {
+      "start": 207.48,
+      "end": 208.76,
+      "text": " you can use special symbols."
+    },
+    {
+      "start": 208.76,
+      "end": 210.16,
+      "text": " Like we saw copyright."
+    },
+    {
+      "start": 210.16,
+      "end": 213.56,
+      "text": " Ampersand nbsp is used for space."
+    },
+    {
+      "start": 213.56,
+      "end": 214.84,
+      "text": " And it is very important."
+    },
+    {
+      "start": 214.84,
+      "end": 217.4,
+      "text": " So if I write here copyright."
+    },
+    {
+      "start": 217.4,
+      "end": 217.64,
+      "text": " Okay."
+    },
+    {
+      "start": 217.64,
+      "end": 220.4,
+      "text": " I write here copyright."
+    },
+    {
+      "start": 220.4,
+      "end": 221.8,
+      "text": " And suppose I want for some reason,"
+    },
+    {
+      "start": 221.8,
+      "end": 223.44,
+      "text": " after seeing a lot of spaces here."
+    },
+    {
+      "start": 223.44,
+      "end": 225.12,
+      "text": " And I write here code with Harry."
+    },
+    {
+      "start": 225.12,
+      "end": 225.6,
+      "text": " Okay."
+    },
+    {
+      "start": 225.6,
+      "end": 227.32,
+      "text": " So if I write copyright code with Harry,"
+    },
+    {
+      "start": 227.32,
+      "end": 228.96,
+      "text": " then this space will be considered as a fake space."
+    },
+    {
+      "start": 228.96,
+      "end": 231.76000000000002,
+      "text": " Because the extra spaces in HTML are ignored."
+    },
+    {
+      "start": 231.76000000000002,
+      "end": 232.96,
+      "text": " So if you see here,"
+    },
+    {
+      "start": 232.96,
+      "end": 235.60000000000002,
+      "text": " then the code with Harry came immediately after the copyright."
+    },
+    {
+      "start": 235.60000000000002,
+      "end": 237.92000000000002,
+      "text": " But ideally we don't want that."
+    },
+    {
+      "start": 237.92000000000002,
+      "end": 238.76000000000002,
+      "text": " What do we want?"
+    },
+    {
+      "start": 238.76000000000002,
+      "end": 240.92000000000002,
+      "text": " We want that the spaces that I have put,"
+    },
+    {
+      "start": 240.92000000000002,
+      "end": 241.52,
+      "text": " they come."
+    },
+    {
+      "start": 241.52,
+      "end": 242.8,
+      "text": " So don't put spaces."
+    },
+    {
+      "start": 242.8,
+      "end": 244.32,
+      "text": " You put ampersand nbsp."
+    },
+    {
+      "start": 244.32,
+      "end": 246.8,
+      "text": " The more you put ampersand nbsp,"
+    },
+    {
+      "start": 246.8,
+      "end": 247.60000000000002,
+      "text": " the more spaces will come."
+    },
+    {
+      "start": 247.60000000000002,
+      "end": 248.24,
+      "text": " You see here."
+    },
+    {
+      "start": 248.24,
+      "end": 249.44,
+      "text": " These spaces are coming."
+    },
+    {
+      "start": 249.44,
+      "end": 252.20000000000002,
+      "text": " So whenever you want to put space in your HTML code,"
+    },
+    {
+      "start": 252.20000000000002,
+      "end": 255.44,
+      "text": " ampersand nbsp is something you should go after."
+    },
+    {
+      "start": 255.44,
+      "end": 255.84,
+      "text": " Okay."
+    },
+    {
+      "start": 255.96,
+      "end": 256.76,
+      "text": " So here,"
+    },
+    {
+      "start": 256.76,
+      "end": 259.28000000000003,
+      "text": " how to put these breaking spaces."
+    },
+    {
+      "start": 259.28000000000003,
+      "end": 260.2,
+      "text": " And along with that,"
+    },
+    {
+      "start": 260.2,
+      "end": 261.68,
+      "text": " the reserved characters in HTML,"
+    },
+    {
+      "start": 261.68,
+      "end": 263.04,
+      "text": " like less than, greater than,"
+    },
+    {
+      "start": 263.04,
+      "end": 265.04,
+      "text": " you can do all this with HTML entities."
+    },
+    {
+      "start": 265.04,
+      "end": 266.0,
+      "text": " After this,"
+    },
+    {
+      "start": 266.0,
+      "end": 267.32,
+      "text": " what is quotation tag?"
+    },
+    {
+      "start": 267.32,
+      "end": 270.48,
+      "text": " Quotation tag helps you write quotation in this way."
+    },
+    {
+      "start": 270.48,
+      "end": 272.96,
+      "text": " I will tell you the example of quotation tag here."
+    },
+    {
+      "start": 272.96,
+      "end": 274.96,
+      "text": " So the quotation tag works like this."
+    },
+    {
+      "start": 274.96,
+      "end": 275.92,
+      "text": " And as soon as you write,"
+    },
+    {
+      "start": 275.92,
+      "end": 277.32,
+      "text": " this quotation text here."
+    },
+    {
+      "start": 277.32,
+      "end": 279.08,
+      "text": " So what will happen is that the search engines will know"
+    },
+    {
+      "start": 279.08,
+      "end": 280.72,
+      "text": " that you are actually writing a quotation."
+    },
+    {
+      "start": 280.72,
+      "end": 281.24,
+      "text": " Okay."
+    },
+    {
+      "start": 281.24,
+      "end": 284.24,
+      "text": " And you can also style it with CSS."
+    },
+    {
+      "start": 284.36,
+      "end": 287.2,
+      "text": " Then here if you want to cite anything,"
+    },
+    {
+      "start": 287.2,
+      "end": 288.88,
+      "text": " you can put its URL."
+    },
+    {
+      "start": 288.88,
+      "end": 290.88,
+      "text": " Similarly, you can also use Q tag."
+    },
+    {
+      "start": 290.88,
+      "end": 291.68,
+      "text": " Site is equal to,"
+    },
+    {
+      "start": 291.68,
+      "end": 292.68,
+      "text": " put the URL here."
+    },
+    {
+      "start": 292.68,
+      "end": 292.92,
+      "text": " Okay."
+    },
+    {
+      "start": 292.92,
+      "end": 295.92,
+      "text": " So if you want to cite any research article,"
+    },
+    {
+      "start": 295.92,
+      "end": 297.0,
+      "text": " or there can be other reasons."
+    },
+    {
+      "start": 297.0,
+      "end": 298.6,
+      "text": " If you want to cite Wikipedia,"
+    },
+    {
+      "start": 298.6,
+      "end": 300.08,
+      "text": " then this tag is used."
+    },
+    {
+      "start": 300.08,
+      "end": 300.52,
+      "text": " Okay."
+    },
+    {
+      "start": 300.52,
+      "end": 301.56,
+      "text": " And you can style it,"
+    },
+    {
+      "start": 301.56,
+      "end": 303.24,
+      "text": " obviously with the help of CSS."
+    },
+    {
+      "start": 303.24,
+      "end": 305.28000000000003,
+      "text": " So these are our quotation tags."
+    },
+    {
+      "start": 305.28000000000003,
+      "end": 305.64,
+      "text": " Okay."
+    },
+    {
+      "start": 305.64,
+      "end": 306.96000000000004,
+      "text": " And HTML entities."
+    },
+    {
+      "start": 306.96000000000004,
+      "end": 308.68,
+      "text": " Then there are some HTML tags"
+    },
+    {
+      "start": 308.68,
+      "end": 309.68,
+      "text": " that have become obsolete."
+    },
+    {
+      "start": 309.68,
+      "end": 311.2,
+      "text": " Like font tag has become obsolete"
+    },
+    {
+      "start": 311.2,
+      "end": 312.56,
+      "text": " because now with the help of CSS,"
+    },
+    {
+      "start": 312.56,
+      "end": 314.0,
+      "text": " we handle font."
+    },
+    {
+      "start": 314.04,
+      "end": 315.68,
+      "text": " We don't use font tag."
+    },
+    {
+      "start": 315.68,
+      "end": 317.44,
+      "text": " There were many attributes in font."
+    },
+    {
+      "start": 317.44,
+      "end": 318.88,
+      "text": " Like color, size,"
+    },
+    {
+      "start": 318.88,
+      "end": 319.88,
+      "text": " and in this way,"
+    },
+    {
+      "start": 319.88,
+      "end": 321.88,
+      "text": " you can use font tag."
+    },
+    {
+      "start": 321.88,
+      "end": 323.36,
+      "text": " But it's not recommended"
+    },
+    {
+      "start": 323.36,
+      "end": 324.88,
+      "text": " that you use font tag."
+    },
+    {
+      "start": 324.88,
+      "end": 325.76,
+      "text": " Then center tag,"
+    },
+    {
+      "start": 325.76,
+      "end": 328.4,
+      "text": " it was helpful in centering things."
+    },
+    {
+      "start": 328.4,
+      "end": 330.4,
+      "text": " But now I will recommend you"
+    },
+    {
+      "start": 330.4,
+      "end": 331.72,
+      "text": " that we will center with CSS."
+    },
+    {
+      "start": 331.72,
+      "end": 332.64,
+      "text": " Flexbox Grid etc."
+    },
+    {
+      "start": 332.64,
+      "end": 334.08,
+      "text": " The modern CSS will learn."
+    },
+    {
+      "start": 334.08,
+      "end": 335.52,
+      "text": " So all these tags are those"
+    },
+    {
+      "start": 335.52,
+      "end": 337.68,
+      "text": " about which you should know."
+    },
+    {
+      "start": 337.68,
+      "end": 338.96,
+      "text": " But you should also know"
+    },
+    {
+      "start": 338.96,
+      "end": 340.24,
+      "text": " that you don't have to use them."
+    },
+    {
+      "start": 340.24,
+      "end": 340.72,
+      "text": " Okay."
+    },
+    {
+      "start": 340.72,
+      "end": 342.0,
+      "text": " I hope that helps."
+    },
+    {
+      "start": 342.0,
+      "end": 342.92,
+      "text": " Then code tag."
+    },
+    {
+      "start": 342.92,
+      "end": 344.48,
+      "text": " The most important tag for coders."
+    },
+    {
+      "start": 344.48,
+      "end": 346.68,
+      "text": " Like you are seeing this website here,"
+    },
+    {
+      "start": 346.68,
+      "end": 347.56,
+      "text": " codewithari.com."
+    },
+    {
+      "start": 347.56,
+      "end": 348.24,
+      "text": " You are seeing here"
+    },
+    {
+      "start": 348.24,
+      "end": 350.6,
+      "text": " that I have used the code tag here."
+    },
+    {
+      "start": 350.6,
+      "end": 353.04,
+      "text": " And if you are very excited"
+    },
+    {
+      "start": 353.04,
+      "end": 354.12,
+      "text": " about this thing,"
+    },
+    {
+      "start": 354.12,
+      "end": 354.68,
+      "text": " then let me tell you"
+    },
+    {
+      "start": 354.68,
+      "end": 356.12,
+      "text": " that I am using a library"
+    },
+    {
+      "start": 356.12,
+      "end": 357.28000000000003,
+      "text": " called Prism CSS."
+    },
+    {
+      "start": 357.28000000000003,
+      "end": 358.72,
+      "text": " Many people ask me."
+    },
+    {
+      "start": 358.72,
+      "end": 360.40000000000003,
+      "text": " And I will tell you"
+    },
+    {
+      "start": 360.40000000000003,
+      "end": 361.40000000000003,
+      "text": " how to do all these things."
+    },
+    {
+      "start": 361.40000000000003,
+      "end": 362.68,
+      "text": " Prism JS."
+    },
+    {
+      "start": 362.68,
+      "end": 363.40000000000003,
+      "text": " Prism JS."
+    },
+    {
+      "start": 363.40000000000003,
+      "end": 364.44,
+      "text": " Yes, Prism.js."
+    },
+    {
+      "start": 364.44,
+      "end": 365.24,
+      "text": " What happens with this"
+    },
+    {
+      "start": 365.24,
+      "end": 366.40000000000003,
+      "text": " is that your code is highlighted."
+    },
+    {
+      "start": 366.40000000000003,
+      "end": 366.8,
+      "text": " In this way,"
+    },
+    {
+      "start": 366.8,
+      "end": 368.32,
+      "text": " you can put code in your blog etc."
+    },
+    {
+      "start": 368.32,
+      "end": 369.64,
+      "text": " So I am using this library."
+    },
+    {
+      "start": 369.64,
+      "end": 370.88,
+      "text": " I will tell you how to do everything."
+    },
+    {
+      "start": 370.88,
+      "end": 372.32,
+      "text": " I am also using React in this."
+    },
+    {
+      "start": 372.32,
+      "end": 374.12,
+      "text": " We are going to read all those things later."
+    },
+    {
+      "start": 374.12,
+      "end": 375.32,
+      "text": " So don't worry at all."
+    },
+    {
+      "start": 375.32,
+      "end": 377.52,
+      "text": " But if you want to write code in this way,"
+    },
+    {
+      "start": 377.52,
+      "end": 379.0,
+      "text": " then you have to use the code tag."
+    },
+    {
+      "start": 379.0,
+      "end": 380.32,
+      "text": " If you go to its source code"
+    },
+    {
+      "start": 380.32,
+      "end": 381.04,
+      "text": " by right clicking,"
+    },
+    {
+      "start": 381.04,
+      "end": 381.76,
+      "text": " then you will see"
+    },
+    {
+      "start": 381.76,
+      "end": 383.2,
+      "text": " that any code is written"
+    },
+    {
+      "start": 383.2,
+      "end": 385.12,
+      "text": " is written in the pre and code tag."
+    },
+    {
+      "start": 385.12,
+      "end": 385.92,
+      "text": " See, I have put pre"
+    },
+    {
+      "start": 385.92,
+      "end": 386.88,
+      "text": " and then I have put code tag."
+    },
+    {
+      "start": 386.88,
+      "end": 387.8,
+      "text": " If you look below,"
+    },
+    {
+      "start": 387.8,
+      "end": 389.48,
+      "text": " then any kind of code"
+    },
+    {
+      "start": 389.48,
+      "end": 390.6,
+      "text": " if you get on my site,"
+    },
+    {
+      "start": 390.6,
+      "end": 391.8,
+      "text": " then it will be in the code tag."
+    },
+    {
+      "start": 391.8,
+      "end": 392.28,
+      "text": " Okay."
+    },
+    {
+      "start": 392.28,
+      "end": 394.2,
+      "text": " So here you can copy this code"
+    },
+    {
+      "start": 394.2,
+      "end": 395.96,
+      "text": " and then you can paste it and run it."
+    },
+    {
+      "start": 395.96,
+      "end": 397.2,
+      "text": " So you can also write"
+    },
+    {
+      "start": 397.2,
+      "end": 398.08,
+      "text": " your multi-line code here."
+    },
+    {
+      "start": 398.08,
+      "end": 398.76,
+      "text": " In pre."
+    },
+    {
+      "start": 398.76,
+      "end": 399.64,
+      "text": " Why is pre put?"
+    },
+    {
+      "start": 399.64,
+      "end": 400.64,
+      "text": " So that the new lines"
+    },
+    {
+      "start": 400.64,
+      "end": 401.4,
+      "text": " become intact."
+    },
+    {
+      "start": 401.4,
+      "end": 402.2,
+      "text": " So let's say"
+    },
+    {
+      "start": 402.2,
+      "end": 404.0,
+      "text": " that I want to write a code here."
+    },
+    {
+      "start": 404.0,
+      "end": 405.32,
+      "text": " And let's say"
+    },
+    {
+      "start": 405.32,
+      "end": 406.79999999999995,
+      "text": " I want to write a Python code here."
+    },
+    {
+      "start": 406.79999999999995,
+      "end": 407.47999999999996,
+      "text": " Okay."
+    },
+    {
+      "start": 407.47999999999996,
+      "end": 409.2,
+      "text": " Or let's say I want to write HTML code."
+    },
+    {
+      "start": 409.2,
+      "end": 410.28,
+      "text": " I will do Ctrl N"
+    },
+    {
+      "start": 410.28,
+      "end": 412.2,
+      "text": " and here I will do HTML."
+    },
+    {
+      "start": 412.2,
+      "end": 415.4,
+      "text": " And I will enter by marking the exclamation mark."
+    },
+    {
+      "start": 415.4,
+      "end": 417.0,
+      "text": " And here I will copy and paste."
+    },
+    {
+      "start": 417.0,
+      "end": 418.56,
+      "text": " And let's say I write in H1"
+    },
+    {
+      "start": 418.56,
+      "end": 419.15999999999997,
+      "text": " that this is"
+    },
+    {
+      "start": 419.15999999999997,
+      "end": 420.67999999999995,
+      "text": " I write in H1"
+    },
+    {
+      "start": 420.67999999999995,
+      "end": 425.15999999999997,
+      "text": " this is HTML boilerplate code."
+    },
+    {
+      "start": 425.15999999999997,
+      "end": 425.71999999999997,
+      "text": " Okay."
+    },
+    {
+      "start": 425.71999999999997,
+      "end": 428.08,
+      "text": " So if I preview this,"
+    },
+    {
+      "start": 428.08,
+      "end": 429.67999999999995,
+      "text": " then here"
+    },
+    {
+      "start": 429.67999999999995,
+      "end": 431.12,
+      "text": " this is HTML boilerplate code"
+    },
+    {
+      "start": 431.12,
+      "end": 432.12,
+      "text": " which has been rendered."
+    },
+    {
+      "start": 432.12,
+      "end": 434.52,
+      "text": " If I want to write the code as it is,"
+    },
+    {
+      "start": 434.52,
+      "end": 435.52,
+      "text": " then what I have to do"
+    },
+    {
+      "start": 435.52,
+      "end": 437.12,
+      "text": " is that I have to replace"
+    },
+    {
+      "start": 437.12,
+      "end": 438.12,
+      "text": " this less than sign."
+    },
+    {
+      "start": 438.12,
+      "end": 440.12,
+      "text": " I will do right click change all occurrences."
+    },
+    {
+      "start": 440.12,
+      "end": 441.52,
+      "text": " And what I will do here"
+    },
+    {
+      "start": 441.52,
+      "end": 442.64,
+      "text": " ampersand"
+    },
+    {
+      "start": 442.64,
+      "end": 443.64,
+      "text": " lt semicolon."
+    },
+    {
+      "start": 443.64,
+      "end": 445.12,
+      "text": " I told you lt semicolon."
+    },
+    {
+      "start": 445.12,
+      "end": 445.8,
+      "text": " And along with that"
+    },
+    {
+      "start": 445.8,
+      "end": 446.8,
+      "text": " this greater than symbol"
+    },
+    {
+      "start": 446.8,
+      "end": 448.8,
+      "text": " I will do right click change all occurrences."
+    },
+    {
+      "start": 448.8,
+      "end": 450.12,
+      "text": " ampersand"
+    },
+    {
+      "start": 450.12,
+      "end": 451.32,
+      "text": " ampersand"
+    },
+    {
+      "start": 451.32,
+      "end": 452.68,
+      "text": " gt semicolon."
+    },
+    {
+      "start": 452.68,
+      "end": 454.44,
+      "text": " Now I will paste this code there."
+    },
+    {
+      "start": 454.44,
+      "end": 455.92,
+      "text": " I can't paste as it is."
+    },
+    {
+      "start": 455.92,
+      "end": 456.52,
+      "text": " Okay."
+    },
+    {
+      "start": 456.52,
+      "end": 458.12,
+      "text": " So this thing is also very important."
+    },
+    {
+      "start": 458.12,
+      "end": 460.0,
+      "text": " Now see it will come here."
+    },
+    {
+      "start": 460.0,
+      "end": 462.0,
+      "text": " So see here this code has come as it is."
+    },
+    {
+      "start": 462.0,
+      "end": 463.0,
+      "text": " So anyone who wants to copy etc."
+    },
+    {
+      "start": 463.0,
+      "end": 464.0,
+      "text": " can do it."
+    },
+    {
+      "start": 464.0,
+      "end": 465.0,
+      "text": " You have to note one thing"
+    },
+    {
+      "start": 465.0,
+      "end": 466.0,
+      "text": " that these spaces are also coming"
+    },
+    {
+      "start": 466.0,
+      "end": 467.0,
+      "text": " because of pre tag."
+    },
+    {
+      "start": 467.0,
+      "end": 468.0,
+      "text": " If you want these spaces to not come"
+    },
+    {
+      "start": 468.0,
+      "end": 469.0,
+      "text": " then you select them."
+    },
+    {
+      "start": 469.0,
+      "end": 471.0,
+      "text": " Press shift and tab."
+    },
+    {
+      "start": 471.0,
+      "end": 472.0,
+      "text": " So what happens with shift tab"
+    },
+    {
+      "start": 472.0,
+      "end": 473.0,
+      "text": " is that an indent is reduced."
+    },
+    {
+      "start": 473.0,
+      "end": 474.0,
+      "text": " Okay."
+    },
+    {
+      "start": 474.0,
+      "end": 475.0,
+      "text": " So you can do this"
+    },
+    {
+      "start": 475.0,
+      "end": 476.0,
+      "text": " and then"
+    },
+    {
+      "start": 476.0,
+      "end": 477.0,
+      "text": " press backspace here."
+    },
+    {
+      "start": 477.0,
+      "end": 479.0,
+      "text": " And I will remove extra space from here too."
+    },
+    {
+      "start": 479.0,
+      "end": 480.0,
+      "text": " And you see your code"
+    },
+    {
+      "start": 480.0,
+      "end": 481.0,
+      "text": " has come as you want."
+    },
+    {
+      "start": 481.0,
+      "end": 482.0,
+      "text": " But okay."
+    },
+    {
+      "start": 482.0,
+      "end": 484.0,
+      "text": " And you can style it with CSS etc."
+    },
+    {
+      "start": 484.0,
+      "end": 486.0,
+      "text": " Prism will use CSS."
+    },
+    {
+      "start": 486.0,
+      "end": 487.0,
+      "text": " I will tell you how"
+    },
+    {
+      "start": 487.0,
+      "end": 489.0,
+      "text": " to use this kind of libraries."
+    },
+    {
+      "start": 489.0,
+      "end": 490.0,
+      "text": " A lot of things are going to happen"
+    },
+    {
+      "start": 490.0,
+      "end": 491.0,
+      "text": " in the coming videos."
+    },
+    {
+      "start": 491.0,
+      "end": 492.0,
+      "text": " I just wanted to tell you"
+    },
+    {
+      "start": 492.0,
+      "end": 494.0,
+      "text": " about some tags of HTML"
+    },
+    {
+      "start": 494.0,
+      "end": 495.0,
+      "text": " about which you should know."
+    },
+    {
+      "start": 495.0,
+      "end": 496.0,
+      "text": " Okay."
+    },
+    {
+      "start": 496.0,
+      "end": 497.0,
+      "text": " Then after this character sets."
+    },
+    {
+      "start": 497.0,
+      "end": 498.0,
+      "text": " Character sets means"
+    },
+    {
+      "start": 498.0,
+      "end": 499.0,
+      "text": " which characters are you using"
+    },
+    {
+      "start": 499.0,
+      "end": 500.0,
+      "text": " in your page."
+    },
+    {
+      "start": 500.0,
+      "end": 501.0,
+      "text": " Then canvas."
+    },
+    {
+      "start": 501.0,
+      "end": 502.0,
+      "text": " What is canvas?"
+    },
+    {
+      "start": 502.0,
+      "end": 504.0,
+      "text": " Basically the use of canvas"
+    },
+    {
+      "start": 504.0,
+      "end": 506.0,
+      "text": " is mainly done through JavaScript."
+    },
+    {
+      "start": 506.0,
+      "end": 507.0,
+      "text": " But you understand canvas"
+    },
+    {
+      "start": 507.0,
+      "end": 508.0,
+      "text": " as something like this"
+    },
+    {
+      "start": 508.0,
+      "end": 510.0,
+      "text": " that there is an element in HTML"
+    },
+    {
+      "start": 510.0,
+      "end": 512.0,
+      "text": " with which we make graphical shapes etc."
+    },
+    {
+      "start": 512.0,
+      "end": 513.0,
+      "text": " Okay."
+    },
+    {
+      "start": 513.0,
+      "end": 514.0,
+      "text": " I hope that in this video"
+    },
+    {
+      "start": 514.0,
+      "end": 515.0,
+      "text": " you have understood"
+    },
+    {
+      "start": 515.0,
+      "end": 517.0,
+      "text": " the whole HTML."
+    },
+    {
+      "start": 517.0,
+      "end": 518.0,
+      "text": " In the coming videos"
+    },
+    {
+      "start": 518.0,
+      "end": 520.0,
+      "text": " we will do CSS."
+    },
+    {
+      "start": 520.0,
+      "end": 522.0,
+      "text": " HTML has been concluded."
+    },
+    {
+      "start": 522.0,
+      "end": 523.0,
+      "text": " I hope you are enjoying."
+    },
+    {
+      "start": 523.0,
+      "end": 524.0,
+      "text": " All the source code"
+    },
+    {
+      "start": 524.0,
+      "end": 525.0,
+      "text": " is being uploaded here on GitHub."
+    },
+    {
+      "start": 525.0,
+      "end": 527.0,
+      "text": " So do access it."
+    },
+    {
+      "start": 527.0,
+      "end": 528.0,
+      "text": " Along with that"
+    },
+    {
+      "start": 528.0,
+      "end": 529.0,
+      "text": " if you are not accessing this playlist"
+    },
+    {
+      "start": 529.0,
+      "end": 530.0,
+      "text": " then click here"
+    },
+    {
+      "start": 530.0,
+      "end": 531.0,
+      "text": " and bookmark it"
+    },
+    {
+      "start": 531.0,
+      "end": 532.0,
+      "text": " or click and save it."
+    },
+    {
+      "start": 532.0,
+      "end": 534.0,
+      "text": " That's all for this video for now."
+    },
+    {
+      "start": 534.0,
+      "end": 535.0,
+      "text": " Thank you so much guys"
+    },
+    {
+      "start": 535.0,
+      "end": 536.0,
+      "text": " for watching this video."
+    },
+    {
+      "start": 536.0,
+      "end": 539.0,
+      "text": " And I will see you next time."
+    },
+    {
+      "start": 539.0,
+      "end": 561.0,
+      "text": " Music."
+    }
+  ],
+  "full_text": "Guys, we have seen almost everything in HTML. In today's video, we will conclude HTML and talk about some such miscellaneous things which will help you a lot in your web development journey. After that, we will start CSS from the coming videos. I am very excited to conclude HTML. You guys like this video and write Sigma patch op in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, as you can see, I have come to my computer screen. And without wasting time, I will create a new folder here. I will name it video 13. I will come in this, right click and open the VS code. And I will make a file index.html. Okay. Now here I have given the file index.html. Now I want to tell you one thing. There are many things in HTML that you have to explore yourself. I will tell you some things here and after this video, I will conclude HTML. If you want in HTML, I will turn on Word Wrap and toggle Screencast Mode. Suppose you want to write this in HTML, 3 is greater than 4. Suppose you want to write this. If you try to write this in HTML, I will show you the preview of this. So it came here by writing 3 is greater than 4. Now suppose I write here, this is the code for paragraph. Okay. And I write something like this. Now I have written this here. I want it to appear. But you see here, it will not appear. Why not? Because how will it know that I want to write the code for paragraph or I want to use this P tag as a syntax. So HTML entities are to be avoided from this. Now let me tell you what HTML entities are. If you write ampersand lt semicolon here, lt for less than, then you can write it as lt semicolon. Now if you write ampersand lt semicolon here, and replace it with ampersand lt semicolon, and you replace the greater than with ampersand gt semicolon. I will show you this thing. If you replace it with ampersand gt semicolon, then what will happen? That it will appear here as it is written. As you can see, I will zoom in and show you. Okay. So what happens is that HTML entities are used to write those things that may collide with the syntax of HTML. What does it mean to collide? If we write the code of paragraph tag here, then how will HTML know that this is the code of paragraph tag? Or if you want to write this thing as it is. There is also a pre tag for this. If you put anything in the pre tag, and you write here, then P, this is a para. So if you write it like this, then it will come here as it is. As you can see. Okay. It will come as it is. And along with that, if you write new lines here, this is after few new lines. Okay. And some more. If you write like this, then it will come as it is. Keeping all the spaces intact. Keeping all the new lines intact. But it is not that tags will show up here. For tags, we will have to use entities. So this happens in pre tag HTML. So we have seen entities, we have seen pre tag. If you want to put a copyright symbol, then you can write ampersand copy semicolon. And as you write ampersand copy semicolon here, then you will get to see the copyright symbol here. As you can see. Okay. So you can do such things with the help of HTML entities. So you try out all these examples. Non-breaking spaces. Along with that, you can use special symbols. Like we saw copyright. Ampersand nbsp is used for space. And it is very important. So if I write here copyright. Okay. I write here copyright. And suppose I want for some reason, after seeing a lot of spaces here. And I write here code with Harry. Okay. So if I write copyright code with Harry, then this space will be considered as a fake space. Because the extra spaces in HTML are ignored. So if you see here, then the code with Harry came immediately after the copyright. But ideally we don't want that. What do we want? We want that the spaces that I have put, they come. So don't put spaces. You put ampersand nbsp. The more you put ampersand nbsp, the more spaces will come. You see here. These spaces are coming. So whenever you want to put space in your HTML code, ampersand nbsp is something you should go after. Okay. So here, how to put these breaking spaces. And along with that, the reserved characters in HTML, like less than, greater than, you can do all this with HTML entities. After this, what is quotation tag? Quotation tag helps you write quotation in this way. I will tell you the example of quotation tag here. So the quotation tag works like this. And as soon as you write, this quotation text here. So what will happen is that the search engines will know that you are actually writing a quotation. Okay. And you can also style it with CSS. Then here if you want to cite anything, you can put its URL. Similarly, you can also use Q tag. Site is equal to, put the URL here. Okay. So if you want to cite any research article, or there can be other reasons. If you want to cite Wikipedia, then this tag is used. Okay. And you can style it, obviously with the help of CSS. So these are our quotation tags. Okay. And HTML entities. Then there are some HTML tags that have become obsolete. Like font tag has become obsolete because now with the help of CSS, we handle font. We don't use font tag. There were many attributes in font. Like color, size, and in this way, you can use font tag. But it's not recommended that you use font tag. Then center tag, it was helpful in centering things. But now I will recommend you that we will center with CSS. Flexbox Grid etc. The modern CSS will learn. So all these tags are those about which you should know. But you should also know that you don't have to use them. Okay. I hope that helps. Then code tag. The most important tag for coders. Like you are seeing this website here, codewithari.com. You are seeing here that I have used the code tag here. And if you are very excited about this thing, then let me tell you that I am using a library called Prism CSS. Many people ask me. And I will tell you how to do all these things. Prism JS. Prism JS. Yes, Prism.js. What happens with this is that your code is highlighted. In this way, you can put code in your blog etc. So I am using this library. I will tell you how to do everything. I am also using React in this. We are going to read all those things later. So don't worry at all. But if you want to write code in this way, then you have to use the code tag. If you go to its source code by right clicking, then you will see that any code is written is written in the pre and code tag. See, I have put pre and then I have put code tag. If you look below, then any kind of code if you get on my site, then it will be in the code tag. Okay. So here you can copy this code and then you can paste it and run it. So you can also write your multi-line code here. In pre. Why is pre put? So that the new lines become intact. So let's say that I want to write a code here. And let's say I want to write a Python code here. Okay. Or let's say I want to write HTML code. I will do Ctrl N and here I will do HTML. And I will enter by marking the exclamation mark. And here I will copy and paste. And let's say I write in H1 that this is I write in H1 this is HTML boilerplate code. Okay. So if I preview this, then here this is HTML boilerplate code which has been rendered. If I want to write the code as it is, then what I have to do is that I have to replace this less than sign. I will do right click change all occurrences. And what I will do here ampersand lt semicolon. I told you lt semicolon. And along with that this greater than symbol I will do right click change all occurrences. ampersand ampersand gt semicolon. Now I will paste this code there. I can't paste as it is. Okay. So this thing is also very important. Now see it will come here. So see here this code has come as it is. So anyone who wants to copy etc. can do it. You have to note one thing that these spaces are also coming because of pre tag. If you want these spaces to not come then you select them. Press shift and tab. So what happens with shift tab is that an indent is reduced. Okay. So you can do this and then press backspace here. And I will remove extra space from here too. And you see your code has come as you want. But okay. And you can style it with CSS etc. Prism will use CSS. I will tell you how to use this kind of libraries. A lot of things are going to happen in the coming videos. I just wanted to tell you about some tags of HTML about which you should know. Okay. Then after this character sets. Character sets means which characters are you using in your page. Then canvas. What is canvas? Basically the use of canvas is mainly done through JavaScript. But you understand canvas as something like this that there is an element in HTML with which we make graphical shapes etc. Okay. I hope that in this video you have understood the whole HTML. In the coming videos we will do CSS. HTML has been concluded. I hope you are enjoying. All the source code is being uploaded here on GitHub. So do access it. Along with that if you are not accessing this playlist then click here and bookmark it or click and save it. That's all for this video for now. Thank you so much guys for watching this video. And I will see you next time. Music."
+}

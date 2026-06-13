@@ -1,0 +1,3790 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 2.84,
+      "text": " In this video, we will see how images are made,"
+    },
+    {
+      "start": 2.84,
+      "end": 5.08,
+      "text": " lists are made in HTML and tables are made."
+    },
+    {
+      "start": 5.08,
+      "end": 6.44,
+      "text": " So like the video."
+    },
+    {
+      "start": 6.44,
+      "end": 9.08,
+      "text": " I know very few people like videos on YouTube."
+    },
+    {
+      "start": 9.08,
+      "end": 12.24,
+      "text": " But if you do, thanks to your support,"
+    },
+    {
+      "start": 12.24,
+      "end": 15.32,
+      "text": " I get the motivation to bring such free courses."
+    },
+    {
+      "start": 15.32,
+      "end": 16.68,
+      "text": " So let's go to the computer screen"
+    },
+    {
+      "start": 16.68,
+      "end": 19.8,
+      "text": " starting the 5th video of the Sigma Web Development course."
+    },
+    {
+      "start": 19.8,
+      "end": 21.16,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 30.32,
+      "end": 31.84,
+      "text": " So guys, I have come to my computer screen."
+    },
+    {
+      "start": 31.84,
+      "end": 32.96,
+      "text": " As you can see,"
+    },
+    {
+      "start": 32.96,
+      "end": 34.64,
+      "text": " I want to tell you first"
+    },
+    {
+      "start": 34.64,
+      "end": 37.68,
+      "text": " that bookmark getup.com slash code with Harry."
+    },
+    {
+      "start": 37.68,
+      "end": 39.76,
+      "text": " In fact, bookmark this repository"
+    },
+    {
+      "start": 39.76,
+      "end": 41.2,
+      "text": " so that you get all the code."
+    },
+    {
+      "start": 41.2,
+      "end": 44.56,
+      "text": " Second thing, click here and bookmark the playlist."
+    },
+    {
+      "start": 44.56,
+      "end": 46.68,
+      "text": " Click here and save it on the star."
+    },
+    {
+      "start": 46.68,
+      "end": 47.64,
+      "text": " This playlist will be yours."
+    },
+    {
+      "start": 47.64,
+      "end": 49.44,
+      "text": " Now the first thing I will tell you here"
+    },
+    {
+      "start": 49.44,
+      "end": 50.68,
+      "text": " is about the image."
+    },
+    {
+      "start": 50.68,
+      "end": 52.6,
+      "text": " What is the image in HTML?"
+    },
+    {
+      "start": 52.6,
+      "end": 55.04,
+      "text": " So what we will do here is quickly make a folder"
+    },
+    {
+      "start": 55.04,
+      "end": 57.72,
+      "text": " named video5, new folder."
+    },
+    {
+      "start": 57.72,
+      "end": 59.04,
+      "text": " And here video5."
+    },
+    {
+      "start": 59.04,
+      "end": 59.92,
+      "text": " You must be knowing this."
+    },
+    {
+      "start": 59.92,
+      "end": 62.24,
+      "text": " I will make it very fast by clicking on the shift right."
+    },
+    {
+      "start": 62.24,
+      "end": 63.24,
+      "text": " Because I have already told you."
+    },
+    {
+      "start": 63.24,
+      "end": 67.0,
+      "text": " But if you want to see this welcome page again and again,"
+    },
+    {
+      "start": 67.0,
+      "end": 69.68,
+      "text": " uncheck the show welcome page on startup here."
+    },
+    {
+      "start": 69.68,
+      "end": 71.8,
+      "text": " And you will not see this again and again."
+    },
+    {
+      "start": 71.8,
+      "end": 72.8,
+      "text": " But what are we doing?"
+    },
+    {
+      "start": 72.8,
+      "end": 74.28,
+      "text": " We will make index.html,"
+    },
+    {
+      "start": 74.28,
+      "end": 76.92,
+      "text": " zoom in by mouse wheel,"
+    },
+    {
+      "start": 76.92,
+      "end": 78.44,
+      "text": " toggle the screencast port"
+    },
+    {
+      "start": 78.44,
+      "end": 81.44,
+      "text": " so that you know which button I am pressing when"
+    },
+    {
+      "start": 81.44,
+      "end": 82.68,
+      "text": " and why I am pressing."
+    },
+    {
+      "start": 82.68,
+      "end": 83.88,
+      "text": " Now I will put an exclamation mark"
+    },
+    {
+      "start": 83.88,
+      "end": 85.88,
+      "text": " and bring the emmet abbreviation here."
+    },
+    {
+      "start": 85.88,
+      "end": 87.64,
+      "text": " And here I will do view word wrap."
+    },
+    {
+      "start": 87.64,
+      "end": 88.76,
+      "text": " You have to work hard."
+    },
+    {
+      "start": 88.76,
+      "end": 92.8,
+      "text": " You can see here that your word wrap is closed."
+    },
+    {
+      "start": 92.8,
+      "end": 93.4,
+      "text": " Okay."
+    },
+    {
+      "start": 93.4,
+      "end": 94.6,
+      "text": " So what will happen here is that"
+    },
+    {
+      "start": 94.6,
+      "end": 95.96000000000001,
+      "text": " the horizontal scroll bar will not come."
+    },
+    {
+      "start": 95.96000000000001,
+      "end": 96.2,
+      "text": " Okay."
+    },
+    {
+      "start": 96.2,
+      "end": 99.04,
+      "text": " Now what I will do is I will write images here."
+    },
+    {
+      "start": 99.04,
+      "end": 100.68,
+      "text": " First of all, I will write images here."
+    },
+    {
+      "start": 100.68,
+      "end": 103.32,
+      "text": " And what I will do here is I will bring an image."
+    },
+    {
+      "start": 103.32,
+      "end": 104.88,
+      "text": " Now you can bring the image from the internet."
+    },
+    {
+      "start": 104.88,
+      "end": 105.96000000000001,
+      "text": " I will write here."
+    },
+    {
+      "start": 105.96000000000001,
+      "end": 109.12,
+      "text": " Let us say we want to bring an image of a train."
+    },
+    {
+      "start": 109.12,
+      "end": 109.48,
+      "text": " Okay."
+    },
+    {
+      "start": 109.48,
+      "end": 110.36,
+      "text": " Train images."
+    },
+    {
+      "start": 110.36,
+      "end": 112.36,
+      "text": " Because we have driven a lot of trains in this course."
+    },
+    {
+      "start": 112.36,
+      "end": 113.72,
+      "text": " So we will bring the train images."
+    },
+    {
+      "start": 113.72,
+      "end": 114.92,
+      "text": " Why will we bring any other image?"
+    },
+    {
+      "start": 114.92,
+      "end": 116.04,
+      "text": " I will do save images."
+    },
+    {
+      "start": 116.04,
+      "end": 118.44000000000001,
+      "text": " And here in the Sigma web development course"
+    },
+    {
+      "start": 118.44000000000001,
+      "end": 119.92,
+      "text": " in the folder of video number 5,"
+    },
+    {
+      "start": 119.92,
+      "end": 121.08000000000001,
+      "text": " this is a CMS file."
+    },
+    {
+      "start": 121.08000000000001,
+      "end": 122.12,
+      "text": " In fact, I do one thing."
+    },
+    {
+      "start": 122.12,
+      "end": 122.92,
+      "text": " I cancel it."
+    },
+    {
+      "start": 122.92,
+      "end": 123.96000000000001,
+      "text": " I take its snip."
+    },
+    {
+      "start": 123.96000000000001,
+      "end": 125.72,
+      "text": " Because this is a CMS extension."
+    },
+    {
+      "start": 125.72,
+      "end": 127.24000000000001,
+      "text": " I will take it in PNG."
+    },
+    {
+      "start": 127.24000000000001,
+      "end": 130.04000000000002,
+      "text": " So I pressed Windows, Shift and S here."
+    },
+    {
+      "start": 130.04000000000002,
+      "end": 131.28,
+      "text": " It is a shortcut for the snipping tool."
+    },
+    {
+      "start": 131.28,
+      "end": 132.36,
+      "text": " If you don't know,"
+    },
+    {
+      "start": 132.36,
+      "end": 135.44,
+      "text": " then now you have come to know through"
+    },
+    {
+      "start": 135.44,
+      "end": 136.36,
+      "text": " the Sigma web development course that"
+    },
+    {
+      "start": 136.36,
+      "end": 138.20000000000002,
+      "text": " if you press Windows, Shift and S,"
+    },
+    {
+      "start": 138.20000000000002,
+      "end": 140.44,
+      "text": " then your snipping tool opens in Windows."
+    },
+    {
+      "start": 140.44,
+      "end": 142.24,
+      "text": " Who did not know this in the comment section?"
+    },
+    {
+      "start": 142.24,
+      "end": 143.12,
+      "text": " Tell me honestly."
+    },
+    {
+      "start": 143.12,
+      "end": 143.44,
+      "text": " Okay."
+    },
+    {
+      "start": 143.44,
+      "end": 144.72,
+      "text": " Now what we will do here."
+    },
+    {
+      "start": 144.72,
+      "end": 146.72,
+      "text": " I did Windows, Shift and S."
+    },
+    {
+      "start": 146.72,
+      "end": 147.8,
+      "text": " Then I got stuck in talking."
+    },
+    {
+      "start": 147.8,
+      "end": 150.35999999999999,
+      "text": " So here you click and save it here."
+    },
+    {
+      "start": 150.35999999999999,
+      "end": 152.6,
+      "text": " Here is the save floppy disk option."
+    },
+    {
+      "start": 152.6,
+      "end": 154.12,
+      "text": " Click on it here."
+    },
+    {
+      "start": 154.12,
+      "end": 156.12,
+      "text": " And go to downloads."
+    },
+    {
+      "start": 156.12,
+      "end": 158.12,
+      "text": " Go to the Sigma web development course."
+    },
+    {
+      "start": 158.12,
+      "end": 159.64,
+      "text": " We will save it in video 5."
+    },
+    {
+      "start": 160.32,
+      "end": 160.76,
+      "text": " Image."
+    },
+    {
+      "start": 160.76,
+      "end": 161.0,
+      "text": " Okay."
+    },
+    {
+      "start": 161.0,
+      "end": 162.12,
+      "text": " I saved it in the name of image."
+    },
+    {
+      "start": 162.12,
+      "end": 163.92,
+      "text": " Now there is an IMG tag in HTML."
+    },
+    {
+      "start": 163.92,
+      "end": 165.16,
+      "text": " As soon as you put IMG,"
+    },
+    {
+      "start": 165.16,
+      "end": 167.84,
+      "text": " both SRC and Alt are its required attributes."
+    },
+    {
+      "start": 167.84,
+      "end": 169.48,
+      "text": " In fact, it will work even if you do not write Alt."
+    },
+    {
+      "start": 169.48,
+      "end": 170.36,
+      "text": " But it is recommended."
+    },
+    {
+      "start": 170.36,
+      "end": 171.88,
+      "text": " I will tell you what happens with these two attributes."
+    },
+    {
+      "start": 171.88,
+      "end": 174.24,
+      "text": " First of all, if you write in SRC,"
+    },
+    {
+      "start": 174.24,
+      "end": 175.12,
+      "text": " image.png."
+    },
+    {
+      "start": 175.12,
+      "end": 176.48000000000002,
+      "text": " You can see this image is here."
+    },
+    {
+      "start": 176.48000000000002,
+      "end": 177.52,
+      "text": " So this is image.png."
+    },
+    {
+      "start": 177.52,
+      "end": 179.48000000000002,
+      "text": " And I put train image in Alt."
+    },
+    {
+      "start": 179.48000000000002,
+      "end": 180.24,
+      "text": " Okay."
+    },
+    {
+      "start": 180.24,
+      "end": 183.28,
+      "text": " Now if I show it to you by previewing in the browser,"
+    },
+    {
+      "start": 183.28,
+      "end": 184.48000000000002,
+      "text": " then see how it looks."
+    },
+    {
+      "start": 184.48000000000002,
+      "end": 186.76000000000002,
+      "text": " This is our page and this is the train image."
+    },
+    {
+      "start": 186.76000000000002,
+      "end": 187.96,
+      "text": " What happened by doing this?"
+    },
+    {
+      "start": 187.96,
+      "end": 190.08,
+      "text": " Where did the Alt that we wrote go?"
+    },
+    {
+      "start": 190.08,
+      "end": 191.28,
+      "text": " You can say."
+    },
+    {
+      "start": 191.28,
+      "end": 192.36,
+      "text": " I will tell you where it went."
+    },
+    {
+      "start": 192.36,
+      "end": 193.44,
+      "text": " The thing we put in Alt."
+    },
+    {
+      "start": 193.44,
+      "end": 195.16000000000003,
+      "text": " So see the thing we put in Alt,"
+    },
+    {
+      "start": 195.16000000000003,
+      "end": 196.04000000000002,
+      "text": " we did not see it now."
+    },
+    {
+      "start": 196.04000000000002,
+      "end": 197.60000000000002,
+      "text": " Assume for some reason,"
+    },
+    {
+      "start": 197.60000000000002,
+      "end": 199.28,
+      "text": " the server cannot show you the image."
+    },
+    {
+      "start": 199.28,
+      "end": 199.56,
+      "text": " Okay."
+    },
+    {
+      "start": 199.56,
+      "end": 200.08,
+      "text": " Then what will happen?"
+    },
+    {
+      "start": 200.08,
+      "end": 201.52,
+      "text": " Assume I wrote image2 by mistake."
+    },
+    {
+      "start": 201.52,
+      "end": 203.92000000000002,
+      "text": " Now there is no file named image2.png here."
+    },
+    {
+      "start": 203.92,
+      "end": 205.16,
+      "text": " So what will be the error?"
+    },
+    {
+      "start": 205.16,
+      "end": 205.64,
+      "text": " What will happen?"
+    },
+    {
+      "start": 205.64,
+      "end": 206.72,
+      "text": " I'll show you what will happen."
+    },
+    {
+      "start": 206.72,
+      "end": 208.44,
+      "text": " So here Alt will be displayed."
+    },
+    {
+      "start": 208.44,
+      "end": 211.67999999999998,
+      "text": " And this kind of error image will be displayed."
+    },
+    {
+      "start": 211.67999999999998,
+      "end": 212.6,
+      "text": " Which will tell that,"
+    },
+    {
+      "start": 212.6,
+      "end": 214.35999999999999,
+      "text": " the image you have put,"
+    },
+    {
+      "start": 214.35999999999999,
+      "end": 215.11999999999998,
+      "text": " put it properly."
+    },
+    {
+      "start": 215.11999999999998,
+      "end": 216.39999999999998,
+      "text": " You have done something wrong."
+    },
+    {
+      "start": 216.39999999999998,
+      "end": 218.6,
+      "text": " The URL of the server you have given,"
+    },
+    {
+      "start": 218.6,
+      "end": 219.56,
+      "text": " there is no image."
+    },
+    {
+      "start": 219.56,
+      "end": 219.79999999999998,
+      "text": " Okay."
+    },
+    {
+      "start": 219.79999999999998,
+      "end": 221.51999999999998,
+      "text": " These kinds of things are shown like this."
+    },
+    {
+      "start": 221.51999999999998,
+      "end": 222.67999999999998,
+      "text": " And Alt is visible there."
+    },
+    {
+      "start": 222.67999999999998,
+      "end": 224.11999999999998,
+      "text": " So the user knows"
+    },
+    {
+      "start": 224.11999999999998,
+      "end": 225.6,
+      "text": " what is the purpose of this image."
+    },
+    {
+      "start": 225.6,
+      "end": 225.92,
+      "text": " Okay."
+    },
+    {
+      "start": 225.92,
+      "end": 227.56,
+      "text": " And now if I come back here,"
+    },
+    {
+      "start": 227.56,
+      "end": 230.35999999999999,
+      "text": " then you can put Alt in the image like this."
+    },
+    {
+      "start": 230.35999999999999,
+      "end": 232.23999999999998,
+      "text": " What will happen if I don't put Alt?"
+    },
+    {
+      "start": 232.23999999999998,
+      "end": 233.07999999999998,
+      "text": " If I don't put Alt,"
+    },
+    {
+      "start": 233.08,
+      "end": 234.44000000000003,
+      "text": " then the Alt text that was coming,"
+    },
+    {
+      "start": 234.44000000000003,
+      "end": 235.0,
+      "text": " will not come."
+    },
+    {
+      "start": 235.0,
+      "end": 235.60000000000002,
+      "text": " Nothing else will happen."
+    },
+    {
+      "start": 235.60000000000002,
+      "end": 237.52,
+      "text": " So you don't want that when error comes in your server,"
+    },
+    {
+      "start": 237.52,
+      "end": 238.32000000000002,
+      "text": " then the user sees this image."
+    },
+    {
+      "start": 238.32000000000002,
+      "end": 239.72000000000003,
+      "text": " You want something like this."
+    },
+    {
+      "start": 239.72000000000003,
+      "end": 241.32000000000002,
+      "text": " The scenario should be made,"
+    },
+    {
+      "start": 241.32000000000002,
+      "end": 242.68,
+      "text": " the user should see something like this."
+    },
+    {
+      "start": 242.68,
+      "end": 243.76000000000002,
+      "text": " Train image is written here."
+    },
+    {
+      "start": 243.76000000000002,
+      "end": 244.48000000000002,
+      "text": " See it like this."
+    },
+    {
+      "start": 244.48000000000002,
+      "end": 244.8,
+      "text": " Okay."
+    },
+    {
+      "start": 244.8,
+      "end": 246.4,
+      "text": " I hope you understood this."
+    },
+    {
+      "start": 246.4,
+      "end": 247.88000000000002,
+      "text": " So the image is very straightforward."
+    },
+    {
+      "start": 247.88000000000002,
+      "end": 249.56,
+      "text": " It has two more attributes,"
+    },
+    {
+      "start": 249.56,
+      "end": 250.44,
+      "text": " which are very important."
+    },
+    {
+      "start": 250.44,
+      "end": 251.20000000000002,
+      "text": " One is width."
+    },
+    {
+      "start": 251.20000000000002,
+      "end": 252.64000000000001,
+      "text": " Which is width in pixels."
+    },
+    {
+      "start": 252.64000000000001,
+      "end": 253.60000000000002,
+      "text": " If I do 23,"
+    },
+    {
+      "start": 253.60000000000002,
+      "end": 254.28,
+      "text": " width is equal to,"
+    },
+    {
+      "start": 254.28,
+      "end": 254.96,
+      "text": " then you can see."
+    },
+    {
+      "start": 254.96,
+      "end": 256.88,
+      "text": " In fact, I will correct the image first."
+    },
+    {
+      "start": 256.88,
+      "end": 258.12,
+      "text": " I wrote image2 by mistake."
+    },
+    {
+      "start": 258.12,
+      "end": 259.6,
+      "text": " Image.png is this."
+    },
+    {
+      "start": 259.6,
+      "end": 260.48,
+      "text": " So here you can see,"
+    },
+    {
+      "start": 260.48,
+      "end": 261.72,
+      "text": " I have taken 23 pixels."
+    },
+    {
+      "start": 261.72,
+      "end": 262.6,
+      "text": " Which is very small."
+    },
+    {
+      "start": 262.6,
+      "end": 264.52000000000004,
+      "text": " So I will make it 230 pixels."
+    },
+    {
+      "start": 264.52000000000004,
+      "end": 266.12,
+      "text": " You don't need to write px in this."
+    },
+    {
+      "start": 266.12,
+      "end": 267.68,
+      "text": " When we write width in CSS,"
+    },
+    {
+      "start": 267.68,
+      "end": 270.32000000000005,
+      "text": " then we will see that we need to write px there."
+    },
+    {
+      "start": 270.32000000000005,
+      "end": 271.52000000000004,
+      "text": " Here we just write width is equal to,"
+    },
+    {
+      "start": 271.52000000000004,
+      "end": 273.24,
+      "text": " in double quotes."
+    },
+    {
+      "start": 273.24,
+      "end": 274.24,
+      "text": " As you can see."
+    },
+    {
+      "start": 274.24,
+      "end": 274.8,
+      "text": " Okay."
+    },
+    {
+      "start": 274.8,
+      "end": 276.36,
+      "text": " So here if I bring it,"
+    },
+    {
+      "start": 276.36,
+      "end": 277.16,
+      "text": " then you see,"
+    },
+    {
+      "start": 277.16,
+      "end": 279.0,
+      "text": " that we have seen this small image."
+    },
+    {
+      "start": 279.0,
+      "end": 280.36,
+      "text": " If I give its height also."
+    },
+    {
+      "start": 280.36,
+      "end": 282.0,
+      "text": " I mean, I give its height also."
+    },
+    {
+      "start": 282.0,
+      "end": 283.88,
+      "text": " I say, if you keep its height also 230,"
+    },
+    {
+      "start": 283.88,
+      "end": 285.32000000000005,
+      "text": " then its aspect ratio will also get reduced."
+    },
+    {
+      "start": 285.32000000000005,
+      "end": 286.28000000000003,
+      "text": " So it will get a little stretched."
+    },
+    {
+      "start": 286.28000000000003,
+      "end": 286.96000000000004,
+      "text": " Because what it did,"
+    },
+    {
+      "start": 286.96000000000004,
+      "end": 288.20000000000005,
+      "text": " it made its width 230,"
+    },
+    {
+      "start": 288.20000000000005,
+      "end": 289.24,
+      "text": " and its height 230."
+    },
+    {
+      "start": 289.24,
+      "end": 290.68,
+      "text": " As you can see."
+    },
+    {
+      "start": 290.68,
+      "end": 292.68,
+      "text": " Now if you want its height to be 230,"
+    },
+    {
+      "start": 292.68,
+      "end": 294.04,
+      "text": " and its width to be automatically adjusted."
+    },
+    {
+      "start": 294.04,
+      "end": 295.56,
+      "text": " Then you just use the height attribute."
+    },
+    {
+      "start": 295.56,
+      "end": 297.24,
+      "text": " Now remove the width one here."
+    },
+    {
+      "start": 297.24,
+      "end": 298.8,
+      "text": " So its height will be 230 pixels."
+    },
+    {
+      "start": 298.8,
+      "end": 300.0,
+      "text": " And as much as it can go in width,"
+    },
+    {
+      "start": 300.0,
+      "end": 300.72,
+      "text": " it will go."
+    },
+    {
+      "start": 300.72,
+      "end": 301.76,
+      "text": " It will be automatically adjusted."
+    },
+    {
+      "start": 301.76,
+      "end": 302.44,
+      "text": " Now see,"
+    },
+    {
+      "start": 302.44,
+      "end": 304.04,
+      "text": " it got automatically adjusted in width."
+    },
+    {
+      "start": 304.04,
+      "end": 306.16,
+      "text": " And in height, it took this."
+    },
+    {
+      "start": 306.16,
+      "end": 306.8,
+      "text": " Now what happens is,"
+    },
+    {
+      "start": 306.8,
+      "end": 309.2,
+      "text": " that width and height can be adjusted through CSS."
+    },
+    {
+      "start": 309.2,
+      "end": 310.92,
+      "text": " And we will see in the CSS section,"
+    },
+    {
+      "start": 310.92,
+      "end": 313.36,
+      "text": " that why should we always set this width and height."
+    },
+    {
+      "start": 313.36,
+      "end": 316.28000000000003,
+      "text": " We should always set one thing from width and height."
+    },
+    {
+      "start": 316.28000000000003,
+      "end": 317.2,
+      "text": " Such that,"
+    },
+    {
+      "start": 317.2,
+      "end": 318.56,
+      "text": " when our page is loading,"
+    },
+    {
+      "start": 318.6,
+      "end": 320.84,
+      "text": " then our image inside the page,"
+    },
+    {
+      "start": 320.84,
+      "end": 322.28000000000003,
+      "text": " doesn't come suddenly in the page."
+    },
+    {
+      "start": 322.28000000000003,
+      "end": 323.52,
+      "text": " I will tell you,"
+    },
+    {
+      "start": 323.52,
+      "end": 324.6,
+      "text": " in the coming videos."
+    },
+    {
+      "start": 324.6,
+      "end": 325.8,
+      "text": " But now you understand that,"
+    },
+    {
+      "start": 325.8,
+      "end": 328.12,
+      "text": " these attributes of width and height,"
+    },
+    {
+      "start": 328.12,
+      "end": 329.72,
+      "text": " I have heard many people saying that,"
+    },
+    {
+      "start": 329.72,
+      "end": 330.56,
+      "text": " they are deprecated,"
+    },
+    {
+      "start": 330.56,
+      "end": 331.6,
+      "text": " they should not be used now."
+    },
+    {
+      "start": 331.6,
+      "end": 332.04,
+      "text": " But I say,"
+    },
+    {
+      "start": 332.04,
+      "end": 334.12,
+      "text": " they should be used for SEO purpose."
+    },
+    {
+      "start": 334.12,
+      "end": 335.32,
+      "text": " Why should they be used?"
+    },
+    {
+      "start": 335.32,
+      "end": 336.8,
+      "text": " I will tell you in the coming videos,"
+    },
+    {
+      "start": 336.8,
+      "end": 339.6,
+      "text": " where I will tell you about Core Web Vitals and SEO."
+    },
+    {
+      "start": 339.6,
+      "end": 340.72,
+      "text": " For now, you understand that,"
+    },
+    {
+      "start": 340.72,
+      "end": 342.0,
+      "text": " width gives width to the image,"
+    },
+    {
+      "start": 342.0,
+      "end": 342.96,
+      "text": " height gives height to the image."
+    },
+    {
+      "start": 342.96,
+      "end": 344.04,
+      "text": " If you put one of the two,"
+    },
+    {
+      "start": 344.04,
+      "end": 346.56,
+      "text": " then the other one automatically gets set."
+    },
+    {
+      "start": 346.56,
+      "end": 348.68,
+      "text": " And these values are in pixels,"
+    },
+    {
+      "start": 348.68,
+      "end": 350.64,
+      "text": " and you don't have to write px or pixel."
+    },
+    {
+      "start": 350.64,
+      "end": 352.56,
+      "text": " You just have to write this number."
+    },
+    {
+      "start": 352.56,
+      "end": 353.28000000000003,
+      "text": " And that's it."
+    },
+    {
+      "start": 353.28000000000003,
+      "end": 354.56,
+      "text": " This is an attribute,"
+    },
+    {
+      "start": 354.56,
+      "end": 355.08,
+      "text": " height,"
+    },
+    {
+      "start": 355.08,
+      "end": 356.84,
+      "text": " and an src attribute,"
+    },
+    {
+      "start": 356.84,
+      "end": 357.64,
+      "text": " and an alt attribute."
+    },
+    {
+      "start": 357.64,
+      "end": 359.52,
+      "text": " You can use style attribute in this."
+    },
+    {
+      "start": 359.52,
+      "end": 360.76,
+      "text": " In fact, you can use style attribute,"
+    },
+    {
+      "start": 360.76,
+      "end": 363.12,
+      "text": " with almost all the tags."
+    },
+    {
+      "start": 363.12,
+      "end": 364.16,
+      "text": " So this was about the image."
+    },
+    {
+      "start": 364.16,
+      "end": 366.76,
+      "text": " Now we will talk about tables in HTML."
+    },
+    {
+      "start": 366.76,
+      "end": 369.84000000000003,
+      "text": " Table tag is very useful in HTML."
+    },
+    {
+      "start": 369.84000000000003,
+      "end": 372.04,
+      "text": " I will tell you what happens with table tag."
+    },
+    {
+      "start": 372.04,
+      "end": 374.12,
+      "text": " You get to see a table from table tag."
+    },
+    {
+      "start": 374.12,
+      "end": 375.72,
+      "text": " Now I will copy this table from here."
+    },
+    {
+      "start": 375.72,
+      "end": 377.32000000000005,
+      "text": " And when I copy this table from here,"
+    },
+    {
+      "start": 377.32000000000005,
+      "end": 378.08000000000004,
+      "text": " then you will see,"
+    },
+    {
+      "start": 378.08000000000004,
+      "end": 380.12,
+      "text": " my page will look something like this."
+    },
+    {
+      "start": 380.12,
+      "end": 382.44000000000005,
+      "text": " So this is the HTML table."
+    },
+    {
+      "start": 382.44000000000005,
+      "end": 383.84000000000003,
+      "text": " Where is my preview page?"
+    },
+    {
+      "start": 383.84000000000003,
+      "end": 384.36,
+      "text": " Here it is."
+    },
+    {
+      "start": 384.36,
+      "end": 385.52000000000004,
+      "text": " Here, see the name,"
+    },
+    {
+      "start": 385.52000000000004,
+      "end": 386.6,
+      "text": " Harry Age 100."
+    },
+    {
+      "start": 386.6,
+      "end": 386.96000000000004,
+      "text": " Okay."
+    },
+    {
+      "start": 386.96000000000004,
+      "end": 389.12,
+      "text": " Now if I put a lot of things here,"
+    },
+    {
+      "start": 389.12,
+      "end": 391.92,
+      "text": " let's say I put something like this."
+    },
+    {
+      "start": 391.92,
+      "end": 393.28000000000003,
+      "text": " Let's say I put the name,"
+    },
+    {
+      "start": 393.28000000000003,
+      "end": 394.28000000000003,
+      "text": " and here I put,"
+    },
+    {
+      "start": 394.28000000000003,
+      "end": 395.36,
+      "text": " let's say,"
+    },
+    {
+      "start": 395.36,
+      "end": 396.28000000000003,
+      "text": " designation."
+    },
+    {
+      "start": 396.28000000000003,
+      "end": 398.28000000000003,
+      "text": " Let's say I put the Harry's designation as programmer."
+    },
+    {
+      "start": 398.28000000000003,
+      "end": 401.08000000000004,
+      "text": " And let's say I want to put more things."
+    },
+    {
+      "start": 401.08000000000004,
+      "end": 403.48,
+      "text": " I will use Alt Shift Bottom Arrow key."
+    },
+    {
+      "start": 403.48,
+      "end": 405.08000000000004,
+      "text": " I will use Alt Shift Bottom Arrow key."
+    },
+    {
+      "start": 405.08,
+      "end": 406.52,
+      "text": " And here let's say,"
+    },
+    {
+      "start": 406.52,
+      "end": 407.84,
+      "text": " I want to write,"
+    },
+    {
+      "start": 407.84,
+      "end": 408.71999999999997,
+      "text": " that,"
+    },
+    {
+      "start": 408.71999999999997,
+      "end": 410.12,
+      "text": " favorite language."
+    },
+    {
+      "start": 410.12,
+      "end": 411.08,
+      "text": " And I want to write,"
+    },
+    {
+      "start": 411.08,
+      "end": 412.15999999999997,
+      "text": " let's say,"
+    },
+    {
+      "start": 412.15999999999997,
+      "end": 413.12,
+      "text": " JavaScript."
+    },
+    {
+      "start": 413.12,
+      "end": 414.0,
+      "text": " Okay."
+    },
+    {
+      "start": 414.0,
+      "end": 415.08,
+      "text": " And now you see here,"
+    },
+    {
+      "start": 415.08,
+      "end": 416.44,
+      "text": " that this table will be made like this."
+    },
+    {
+      "start": 416.44,
+      "end": 417.0,
+      "text": " Name,"
+    },
+    {
+      "start": 417.0,
+      "end": 417.8,
+      "text": " destination,"
+    },
+    {
+      "start": 417.8,
+      "end": 418.52,
+      "text": " favorite language."
+    },
+    {
+      "start": 418.52,
+      "end": 419.08,
+      "text": " Okay."
+    },
+    {
+      "start": 419.08,
+      "end": 419.96,
+      "text": " So what is this?"
+    },
+    {
+      "start": 419.96,
+      "end": 420.91999999999996,
+      "text": " How does it work?"
+    },
+    {
+      "start": 420.91999999999996,
+      "end": 421.47999999999996,
+      "text": " I will tell you."
+    },
+    {
+      "start": 421.47999999999996,
+      "end": 422.12,
+      "text": " So here you see,"
+    },
+    {
+      "start": 422.12,
+      "end": 423.44,
+      "text": " that we used table tag."
+    },
+    {
+      "start": 423.44,
+      "end": 424.91999999999996,
+      "text": " Table tag has a TR tag,"
+    },
+    {
+      "start": 424.91999999999996,
+      "end": 426.44,
+      "text": " which is table row."
+    },
+    {
+      "start": 426.44,
+      "end": 428.15999999999997,
+      "text": " What will come in this row?"
+    },
+    {
+      "start": 428.15999999999997,
+      "end": 429.36,
+      "text": " You will get to see this."
+    },
+    {
+      "start": 429.36,
+      "end": 432.32,
+      "text": " Now if you want to use this as a table heading,"
+    },
+    {
+      "start": 432.32,
+      "end": 432.88,
+      "text": " you say that,"
+    },
+    {
+      "start": 432.88,
+      "end": 434.08,
+      "text": " this is my table row,"
+    },
+    {
+      "start": 434.08,
+      "end": 435.71999999999997,
+      "text": " that means this is this row."
+    },
+    {
+      "start": 435.71999999999997,
+      "end": 436.56,
+      "text": " In which name,"
+    },
+    {
+      "start": 436.56,
+      "end": 437.35999999999996,
+      "text": " destination,"
+    },
+    {
+      "start": 437.35999999999996,
+      "end": 438.8,
+      "text": " and your favorite language is written."
+    },
+    {
+      "start": 438.8,
+      "end": 440.24,
+      "text": " What will come in this row?"
+    },
+    {
+      "start": 440.24,
+      "end": 441.32,
+      "text": " And what will come?"
+    },
+    {
+      "start": 441.32,
+      "end": 442.28,
+      "text": " What will that be?"
+    },
+    {
+      "start": 442.28,
+      "end": 443.15999999999997,
+      "text": " Here you can see,"
+    },
+    {
+      "start": 443.15999999999997,
+      "end": 444.24,
+      "text": " that it will be a heading."
+    },
+    {
+      "start": 444.24,
+      "end": 445.4,
+      "text": " So that's why I will use TH."
+    },
+    {
+      "start": 445.4,
+      "end": 446.8,
+      "text": " TH means table heading."
+    },
+    {
+      "start": 446.8,
+      "end": 448.0,
+      "text": " And we will write that only once."
+    },
+    {
+      "start": 448.0,
+      "end": 449.28,
+      "text": " So in the first TR,"
+    },
+    {
+      "start": 449.28,
+      "end": 450.59999999999997,
+      "text": " we will write TH."
+    },
+    {
+      "start": 450.59999999999997,
+      "end": 452.15999999999997,
+      "text": " Once we put the heading on top,"
+    },
+    {
+      "start": 452.15999999999997,
+      "end": 453.68,
+      "text": " then after that we will put data."
+    },
+    {
+      "start": 453.68,
+      "end": 455.71999999999997,
+      "text": " So we will put TD in the table row,"
+    },
+    {
+      "start": 455.71999999999997,
+      "end": 457.76,
+      "text": " which stands for table data."
+    },
+    {
+      "start": 457.76,
+      "end": 460.56,
+      "text": " And here you will put all the rows in the TR,"
+    },
+    {
+      "start": 460.56,
+      "end": 461.47999999999996,
+      "text": " what will happen?"
+    },
+    {
+      "start": 461.47999999999996,
+      "end": 462.56,
+      "text": " Your rows will be added."
+    },
+    {
+      "start": 462.56,
+      "end": 463.24,
+      "text": " So here,"
+    },
+    {
+      "start": 463.24,
+      "end": 465.24,
+      "text": " let's say I write SAM."
+    },
+    {
+      "start": 465.24,
+      "end": 466.56,
+      "text": " And this is also a programmer."
+    },
+    {
+      "start": 466.56,
+      "end": 468.68,
+      "text": " And let's say this is Java,"
+    },
+    {
+      "start": 468.68,
+      "end": 469.48,
+      "text": " its favorite language."
+    },
+    {
+      "start": 469.48,
+      "end": 471.24,
+      "text": " So these rows will be added under the table."
+    },
+    {
+      "start": 471.24,
+      "end": 472.08,
+      "text": " You can see here,"
+    },
+    {
+      "start": 472.08,
+      "end": 473.24,
+      "text": " that these rows are being added."
+    },
+    {
+      "start": 473.24,
+      "end": 474.48,
+      "text": " They are being added."
+    },
+    {
+      "start": 474.48,
+      "end": 475.84000000000003,
+      "text": " We will see from CSS,"
+    },
+    {
+      "start": 475.84000000000003,
+      "end": 477.56,
+      "text": " how it can be given a border."
+    },
+    {
+      "start": 477.56,
+      "end": 478.64,
+      "text": " It can be styled."
+    },
+    {
+      "start": 478.64,
+      "end": 480.64,
+      "text": " But this default looks like this."
+    },
+    {
+      "start": 480.64,
+      "end": 481.92,
+      "text": " And yes, I know this is ugly."
+    },
+    {
+      "start": 481.92,
+      "end": 483.4,
+      "text": " But you guys just understand,"
+    },
+    {
+      "start": 483.4,
+      "end": 486.0,
+      "text": " that the table works like this."
+    },
+    {
+      "start": 486.0,
+      "end": 488.32,
+      "text": " Now there are row span and call span attributes."
+    },
+    {
+      "start": 488.32,
+      "end": 489.12,
+      "text": " Now you see here,"
+    },
+    {
+      "start": 489.12,
+      "end": 490.36,
+      "text": " that the meaning of row span is,"
+    },
+    {
+      "start": 490.40000000000003,
+      "end": 493.16,
+      "text": " how many rows will be spanned by your TD."
+    },
+    {
+      "start": 493.16,
+      "end": 494.16,
+      "text": " For example,"
+    },
+    {
+      "start": 494.16,
+      "end": 495.8,
+      "text": " let's say I write here,"
+    },
+    {
+      "start": 495.8,
+      "end": 497.44,
+      "text": " I want SAM and programmer,"
+    },
+    {
+      "start": 497.44,
+      "end": 498.48,
+      "text": " earlier we were taking one cell."
+    },
+    {
+      "start": 498.48,
+      "end": 499.48,
+      "text": " SAM was taking one cell,"
+    },
+    {
+      "start": 499.48,
+      "end": 500.6,
+      "text": " and programmer was taking one cell."
+    },
+    {
+      "start": 500.6,
+      "end": 503.88,
+      "text": " I want to write SAM in two cells."
+    },
+    {
+      "start": 503.88,
+      "end": 505.6,
+      "text": " So I don't want to write programmer,"
+    },
+    {
+      "start": 505.6,
+      "end": 506.72,
+      "text": " I just want to write SAM."
+    },
+    {
+      "start": 506.72,
+      "end": 508.08000000000004,
+      "text": " And I want to write here,"
+    },
+    {
+      "start": 508.08000000000004,
+      "end": 509.92,
+      "text": " that call span is equal to 2."
+    },
+    {
+      "start": 509.92,
+      "end": 511.6,
+      "text": " So call span is equal to 2 means,"
+    },
+    {
+      "start": 511.6,
+      "end": 514.9200000000001,
+      "text": " that SAM will now take the place of two columns."
+    },
+    {
+      "start": 514.9200000000001,
+      "end": 515.76,
+      "text": " What does it mean?"
+    },
+    {
+      "start": 515.76,
+      "end": 517.6800000000001,
+      "text": " SAM will now take the place of two columns."
+    },
+    {
+      "start": 517.6800000000001,
+      "end": 519.32,
+      "text": " That is, SAM will look like this."
+    },
+    {
+      "start": 519.32,
+      "end": 520.24,
+      "text": " I will show you."
+    },
+    {
+      "start": 520.64,
+      "end": 521.24,
+      "text": " Something like this."
+    },
+    {
+      "start": 521.24,
+      "end": 522.88,
+      "text": " So it took the place of this whole column."
+    },
+    {
+      "start": 522.88,
+      "end": 523.48,
+      "text": " Okay?"
+    },
+    {
+      "start": 523.48,
+      "end": 525.8,
+      "text": " So the call span means,"
+    },
+    {
+      "start": 525.8,
+      "end": 527.2,
+      "text": " how many columns will be spanned."
+    },
+    {
+      "start": 527.2,
+      "end": 529.16,
+      "text": " By default, only one cell will be spanned."
+    },
+    {
+      "start": 529.16,
+      "end": 531.44,
+      "text": " But sometimes one cell will be spanned by two columns."
+    },
+    {
+      "start": 531.44,
+      "end": 532.6800000000001,
+      "text": " To demonstrate this,"
+    },
+    {
+      "start": 532.6800000000001,
+      "end": 534.28,
+      "text": " I will explain to you from Excel."
+    },
+    {
+      "start": 534.28,
+      "end": 535.24,
+      "text": " In Excel, you understand that,"
+    },
+    {
+      "start": 535.24,
+      "end": 536.64,
+      "text": " this is a table of our HTML."
+    },
+    {
+      "start": 536.64,
+      "end": 537.5600000000001,
+      "text": " Sometimes I would like,"
+    },
+    {
+      "start": 537.5600000000001,
+      "end": 539.72,
+      "text": " that it spans two columns, one data."
+    },
+    {
+      "start": 539.72,
+      "end": 542.44,
+      "text": " So here we use the merge cell."
+    },
+    {
+      "start": 542.44,
+      "end": 544.08,
+      "text": " And let's say I write SAM here."
+    },
+    {
+      "start": 544.08,
+      "end": 545.88,
+      "text": " In HTML, this thing is done,"
+    },
+    {
+      "start": 545.88,
+      "end": 546.96,
+      "text": " by using call span."
+    },
+    {
+      "start": 546.96,
+      "end": 548.04,
+      "text": " Sometimes we also want,"
+    },
+    {
+      "start": 548.04,
+      "end": 549.16,
+      "text": " that we merge vertically."
+    },
+    {
+      "start": 549.16,
+      "end": 551.36,
+      "text": " Let's say I want to merge these two cells."
+    },
+    {
+      "start": 551.36,
+      "end": 553.68,
+      "text": " There we use row span."
+    },
+    {
+      "start": 553.68,
+      "end": 555.88,
+      "text": " And with whom will we use row span?"
+    },
+    {
+      "start": 555.88,
+      "end": 557.9599999999999,
+      "text": " We will use row span,"
+    },
+    {
+      "start": 557.9599999999999,
+      "end": 559.4399999999999,
+      "text": " with TD, obviously."
+    },
+    {
+      "start": 559.4399999999999,
+      "end": 561.4399999999999,
+      "text": " So with TD, we were using call span,"
+    },
+    {
+      "start": 561.4399999999999,
+      "end": 562.56,
+      "text": " and we were using row span."
+    },
+    {
+      "start": 562.56,
+      "end": 563.48,
+      "text": " If we use row span,"
+    },
+    {
+      "start": 563.48,
+      "end": 565.24,
+      "text": " then it will span two rows like this."
+    },
+    {
+      "start": 565.24,
+      "end": 565.8399999999999,
+      "text": " Okay?"
+    },
+    {
+      "start": 565.8399999999999,
+      "end": 567.48,
+      "text": " So I hope you understood this thing."
+    },
+    {
+      "start": 567.48,
+      "end": 568.56,
+      "text": " And when we make tables,"
+    },
+    {
+      "start": 568.56,
+      "end": 570.0799999999999,
+      "text": " and projects in HTML,"
+    },
+    {
+      "start": 570.0799999999999,
+      "end": 571.8399999999999,
+      "text": " then you will understand better."
+    },
+    {
+      "start": 571.8399999999999,
+      "end": 573.9599999999999,
+      "text": " But I will show you row span here quickly."
+    },
+    {
+      "start": 573.9599999999999,
+      "end": 574.68,
+      "text": " What happens?"
+    },
+    {
+      "start": 574.68,
+      "end": 575.28,
+      "text": " So if I write here,"
+    },
+    {
+      "start": 575.28,
+      "end": 576.4399999999999,
+      "text": " row span is equal to 2."
+    },
+    {
+      "start": 576.4399999999999,
+      "end": 578.52,
+      "text": " And after this, I will write one more TR here."
+    },
+    {
+      "start": 578.52,
+      "end": 580.0799999999999,
+      "text": " So you will see,"
+    },
+    {
+      "start": 580.0799999999999,
+      "end": 582.3199999999999,
+      "text": " that my table is looking like this."
+    },
+    {
+      "start": 582.3199999999999,
+      "end": 583.88,
+      "text": " Now to explain this better,"
+    },
+    {
+      "start": 583.88,
+      "end": 585.48,
+      "text": " I will put a CSS style here."
+    },
+    {
+      "start": 585.48,
+      "end": 586.48,
+      "text": " What I will do here?"
+    },
+    {
+      "start": 586.48,
+      "end": 587.68,
+      "text": " I will add a style sheet."
+    },
+    {
+      "start": 587.68,
+      "end": 589.1999999999999,
+      "text": " And I will name this style sheet,"
+    },
+    {
+      "start": 589.1999999999999,
+      "end": 590.4399999999999,
+      "text": " style.css."
+    },
+    {
+      "start": 590.4399999999999,
+      "end": 591.76,
+      "text": " So in style.css,"
+    },
+    {
+      "start": 591.76,
+      "end": 593.92,
+      "text": " and you don't need to understand CSS now."
+    },
+    {
+      "start": 593.92,
+      "end": 595.48,
+      "text": " I will tell you already."
+    },
+    {
+      "start": 595.48,
+      "end": 597.16,
+      "text": " I will write in TD,"
+    },
+    {
+      "start": 597.16,
+      "end": 600.0,
+      "text": " border, 2px, solid black."
+    },
+    {
+      "start": 600.0,
+      "end": 601.1999999999999,
+      "text": " And I will tell you all this,"
+    },
+    {
+      "start": 601.1999999999999,
+      "end": 602.12,
+      "text": " how it works."
+    },
+    {
+      "start": 602.12,
+      "end": 603.3199999999999,
+      "text": " But for now, you understand,"
+    },
+    {
+      "start": 603.3199999999999,
+      "end": 604.0,
+      "text": " that I have put this,"
+    },
+    {
+      "start": 604.0,
+      "end": 605.56,
+      "text": " to explain to you."
+    },
+    {
+      "start": 605.56,
+      "end": 606.4399999999999,
+      "text": " So I said,"
+    },
+    {
+      "start": 606.4399999999999,
+      "end": 608.12,
+      "text": " that in this row,"
+    },
+    {
+      "start": 608.12,
+      "end": 609.76,
+      "text": " there will be Harry, programmer and JavaScript."
+    },
+    {
+      "start": 609.76,
+      "end": 610.48,
+      "text": " Then I said,"
+    },
+    {
+      "start": 610.48,
+      "end": 611.88,
+      "text": " that this Sam,"
+    },
+    {
+      "start": 611.88,
+      "end": 613.12,
+      "text": " what will be its row span?"
+    },
+    {
+      "start": 613.12,
+      "end": 614.96,
+      "text": " Where did I give 2 rows span?"
+    },
+    {
+      "start": 614.96,
+      "end": 616.2,
+      "text": " First I said,"
+    },
+    {
+      "start": 616.2,
+      "end": 617.0,
+      "text": " that,"
+    },
+    {
+      "start": 617.0,
+      "end": 619.0,
+      "text": " my Java,"
+    },
+    {
+      "start": 619.0,
+      "end": 620.0,
+      "text": " its row span will be 2."
+    },
+    {
+      "start": 620.0,
+      "end": 621.68,
+      "text": " So how many rows will Java take?"
+    },
+    {
+      "start": 621.68,
+      "end": 622.6,
+      "text": " Obviously, it will take 2."
+    },
+    {
+      "start": 622.6,
+      "end": 623.0,
+      "text": " Okay?"
+    },
+    {
+      "start": 623.0,
+      "end": 625.28,
+      "text": " So here Java will take 2 rows."
+    },
+    {
+      "start": 625.28,
+      "end": 626.12,
+      "text": " So here you can see,"
+    },
+    {
+      "start": 626.12,
+      "end": 627.16,
+      "text": " Java has taken 2 rows."
+    },
+    {
+      "start": 627.16,
+      "end": 628.4,
+      "text": " So when Java has taken 2 rows,"
+    },
+    {
+      "start": 628.4,
+      "end": 628.84,
+      "text": " it means,"
+    },
+    {
+      "start": 628.84,
+      "end": 630.12,
+      "text": " I don't have to write Java in the next one,"
+    },
+    {
+      "start": 630.12,
+      "end": 631.4,
+      "text": " because its row has already fallen."
+    },
+    {
+      "start": 631.4,
+      "end": 632.72,
+      "text": " So I won't write Java in the next one."
+    },
+    {
+      "start": 632.72,
+      "end": 633.32,
+      "text": " Okay?"
+    },
+    {
+      "start": 633.32,
+      "end": 633.72,
+      "text": " So you see,"
+    },
+    {
+      "start": 633.72,
+      "end": 635.12,
+      "text": " I won't write Java here."
+    },
+    {
+      "start": 635.12,
+      "end": 636.4,
+      "text": " I did its col span 2,"
+    },
+    {
+      "start": 636.4,
+      "end": 637.72,
+      "text": " and its row span 2."
+    },
+    {
+      "start": 637.72,
+      "end": 638.72,
+      "text": " So what happened by doing this?"
+    },
+    {
+      "start": 638.72,
+      "end": 639.2,
+      "text": " You can see,"
+    },
+    {
+      "start": 639.2,
+      "end": 639.8000000000001,
+      "text": " it was Harry,"
+    },
+    {
+      "start": 639.8000000000001,
+      "end": 641.48,
+      "text": " programmer and JavaScript."
+    },
+    {
+      "start": 641.48,
+      "end": 642.28,
+      "text": " Then I said,"
+    },
+    {
+      "start": 642.28,
+      "end": 643.88,
+      "text": " that its Sam,"
+    },
+    {
+      "start": 643.88,
+      "end": 645.8000000000001,
+      "text": " its col span will be 2."
+    },
+    {
+      "start": 645.8000000000001,
+      "end": 646.08,
+      "text": " That means,"
+    },
+    {
+      "start": 646.08,
+      "end": 647.52,
+      "text": " it will take 2 columns."
+    },
+    {
+      "start": 647.52,
+      "end": 649.4,
+      "text": " This Sam will also take 2 columns."
+    },
+    {
+      "start": 649.4,
+      "end": 650.8000000000001,
+      "text": " And this Java will take 2 rows."
+    },
+    {
+      "start": 650.8000000000001,
+      "end": 651.44,
+      "text": " So you can see,"
+    },
+    {
+      "start": 651.44,
+      "end": 652.6800000000001,
+      "text": " exactly the same thing happened here."
+    },
+    {
+      "start": 652.6800000000001,
+      "end": 653.76,
+      "text": " It took 2 rows,"
+    },
+    {
+      "start": 653.76,
+      "end": 655.2,
+      "text": " and it took 2 columns."
+    },
+    {
+      "start": 655.2,
+      "end": 655.72,
+      "text": " So in this way,"
+    },
+    {
+      "start": 655.72,
+      "end": 657.6800000000001,
+      "text": " row span and col span can be used,"
+    },
+    {
+      "start": 657.6800000000001,
+      "end": 658.48,
+      "text": " in HTML."
+    },
+    {
+      "start": 658.48,
+      "end": 659.48,
+      "text": " In HTML table,"
+    },
+    {
+      "start": 659.48,
+      "end": 660.9200000000001,
+      "text": " we can also add captions."
+    },
+    {
+      "start": 660.9200000000001,
+      "end": 662.4,
+      "text": " And to add captions,"
+    },
+    {
+      "start": 662.4,
+      "end": 664.64,
+      "text": " we can use some caption tag like this."
+    },
+    {
+      "start": 664.64,
+      "end": 665.48,
+      "text": " So I will show you,"
+    },
+    {
+      "start": 665.48,
+      "end": 667.6800000000001,
+      "text": " that if we use caption in the table,"
+    },
+    {
+      "start": 667.68,
+      "end": 668.68,
+      "text": " student details,"
+    },
+    {
+      "start": 668.68,
+      "end": 670.68,
+      "text": " or I will say employee details."
+    },
+    {
+      "start": 670.68,
+      "end": 673.0799999999999,
+      "text": " So your page will look like this."
+    },
+    {
+      "start": 673.0799999999999,
+      "end": 674.28,
+      "text": " You can see here,"
+    },
+    {
+      "start": 674.28,
+      "end": 675.68,
+      "text": " that the caption of employee details,"
+    },
+    {
+      "start": 675.68,
+      "end": 676.4,
+      "text": " will be added here."
+    },
+    {
+      "start": 676.4,
+      "end": 676.68,
+      "text": " Now,"
+    },
+    {
+      "start": 676.68,
+      "end": 678.3599999999999,
+      "text": " you can change its font size,"
+    },
+    {
+      "start": 678.3599999999999,
+      "end": 679.9599999999999,
+      "text": " with CSS."
+    },
+    {
+      "start": 679.9599999999999,
+      "end": 680.52,
+      "text": " But for now,"
+    },
+    {
+      "start": 680.52,
+      "end": 681.04,
+      "text": " by default,"
+    },
+    {
+      "start": 681.04,
+      "end": 681.88,
+      "text": " it looks like this."
+    },
+    {
+      "start": 681.88,
+      "end": 683.2399999999999,
+      "text": " The caption comes up."
+    },
+    {
+      "start": 683.2399999999999,
+      "end": 685.2399999999999,
+      "text": " You will see the employee details like this."
+    },
+    {
+      "start": 685.2399999999999,
+      "end": 686.12,
+      "text": " Along with that,"
+    },
+    {
+      "start": 686.12,
+      "end": 687.5999999999999,
+      "text": " you can also give header and footer."
+    },
+    {
+      "start": 687.5999999999999,
+      "end": 689.5999999999999,
+      "text": " You can give T head and T foot here."
+    },
+    {
+      "start": 689.5999999999999,
+      "end": 690.2399999999999,
+      "text": " Like,"
+    },
+    {
+      "start": 690.2399999999999,
+      "end": 692.16,
+      "text": " if I put some content,"
+    },
+    {
+      "start": 692.16,
+      "end": 693.16,
+      "text": " in T head and T foot."
+    },
+    {
+      "start": 693.16,
+      "end": 694.16,
+      "text": " Something like this."
+    },
+    {
+      "start": 694.16,
+      "end": 695.16,
+      "text": " If I put here,"
+    },
+    {
+      "start": 695.16,
+      "end": 696.16,
+      "text": " key header,"
+    },
+    {
+      "start": 696.16,
+      "end": 696.88,
+      "text": " and let's say,"
+    },
+    {
+      "start": 696.88,
+      "end": 697.88,
+      "text": " I put footer here."
+    },
+    {
+      "start": 697.88,
+      "end": 698.88,
+      "text": " So you will get to see,"
+    },
+    {
+      "start": 698.88,
+      "end": 700.88,
+      "text": " T head and T foot like this."
+    },
+    {
+      "start": 700.88,
+      "end": 701.88,
+      "text": " You can see here,"
+    },
+    {
+      "start": 701.88,
+      "end": 702.88,
+      "text": " header and footer."
+    },
+    {
+      "start": 702.88,
+      "end": 703.88,
+      "text": " Now I will tell you about,"
+    },
+    {
+      "start": 703.88,
+      "end": 704.88,
+      "text": " another tag,"
+    },
+    {
+      "start": 704.88,
+      "end": 705.88,
+      "text": " which is called BR tag,"
+    },
+    {
+      "start": 705.88,
+      "end": 706.88,
+      "text": " which adds line break."
+    },
+    {
+      "start": 706.88,
+      "end": 707.88,
+      "text": " So after image,"
+    },
+    {
+      "start": 707.88,
+      "end": 708.88,
+      "text": " a line break will come here."
+    },
+    {
+      "start": 708.88,
+      "end": 709.88,
+      "text": " You can see everything is down."
+    },
+    {
+      "start": 709.88,
+      "end": 710.88,
+      "text": " So this is the header."
+    },
+    {
+      "start": 710.88,
+      "end": 711.88,
+      "text": " And after this,"
+    },
+    {
+      "start": 711.88,
+      "end": 713.88,
+      "text": " I will obviously add footer down."
+    },
+    {
+      "start": 713.88,
+      "end": 714.88,
+      "text": " I won't add it here."
+    },
+    {
+      "start": 714.88,
+      "end": 715.88,
+      "text": " So I will add it after,"
+    },
+    {
+      "start": 715.88,
+      "end": 717.88,
+      "text": " my entire table at the end."
+    },
+    {
+      "start": 717.88,
+      "end": 718.88,
+      "text": " So this is my table footer."
+    },
+    {
+      "start": 718.88,
+      "end": 720.88,
+      "text": " Now I can change this with CSS."
+    },
+    {
+      "start": 720.88,
+      "end": 721.88,
+      "text": " Now here,"
+    },
+    {
+      "start": 721.88,
+      "end": 723.88,
+      "text": " I can group the content of header and footer,"
+    },
+    {
+      "start": 723.88,
+      "end": 724.88,
+      "text": " with T head and T foot,"
+    },
+    {
+      "start": 724.88,
+      "end": 725.88,
+      "text": " like this."
+    },
+    {
+      "start": 725.88,
+      "end": 727.88,
+      "text": " So what will be the header of my table?"
+    },
+    {
+      "start": 727.88,
+      "end": 728.88,
+      "text": " This is what I have written here,"
+    },
+    {
+      "start": 728.88,
+      "end": 729.88,
+      "text": " TH."
+    },
+    {
+      "start": 729.88,
+      "end": 730.88,
+      "text": " I can group this."
+    },
+    {
+      "start": 730.88,
+      "end": 731.88,
+      "text": " I can put this in T head."
+    },
+    {
+      "start": 731.88,
+      "end": 732.88,
+      "text": " Along with that,"
+    },
+    {
+      "start": 732.88,
+      "end": 734.88,
+      "text": " the content inside the table,"
+    },
+    {
+      "start": 734.88,
+      "end": 736.88,
+      "text": " will come inside T body."
+    },
+    {
+      "start": 736.88,
+      "end": 737.88,
+      "text": " So what will come inside T body?"
+    },
+    {
+      "start": 737.88,
+      "end": 738.88,
+      "text": " Something like this,"
+    },
+    {
+      "start": 738.88,
+      "end": 739.88,
+      "text": " my table content will come."
+    },
+    {
+      "start": 739.88,
+      "end": 741.88,
+      "text": " As you can see."
+    },
+    {
+      "start": 741.88,
+      "end": 742.88,
+      "text": " And after this,"
+    },
+    {
+      "start": 742.88,
+      "end": 743.88,
+      "text": " if I write T foot here,"
+    },
+    {
+      "start": 743.88,
+      "end": 744.88,
+      "text": " and I want to,"
+    },
+    {
+      "start": 744.88,
+      "end": 745.88,
+      "text": " at the end,"
+    },
+    {
+      "start": 745.88,
+      "end": 747.88,
+      "text": " I want to put some data."
+    },
+    {
+      "start": 747.88,
+      "end": 748.88,
+      "text": " So I will put one more TR."
+    },
+    {
+      "start": 748.88,
+      "end": 749.88,
+      "text": " As you can see,"
+    },
+    {
+      "start": 749.88,
+      "end": 750.88,
+      "text": " I will do it right,"
+    },
+    {
+      "start": 750.88,
+      "end": 751.88,
+      "text": " and document the format."
+    },
+    {
+      "start": 751.88,
+      "end": 752.88,
+      "text": " So it will be a little better format."
+    },
+    {
+      "start": 752.88,
+      "end": 753.88,
+      "text": " Let's say,"
+    },
+    {
+      "start": 753.88,
+      "end": 754.88,
+      "text": " I want to put this kind of TR."
+    },
+    {
+      "start": 754.88,
+      "end": 755.88,
+      "text": " And I want to group this,"
+    },
+    {
+      "start": 755.88,
+      "end": 756.88,
+      "text": " in T foot."
+    },
+    {
+      "start": 756.88,
+      "end": 757.88,
+      "text": " So this is just a way to group."
+    },
+    {
+      "start": 757.88,
+      "end": 759.88,
+      "text": " I have put it inside T foot."
+    },
+    {
+      "start": 759.88,
+      "end": 760.88,
+      "text": " Some TRs,"
+    },
+    {
+      "start": 760.88,
+      "end": 761.88,
+      "text": " I have put inside T body,"
+    },
+    {
+      "start": 761.88,
+      "end": 763.88,
+      "text": " which is my main body."
+    },
+    {
+      "start": 763.88,
+      "end": 764.88,
+      "text": " And I have put it inside T head,"
+    },
+    {
+      "start": 764.88,
+      "end": 766.88,
+      "text": " which is my table header."
+    },
+    {
+      "start": 766.88,
+      "end": 767.88,
+      "text": " And obviously,"
+    },
+    {
+      "start": 767.88,
+      "end": 768.88,
+      "text": " nothing will change from this."
+    },
+    {
+      "start": 768.88,
+      "end": 769.88,
+      "text": " I have just done grouping."
+    },
+    {
+      "start": 769.88,
+      "end": 770.88,
+      "text": " Here, see,"
+    },
+    {
+      "start": 770.88,
+      "end": 771.88,
+      "text": " I will do one thing,"
+    },
+    {
+      "start": 771.88,
+      "end": 772.88,
+      "text": " I will write footer here,"
+    },
+    {
+      "start": 772.88,
+      "end": 773.88,
+      "text": " so that you can know,"
+    },
+    {
+      "start": 773.88,
+      "end": 774.88,
+      "text": " that this is footer."
+    },
+    {
+      "start": 774.88,
+      "end": 775.88,
+      "text": " I will write foot here."
+    },
+    {
+      "start": 775.88,
+      "end": 776.88,
+      "text": " And you can see here,"
+    },
+    {
+      "start": 776.88,
+      "end": 778.88,
+      "text": " that the last row is foot."
+    },
+    {
+      "start": 778.88,
+      "end": 779.88,
+      "text": " Now what is the point of doing this?"
+    },
+    {
+      "start": 779.88,
+      "end": 780.88,
+      "text": " We have just done grouping,"
+    },
+    {
+      "start": 780.88,
+      "end": 781.88,
+      "text": " so that we can target,"
+    },
+    {
+      "start": 781.88,
+      "end": 782.88,
+      "text": " further than CSS."
+    },
+    {
+      "start": 782.88,
+      "end": 783.88,
+      "text": " So this,"
+    },
+    {
+      "start": 783.88,
+      "end": 785.88,
+      "text": " you will use very less."
+    },
+    {
+      "start": 785.88,
+      "end": 787.88,
+      "text": " But you can do grouping like this."
+    },
+    {
+      "start": 787.88,
+      "end": 788.88,
+      "text": " Your whole table,"
+    },
+    {
+      "start": 788.88,
+      "end": 789.88,
+      "text": " head content will come here,"
+    },
+    {
+      "start": 789.88,
+      "end": 791.88,
+      "text": " foot content will come here."
+    },
+    {
+      "start": 791.88,
+      "end": 792.88,
+      "text": " And body content, in fact,"
+    },
+    {
+      "start": 792.88,
+      "end": 793.88,
+      "text": " comes in between head and foot."
+    },
+    {
+      "start": 793.88,
+      "end": 794.88,
+      "text": " But you can write it here,"
+    },
+    {
+      "start": 794.88,
+      "end": 796.88,
+      "text": " in any way."
+    },
+    {
+      "start": 796.88,
+      "end": 797.88,
+      "text": " But ideally,"
+    },
+    {
+      "start": 797.88,
+      "end": 798.88,
+      "text": " head, body,"
+    },
+    {
+      "start": 798.88,
+      "end": 799.88,
+      "text": " and then foot comes after that."
+    },
+    {
+      "start": 799.88,
+      "end": 800.88,
+      "text": " Okay."
+    },
+    {
+      "start": 800.88,
+      "end": 801.88,
+      "text": " I hope you understood this."
+    },
+    {
+      "start": 801.88,
+      "end": 803.88,
+      "text": " So that's all about HTML tables."
+    },
+    {
+      "start": 803.88,
+      "end": 806.88,
+      "text": " You don't need to know more than this."
+    },
+    {
+      "start": 806.88,
+      "end": 809.88,
+      "text": " And now we will talk about list."
+    },
+    {
+      "start": 809.88,
+      "end": 811.88,
+      "text": " List is very important in HTML,"
+    },
+    {
+      "start": 811.88,
+      "end": 812.88,
+      "text": " because we will use list a lot."
+    },
+    {
+      "start": 812.88,
+      "end": 814.88,
+      "text": " There are three types of list in HTML."
+    },
+    {
+      "start": 814.88,
+      "end": 815.88,
+      "text": " One is ordered list,"
+    },
+    {
+      "start": 815.88,
+      "end": 816.88,
+      "text": " one is unordered list,"
+    },
+    {
+      "start": 816.88,
+      "end": 818.88,
+      "text": " and one is definition list."
+    },
+    {
+      "start": 818.88,
+      "end": 819.88,
+      "text": " The most used one is"
+    },
+    {
+      "start": 819.88,
+      "end": 820.88,
+      "text": " unordered and ordered list."
+    },
+    {
+      "start": 820.88,
+      "end": 822.88,
+      "text": " First, let's see unordered list."
+    },
+    {
+      "start": 822.88,
+      "end": 823.88,
+      "text": " Whenever we want,"
+    },
+    {
+      "start": 823.88,
+      "end": 825.88,
+      "text": " that we have unordered data."
+    },
+    {
+      "start": 825.88,
+      "end": 827.88,
+      "text": " Like I write ul here."
+    },
+    {
+      "start": 827.88,
+      "end": 828.88,
+      "text": " So here,"
+    },
+    {
+      "start": 828.88,
+      "end": 829.88,
+      "text": " as soon as I write ul,"
+    },
+    {
+      "start": 829.88,
+      "end": 831.88,
+      "text": " it means that unordered list."
+    },
+    {
+      "start": 831.88,
+      "end": 832.88,
+      "text": " I can write li in this."
+    },
+    {
+      "start": 832.88,
+      "end": 834.88,
+      "text": " And I can write Harry."
+    },
+    {
+      "start": 834.88,
+      "end": 835.88,
+      "text": " And after this, I can write Rohan."
+    },
+    {
+      "start": 835.88,
+      "end": 836.88,
+      "text": " Okay."
+    },
+    {
+      "start": 836.88,
+      "end": 838.88,
+      "text": " And after this, I can write Shubham."
+    },
+    {
+      "start": 838.88,
+      "end": 839.88,
+      "text": " Okay."
+    },
+    {
+      "start": 839.88,
+      "end": 840.88,
+      "text": " So here,"
+    },
+    {
+      "start": 840.88,
+      "end": 842.88,
+      "text": " when I write Harry, Rohan, Shubham,"
+    },
+    {
+      "start": 842.88,
+      "end": 843.88,
+      "text": " then when I write ul,"
+    },
+    {
+      "start": 843.88,
+      "end": 844.88,
+      "text": " it will come like this."
+    },
+    {
+      "start": 844.88,
+      "end": 845.88,
+      "text": " This is unordered list."
+    },
+    {
+      "start": 845.88,
+      "end": 846.88,
+      "text": " See, Harry, Rohan, Shubham,"
+    },
+    {
+      "start": 846.88,
+      "end": 847.88,
+      "text": " is here."
+    },
+    {
+      "start": 847.88,
+      "end": 848.88,
+      "text": " There is no order."
+    },
+    {
+      "start": 848.88,
+      "end": 850.88,
+      "text": " There is no 1, 2, 3, 4 in this."
+    },
+    {
+      "start": 850.88,
+      "end": 851.88,
+      "text": " But if I want this to be ordered,"
+    },
+    {
+      "start": 851.88,
+      "end": 853.88,
+      "text": " then I can write this"
+    },
+    {
+      "start": 853.88,
+      "end": 854.88,
+      "text": " with the help of ul."
+    },
+    {
+      "start": 854.88,
+      "end": 855.88,
+      "text": " So if I make its opening,"
+    },
+    {
+      "start": 855.88,
+      "end": 856.88,
+      "text": " closing tag ul,"
+    },
+    {
+      "start": 856.88,
+      "end": 858.88,
+      "text": " and keep the rest the same,"
+    },
+    {
+      "start": 858.88,
+      "end": 860.88,
+      "text": " then it will be ordered list."
+    },
+    {
+      "start": 860.88,
+      "end": 861.88,
+      "text": " Okay."
+    },
+    {
+      "start": 861.88,
+      "end": 862.88,
+      "text": " So here, it will have 1, 2, 3."
+    },
+    {
+      "start": 862.88,
+      "end": 863.88,
+      "text": " You can do this 1, 2, 3"
+    },
+    {
+      "start": 863.88,
+      "end": 864.88,
+      "text": " in ABC,"
+    },
+    {
+      "start": 864.88,
+      "end": 866.88,
+      "text": " you can do capital ABC,"
+    },
+    {
+      "start": 866.88,
+      "end": 867.88,
+      "text": " you can do roman numbers,"
+    },
+    {
+      "start": 867.88,
+      "end": 869.88,
+      "text": " you can do it with the help of CSS,"
+    },
+    {
+      "start": 869.88,
+      "end": 870.88,
+      "text": " you can do it in other ways."
+    },
+    {
+      "start": 870.88,
+      "end": 871.88,
+      "text": " You can see here,"
+    },
+    {
+      "start": 871.88,
+      "end": 872.88,
+      "text": " in this image,"
+    },
+    {
+      "start": 872.88,
+      "end": 873.88,
+      "text": " that I have put ul,"
+    },
+    {
+      "start": 873.88,
+      "end": 874.88,
+      "text": " so it came like this."
+    },
+    {
+      "start": 874.88,
+      "end": 876.88,
+      "text": " In this image, you can see,"
+    },
+    {
+      "start": 876.88,
+      "end": 877.88,
+      "text": " here I have put ul,"
+    },
+    {
+      "start": 877.88,
+      "end": 878.88,
+      "text": " so it is 1, 2, 3."
+    },
+    {
+      "start": 878.88,
+      "end": 880.88,
+      "text": " This is an example of ordered list."
+    },
+    {
+      "start": 880.88,
+      "end": 882.88,
+      "text": " And this is an example of definition list."
+    },
+    {
+      "start": 882.88,
+      "end": 884.88,
+      "text": " Definition list is very less used."
+    },
+    {
+      "start": 884.88,
+      "end": 885.88,
+      "text": " It has a preview like this."
+    },
+    {
+      "start": 885.88,
+      "end": 887.88,
+      "text": " Here, first of all,"
+    },
+    {
+      "start": 887.88,
+      "end": 888.88,
+      "text": " I have put a heading,"
+    },
+    {
+      "start": 888.88,
+      "end": 889.88,
+      "text": " then I have written dl."
+    },
+    {
+      "start": 889.88,
+      "end": 891.88,
+      "text": " dl means definition list."
+    },
+    {
+      "start": 891.88,
+      "end": 892.88,
+      "text": " After this, dt,"
+    },
+    {
+      "start": 892.88,
+      "end": 893.88,
+      "text": " and then dd."
+    },
+    {
+      "start": 893.88,
+      "end": 895.88,
+      "text": " So here, definition is a term,"
+    },
+    {
+      "start": 895.88,
+      "end": 897.88,
+      "text": " and then its definition is a definition."
+    },
+    {
+      "start": 897.88,
+      "end": 898.88,
+      "text": " So it comes like this."
+    },
+    {
+      "start": 898.88,
+      "end": 899.88,
+      "text": " And you can change CSS."
+    },
+    {
+      "start": 899.88,
+      "end": 900.88,
+      "text": " It is very less used."
+    },
+    {
+      "start": 900.88,
+      "end": 902.88,
+      "text": " But you should know about it,"
+    },
+    {
+      "start": 902.88,
+      "end": 903.88,
+      "text": " for interviews."
+    },
+    {
+      "start": 903.88,
+      "end": 904.88,
+      "text": " And the interviewer asks,"
+    },
+    {
+      "start": 904.88,
+      "end": 905.88,
+      "text": " what is a definition list?"
+    },
+    {
+      "start": 905.88,
+      "end": 906.88,
+      "text": " So this kind of code is"
+    },
+    {
+      "start": 906.88,
+      "end": 907.88,
+      "text": " previewed like this."
+    },
+    {
+      "start": 907.88,
+      "end": 908.88,
+      "text": " I am not writing it now,"
+    },
+    {
+      "start": 908.88,
+      "end": 909.88,
+      "text": " for the sake of time."
+    },
+    {
+      "start": 909.88,
+      "end": 910.88,
+      "text": " But try it out."
+    },
+    {
+      "start": 910.88,
+      "end": 911.88,
+      "text": " Okay?"
+    },
+    {
+      "start": 911.88,
+      "end": 912.88,
+      "text": " And here, first of all,"
+    },
+    {
+      "start": 912.88,
+      "end": 914.88,
+      "text": " we will see the unordered list."
+    },
+    {
+      "start": 914.88,
+      "end": 915.88,
+      "text": " I have told you about"
+    },
+    {
+      "start": 915.88,
+      "end": 916.88,
+      "text": " unordered list."
+    },
+    {
+      "start": 916.88,
+      "end": 917.88,
+      "text": " It is very simple and straightforward."
+    },
+    {
+      "start": 917.88,
+      "end": 919.88,
+      "text": " You can customize its bullet points"
+    },
+    {
+      "start": 919.88,
+      "end": 921.88,
+      "text": " by using type attribute."
+    },
+    {
+      "start": 921.88,
+      "end": 922.88,
+      "text": " Like if I put here"
+    },
+    {
+      "start": 922.88,
+      "end": 924.88,
+      "text": " type is equal to square."
+    },
+    {
+      "start": 924.88,
+      "end": 925.88,
+      "text": " I say here,"
+    },
+    {
+      "start": 925.88,
+      "end": 927.88,
+      "text": " type is equal to square."
+    },
+    {
+      "start": 927.88,
+      "end": 929.88,
+      "text": " So I have written type is equal to"
+    },
+    {
+      "start": 929.88,
+      "end": 930.88,
+      "text": " square in ul."
+    },
+    {
+      "start": 930.88,
+      "end": 932.88,
+      "text": " So it appears like a square."
+    },
+    {
+      "start": 932.88,
+      "end": 934.88,
+      "text": " Similarly, I can circle"
+    },
+    {
+      "start": 934.88,
+      "end": 936.88,
+      "text": " the type in ul."
+    },
+    {
+      "start": 936.88,
+      "end": 937.88,
+      "text": " I can square it."
+    },
+    {
+      "start": 937.88,
+      "end": 938.88,
+      "text": " I can disc it."
+    },
+    {
+      "start": 938.88,
+      "end": 939.88,
+      "text": " Disc is by default."
+    },
+    {
+      "start": 939.88,
+      "end": 940.88,
+      "text": " That means the bullet"
+    },
+    {
+      "start": 940.88,
+      "end": 941.88,
+      "text": " is by default."
+    },
+    {
+      "start": 941.88,
+      "end": 942.88,
+      "text": " I can square it."
+    },
+    {
+      "start": 942.88,
+      "end": 943.88,
+      "text": " I can circle it."
+    },
+    {
+      "start": 943.88,
+      "end": 944.88,
+      "text": " Okay?"
+    },
+    {
+      "start": 944.88,
+      "end": 945.88,
+      "text": " Along with that,"
+    },
+    {
+      "start": 945.88,
+      "end": 947.88,
+      "text": " you can add any other list items"
+    },
+    {
+      "start": 947.88,
+      "end": 949.88,
+      "text": " in the list items."
+    },
+    {
+      "start": 949.88,
+      "end": 950.88,
+      "text": " Now let's see"
+    },
+    {
+      "start": 950.88,
+      "end": 952.88,
+      "text": " the ordered list a little closer."
+    },
+    {
+      "start": 952.88,
+      "end": 953.88,
+      "text": " So here,"
+    },
+    {
+      "start": 953.88,
+      "end": 954.88,
+      "text": " I have written here,"
+    },
+    {
+      "start": 954.88,
+      "end": 955.88,
+      "text": " type is equal to square."
+    },
+    {
+      "start": 955.88,
+      "end": 956.88,
+      "text": " Now let's see the ordered list"
+    },
+    {
+      "start": 956.88,
+      "end": 957.88,
+      "text": " a little closer."
+    },
+    {
+      "start": 957.88,
+      "end": 958.88,
+      "text": " In the ordered list,"
+    },
+    {
+      "start": 958.88,
+      "end": 959.88,
+      "text": " if you write li here,"
+    },
+    {
+      "start": 959.88,
+      "end": 960.88,
+      "text": " it will come like this,"
+    },
+    {
+      "start": 960.88,
+      "end": 961.88,
+      "text": " 1, 2, 3."
+    },
+    {
+      "start": 961.88,
+      "end": 962.88,
+      "text": " But you can use"
+    },
+    {
+      "start": 962.88,
+      "end": 963.88,
+      "text": " type is equal to i."
+    },
+    {
+      "start": 963.88,
+      "end": 965.88,
+      "text": " When you use type is equal to i,"
+    },
+    {
+      "start": 965.88,
+      "end": 966.88,
+      "text": " you will get uppercase Roman numbers."
+    },
+    {
+      "start": 966.88,
+      "end": 967.88,
+      "text": " If you type is equal to small i,"
+    },
+    {
+      "start": 967.88,
+      "end": 969.88,
+      "text": " you will get lowercase Roman numbers."
+    },
+    {
+      "start": 969.88,
+      "end": 971.88,
+      "text": " Type is equal to 1 is by default."
+    },
+    {
+      "start": 971.88,
+      "end": 973.88,
+      "text": " You don't need to do this."
+    },
+    {
+      "start": 973.88,
+      "end": 974.88,
+      "text": " If you type small a,"
+    },
+    {
+      "start": 974.88,
+      "end": 975.88,
+      "text": " you will get alphabetical."
+    },
+    {
+      "start": 975.88,
+      "end": 976.88,
+      "text": " And if you type capital A,"
+    },
+    {
+      "start": 976.88,
+      "end": 979.88,
+      "text": " you will get uppercase alphabetical."
+    },
+    {
+      "start": 979.88,
+      "end": 980.88,
+      "text": " So let's do this once."
+    },
+    {
+      "start": 980.88,
+      "end": 982.88,
+      "text": " So I will type is equal to"
+    },
+    {
+      "start": 982.88,
+      "end": 983.88,
+      "text": " I will type capital A."
+    },
+    {
+      "start": 983.88,
+      "end": 984.88,
+      "text": " You see,"
+    },
+    {
+      "start": 984.88,
+      "end": 985.88,
+      "text": " it is giving us examples,"
+    },
+    {
+      "start": 985.88,
+      "end": 986.88,
+      "text": " giving suggestions."
+    },
+    {
+      "start": 986.88,
+      "end": 988.88,
+      "text": " And it becomes easy for us"
+    },
+    {
+      "start": 988.88,
+      "end": 990.88,
+      "text": " to see the possible values of it."
+    },
+    {
+      "start": 990.88,
+      "end": 992.88,
+      "text": " So VS Code is very useful."
+    },
+    {
+      "start": 992.88,
+      "end": 994.88,
+      "text": " And many people are using old editors"
+    },
+    {
+      "start": 994.88,
+      "end": 995.88,
+      "text": " which were used a long time ago."
+    },
+    {
+      "start": 995.88,
+      "end": 997.88,
+      "text": " If you know their correct plugins,"
+    },
+    {
+      "start": 997.88,
+      "end": 998.88,
+      "text": " you have been set a lot in it,"
+    },
+    {
+      "start": 998.88,
+      "end": 999.88,
+      "text": " then you can do it."
+    },
+    {
+      "start": 999.88,
+      "end": 1000.88,
+      "text": " VS Code is modern,"
+    },
+    {
+      "start": 1000.88,
+      "end": 1001.88,
+      "text": " switch to VS Code."
+    },
+    {
+      "start": 1001.88,
+      "end": 1002.88,
+      "text": " Everyone uses VS Code."
+    },
+    {
+      "start": 1002.88,
+      "end": 1003.88,
+      "text": " All the big developers you see,"
+    },
+    {
+      "start": 1003.88,
+      "end": 1005.88,
+      "text": " you will see using VS Code."
+    },
+    {
+      "start": 1005.88,
+      "end": 1006.88,
+      "text": " If you want to do coding on mobile,"
+    },
+    {
+      "start": 1006.88,
+      "end": 1007.88,
+      "text": " I recommend replit."
+    },
+    {
+      "start": 1007.88,
+      "end": 1009.88,
+      "text": " An app called replit comes."
+    },
+    {
+      "start": 1009.88,
+      "end": 1011.88,
+      "text": " And I would like to give a shoutout"
+    },
+    {
+      "start": 1011.88,
+      "end": 1012.88,
+      "text": " to replit.com here."
+    },
+    {
+      "start": 1012.88,
+      "end": 1013.88,
+      "text": " Because I use it a lot."
+    },
+    {
+      "start": 1013.88,
+      "end": 1014.88,
+      "text": " I think it's very good."
+    },
+    {
+      "start": 1014.88,
+      "end": 1016.88,
+      "text": " So you can use replit.com"
+    },
+    {
+      "start": 1016.88,
+      "end": 1017.88,
+      "text": " in your mobile as well."
+    },
+    {
+      "start": 1017.88,
+      "end": 1019.88,
+      "text": " If your computer power is not that much,"
+    },
+    {
+      "start": 1019.88,
+      "end": 1020.88,
+      "text": " then you can use it."
+    },
+    {
+      "start": 1020.88,
+      "end": 1021.88,
+      "text": " You get templates in it."
+    },
+    {
+      "start": 1021.88,
+      "end": 1023.88,
+      "text": " We will cover it more in the coming videos."
+    },
+    {
+      "start": 1023.88,
+      "end": 1025.88,
+      "text": " But now I will stick to VS Code."
+    },
+    {
+      "start": 1025.88,
+      "end": 1027.88,
+      "text": " I hope you understood here"
+    },
+    {
+      "start": 1027.88,
+      "end": 1028.88,
+      "text": " ordered list, unordered list,"
+    },
+    {
+      "start": 1028.88,
+      "end": 1029.88,
+      "text": " definition list."
+    },
+    {
+      "start": 1029.88,
+      "end": 1030.88,
+      "text": " Now see, we have completed 5 videos"
+    },
+    {
+      "start": 1030.88,
+      "end": 1032.88,
+      "text": " in the Sigma web development series."
+    },
+    {
+      "start": 1032.88,
+      "end": 1034.88,
+      "text": " I want you to go to the first video"
+    },
+    {
+      "start": 1034.88,
+      "end": 1035.88,
+      "text": " and put your comment"
+    },
+    {
+      "start": 1035.88,
+      "end": 1036.88,
+      "text": " that how do you like this course."
+    },
+    {
+      "start": 1036.88,
+      "end": 1038.88,
+      "text": " Give me a star out of 5 stars"
+    },
+    {
+      "start": 1038.88,
+      "end": 1040.88,
+      "text": " that what is the initial review of this course."
+    },
+    {
+      "start": 1040.88,
+      "end": 1041.88,
+      "text": " You have seen 5 videos,"
+    },
+    {
+      "start": 1041.88,
+      "end": 1042.88,
+      "text": " according to that."
+    },
+    {
+      "start": 1042.88,
+      "end": 1043.88,
+      "text": " I know that after one minute"
+    },
+    {
+      "start": 1043.88,
+      "end": 1044.88,
+      "text": " of our order getting late,"
+    },
+    {
+      "start": 1044.88,
+      "end": 1045.88,
+      "text": " Swiggy Zomato Delivery Trader"
+    },
+    {
+      "start": 1045.88,
+      "end": 1047.88,
+      "text": " was a person who does this and that."
+    },
+    {
+      "start": 1047.88,
+      "end": 1049.88,
+      "text": " Now a days, YouTube doesn't comment that much."
+    },
+    {
+      "start": 1049.88,
+      "end": 1050.88,
+      "text": " But still I want your comment"
+    },
+    {
+      "start": 1050.88,
+      "end": 1052.88,
+      "text": " that you guys comment below."
+    },
+    {
+      "start": 1052.88,
+      "end": 1053.88,
+      "text": " Tell me how is the course going."
+    },
+    {
+      "start": 1053.88,
+      "end": 1054.88,
+      "text": " Go to the first video"
+    },
+    {
+      "start": 1054.88,
+      "end": 1056.88,
+      "text": " and keep writing Sigma batch OP in the comment."
+    },
+    {
+      "start": 1056.88,
+      "end": 1058.88,
+      "text": " You get a lot of motivation."
+    },
+    {
+      "start": 1058.88,
+      "end": 1059.88,
+      "text": " This way we will have a two way interaction."
+    },
+    {
+      "start": 1059.88,
+      "end": 1061.88,
+      "text": " If you guys keep commenting me,"
+    },
+    {
+      "start": 1061.88,
+      "end": 1062.88,
+      "text": " I will keep watching."
+    },
+    {
+      "start": 1062.88,
+      "end": 1063.88,
+      "text": " I like it a lot."
+    },
+    {
+      "start": 1063.88,
+      "end": 1064.88,
+      "text": " It feels like a two way interaction."
+    },
+    {
+      "start": 1064.88,
+      "end": 1065.88,
+      "text": " So I will give the source code in the description."
+    },
+    {
+      "start": 1065.88,
+      "end": 1066.88,
+      "text": " Access it."
+    },
+    {
+      "start": 1066.88,
+      "end": 1067.88,
+      "text": " Here is the playlist."
+    },
+    {
+      "start": 1067.88,
+      "end": 1068.88,
+      "text": " Access it."
+    },
+    {
+      "start": 1068.88,
+      "end": 1069.88,
+      "text": " Like the video."
+    },
+    {
+      "start": 1069.88,
+      "end": 1071.88,
+      "text": " Write Sigma batch OP in the comment."
+    },
+    {
+      "start": 1071.88,
+      "end": 1073.88,
+      "text": " And give your village land to me."
+    },
+    {
+      "start": 1073.88,
+      "end": 1075.88,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "start": 1075.88,
+      "end": 1077.88,
+      "text": " And I will see you next time."
+    }
+  ],
+  "full_text": "In this video, we will see how images are made, lists are made in HTML and tables are made. So like the video. I know very few people like videos on YouTube. But if you do, thanks to your support, I get the motivation to bring such free courses. So let's go to the computer screen starting the 5th video of the Sigma Web Development course. Let's roll the intro. So guys, I have come to my computer screen. As you can see, I want to tell you first that bookmark getup.com slash code with Harry. In fact, bookmark this repository so that you get all the code. Second thing, click here and bookmark the playlist. Click here and save it on the star. This playlist will be yours. Now the first thing I will tell you here is about the image. What is the image in HTML? So what we will do here is quickly make a folder named video5, new folder. And here video5. You must be knowing this. I will make it very fast by clicking on the shift right. Because I have already told you. But if you want to see this welcome page again and again, uncheck the show welcome page on startup here. And you will not see this again and again. But what are we doing? We will make index.html, zoom in by mouse wheel, toggle the screencast port so that you know which button I am pressing when and why I am pressing. Now I will put an exclamation mark and bring the emmet abbreviation here. And here I will do view word wrap. You have to work hard. You can see here that your word wrap is closed. Okay. So what will happen here is that the horizontal scroll bar will not come. Okay. Now what I will do is I will write images here. First of all, I will write images here. And what I will do here is I will bring an image. Now you can bring the image from the internet. I will write here. Let us say we want to bring an image of a train. Okay. Train images. Because we have driven a lot of trains in this course. So we will bring the train images. Why will we bring any other image? I will do save images. And here in the Sigma web development course in the folder of video number 5, this is a CMS file. In fact, I do one thing. I cancel it. I take its snip. Because this is a CMS extension. I will take it in PNG. So I pressed Windows, Shift and S here. It is a shortcut for the snipping tool. If you don't know, then now you have come to know through the Sigma web development course that if you press Windows, Shift and S, then your snipping tool opens in Windows. Who did not know this in the comment section? Tell me honestly. Okay. Now what we will do here. I did Windows, Shift and S. Then I got stuck in talking. So here you click and save it here. Here is the save floppy disk option. Click on it here. And go to downloads. Go to the Sigma web development course. We will save it in video 5. Image. Okay. I saved it in the name of image. Now there is an IMG tag in HTML. As soon as you put IMG, both SRC and Alt are its required attributes. In fact, it will work even if you do not write Alt. But it is recommended. I will tell you what happens with these two attributes. First of all, if you write in SRC, image.png. You can see this image is here. So this is image.png. And I put train image in Alt. Okay. Now if I show it to you by previewing in the browser, then see how it looks. This is our page and this is the train image. What happened by doing this? Where did the Alt that we wrote go? You can say. I will tell you where it went. The thing we put in Alt. So see the thing we put in Alt, we did not see it now. Assume for some reason, the server cannot show you the image. Okay. Then what will happen? Assume I wrote image2 by mistake. Now there is no file named image2.png here. So what will be the error? What will happen? I'll show you what will happen. So here Alt will be displayed. And this kind of error image will be displayed. Which will tell that, the image you have put, put it properly. You have done something wrong. The URL of the server you have given, there is no image. Okay. These kinds of things are shown like this. And Alt is visible there. So the user knows what is the purpose of this image. Okay. And now if I come back here, then you can put Alt in the image like this. What will happen if I don't put Alt? If I don't put Alt, then the Alt text that was coming, will not come. Nothing else will happen. So you don't want that when error comes in your server, then the user sees this image. You want something like this. The scenario should be made, the user should see something like this. Train image is written here. See it like this. Okay. I hope you understood this. So the image is very straightforward. It has two more attributes, which are very important. One is width. Which is width in pixels. If I do 23, width is equal to, then you can see. In fact, I will correct the image first. I wrote image2 by mistake. Image.png is this. So here you can see, I have taken 23 pixels. Which is very small. So I will make it 230 pixels. You don't need to write px in this. When we write width in CSS, then we will see that we need to write px there. Here we just write width is equal to, in double quotes. As you can see. Okay. So here if I bring it, then you see, that we have seen this small image. If I give its height also. I mean, I give its height also. I say, if you keep its height also 230, then its aspect ratio will also get reduced. So it will get a little stretched. Because what it did, it made its width 230, and its height 230. As you can see. Now if you want its height to be 230, and its width to be automatically adjusted. Then you just use the height attribute. Now remove the width one here. So its height will be 230 pixels. And as much as it can go in width, it will go. It will be automatically adjusted. Now see, it got automatically adjusted in width. And in height, it took this. Now what happens is, that width and height can be adjusted through CSS. And we will see in the CSS section, that why should we always set this width and height. We should always set one thing from width and height. Such that, when our page is loading, then our image inside the page, doesn't come suddenly in the page. I will tell you, in the coming videos. But now you understand that, these attributes of width and height, I have heard many people saying that, they are deprecated, they should not be used now. But I say, they should be used for SEO purpose. Why should they be used? I will tell you in the coming videos, where I will tell you about Core Web Vitals and SEO. For now, you understand that, width gives width to the image, height gives height to the image. If you put one of the two, then the other one automatically gets set. And these values are in pixels, and you don't have to write px or pixel. You just have to write this number. And that's it. This is an attribute, height, and an src attribute, and an alt attribute. You can use style attribute in this. In fact, you can use style attribute, with almost all the tags. So this was about the image. Now we will talk about tables in HTML. Table tag is very useful in HTML. I will tell you what happens with table tag. You get to see a table from table tag. Now I will copy this table from here. And when I copy this table from here, then you will see, my page will look something like this. So this is the HTML table. Where is my preview page? Here it is. Here, see the name, Harry Age 100. Okay. Now if I put a lot of things here, let's say I put something like this. Let's say I put the name, and here I put, let's say, designation. Let's say I put the Harry's designation as programmer. And let's say I want to put more things. I will use Alt Shift Bottom Arrow key. I will use Alt Shift Bottom Arrow key. And here let's say, I want to write, that, favorite language. And I want to write, let's say, JavaScript. Okay. And now you see here, that this table will be made like this. Name, destination, favorite language. Okay. So what is this? How does it work? I will tell you. So here you see, that we used table tag. Table tag has a TR tag, which is table row. What will come in this row? You will get to see this. Now if you want to use this as a table heading, you say that, this is my table row, that means this is this row. In which name, destination, and your favorite language is written. What will come in this row? And what will come? What will that be? Here you can see, that it will be a heading. So that's why I will use TH. TH means table heading. And we will write that only once. So in the first TR, we will write TH. Once we put the heading on top, then after that we will put data. So we will put TD in the table row, which stands for table data. And here you will put all the rows in the TR, what will happen? Your rows will be added. So here, let's say I write SAM. And this is also a programmer. And let's say this is Java, its favorite language. So these rows will be added under the table. You can see here, that these rows are being added. They are being added. We will see from CSS, how it can be given a border. It can be styled. But this default looks like this. And yes, I know this is ugly. But you guys just understand, that the table works like this. Now there are row span and call span attributes. Now you see here, that the meaning of row span is, how many rows will be spanned by your TD. For example, let's say I write here, I want SAM and programmer, earlier we were taking one cell. SAM was taking one cell, and programmer was taking one cell. I want to write SAM in two cells. So I don't want to write programmer, I just want to write SAM. And I want to write here, that call span is equal to 2. So call span is equal to 2 means, that SAM will now take the place of two columns. What does it mean? SAM will now take the place of two columns. That is, SAM will look like this. I will show you. Something like this. So it took the place of this whole column. Okay? So the call span means, how many columns will be spanned. By default, only one cell will be spanned. But sometimes one cell will be spanned by two columns. To demonstrate this, I will explain to you from Excel. In Excel, you understand that, this is a table of our HTML. Sometimes I would like, that it spans two columns, one data. So here we use the merge cell. And let's say I write SAM here. In HTML, this thing is done, by using call span. Sometimes we also want, that we merge vertically. Let's say I want to merge these two cells. There we use row span. And with whom will we use row span? We will use row span, with TD, obviously. So with TD, we were using call span, and we were using row span. If we use row span, then it will span two rows like this. Okay? So I hope you understood this thing. And when we make tables, and projects in HTML, then you will understand better. But I will show you row span here quickly. What happens? So if I write here, row span is equal to 2. And after this, I will write one more TR here. So you will see, that my table is looking like this. Now to explain this better, I will put a CSS style here. What I will do here? I will add a style sheet. And I will name this style sheet, style.css. So in style.css, and you don't need to understand CSS now. I will tell you already. I will write in TD, border, 2px, solid black. And I will tell you all this, how it works. But for now, you understand, that I have put this, to explain to you. So I said, that in this row, there will be Harry, programmer and JavaScript. Then I said, that this Sam, what will be its row span? Where did I give 2 rows span? First I said, that, my Java, its row span will be 2. So how many rows will Java take? Obviously, it will take 2. Okay? So here Java will take 2 rows. So here you can see, Java has taken 2 rows. So when Java has taken 2 rows, it means, I don't have to write Java in the next one, because its row has already fallen. So I won't write Java in the next one. Okay? So you see, I won't write Java here. I did its col span 2, and its row span 2. So what happened by doing this? You can see, it was Harry, programmer and JavaScript. Then I said, that its Sam, its col span will be 2. That means, it will take 2 columns. This Sam will also take 2 columns. And this Java will take 2 rows. So you can see, exactly the same thing happened here. It took 2 rows, and it took 2 columns. So in this way, row span and col span can be used, in HTML. In HTML table, we can also add captions. And to add captions, we can use some caption tag like this. So I will show you, that if we use caption in the table, student details, or I will say employee details. So your page will look like this. You can see here, that the caption of employee details, will be added here. Now, you can change its font size, with CSS. But for now, by default, it looks like this. The caption comes up. You will see the employee details like this. Along with that, you can also give header and footer. You can give T head and T foot here. Like, if I put some content, in T head and T foot. Something like this. If I put here, key header, and let's say, I put footer here. So you will get to see, T head and T foot like this. You can see here, header and footer. Now I will tell you about, another tag, which is called BR tag, which adds line break. So after image, a line break will come here. You can see everything is down. So this is the header. And after this, I will obviously add footer down. I won't add it here. So I will add it after, my entire table at the end. So this is my table footer. Now I can change this with CSS. Now here, I can group the content of header and footer, with T head and T foot, like this. So what will be the header of my table? This is what I have written here, TH. I can group this. I can put this in T head. Along with that, the content inside the table, will come inside T body. So what will come inside T body? Something like this, my table content will come. As you can see. And after this, if I write T foot here, and I want to, at the end, I want to put some data. So I will put one more TR. As you can see, I will do it right, and document the format. So it will be a little better format. Let's say, I want to put this kind of TR. And I want to group this, in T foot. So this is just a way to group. I have put it inside T foot. Some TRs, I have put inside T body, which is my main body. And I have put it inside T head, which is my table header. And obviously, nothing will change from this. I have just done grouping. Here, see, I will do one thing, I will write footer here, so that you can know, that this is footer. I will write foot here. And you can see here, that the last row is foot. Now what is the point of doing this? We have just done grouping, so that we can target, further than CSS. So this, you will use very less. But you can do grouping like this. Your whole table, head content will come here, foot content will come here. And body content, in fact, comes in between head and foot. But you can write it here, in any way. But ideally, head, body, and then foot comes after that. Okay. I hope you understood this. So that's all about HTML tables. You don't need to know more than this. And now we will talk about list. List is very important in HTML, because we will use list a lot. There are three types of list in HTML. One is ordered list, one is unordered list, and one is definition list. The most used one is unordered and ordered list. First, let's see unordered list. Whenever we want, that we have unordered data. Like I write ul here. So here, as soon as I write ul, it means that unordered list. I can write li in this. And I can write Harry. And after this, I can write Rohan. Okay. And after this, I can write Shubham. Okay. So here, when I write Harry, Rohan, Shubham, then when I write ul, it will come like this. This is unordered list. See, Harry, Rohan, Shubham, is here. There is no order. There is no 1, 2, 3, 4 in this. But if I want this to be ordered, then I can write this with the help of ul. So if I make its opening, closing tag ul, and keep the rest the same, then it will be ordered list. Okay. So here, it will have 1, 2, 3. You can do this 1, 2, 3 in ABC, you can do capital ABC, you can do roman numbers, you can do it with the help of CSS, you can do it in other ways. You can see here, in this image, that I have put ul, so it came like this. In this image, you can see, here I have put ul, so it is 1, 2, 3. This is an example of ordered list. And this is an example of definition list. Definition list is very less used. It has a preview like this. Here, first of all, I have put a heading, then I have written dl. dl means definition list. After this, dt, and then dd. So here, definition is a term, and then its definition is a definition. So it comes like this. And you can change CSS. It is very less used. But you should know about it, for interviews. And the interviewer asks, what is a definition list? So this kind of code is previewed like this. I am not writing it now, for the sake of time. But try it out. Okay? And here, first of all, we will see the unordered list. I have told you about unordered list. It is very simple and straightforward. You can customize its bullet points by using type attribute. Like if I put here type is equal to square. I say here, type is equal to square. So I have written type is equal to square in ul. So it appears like a square. Similarly, I can circle the type in ul. I can square it. I can disc it. Disc is by default. That means the bullet is by default. I can square it. I can circle it. Okay? Along with that, you can add any other list items in the list items. Now let's see the ordered list a little closer. So here, I have written here, type is equal to square. Now let's see the ordered list a little closer. In the ordered list, if you write li here, it will come like this, 1, 2, 3. But you can use type is equal to i. When you use type is equal to i, you will get uppercase Roman numbers. If you type is equal to small i, you will get lowercase Roman numbers. Type is equal to 1 is by default. You don't need to do this. If you type small a, you will get alphabetical. And if you type capital A, you will get uppercase alphabetical. So let's do this once. So I will type is equal to I will type capital A. You see, it is giving us examples, giving suggestions. And it becomes easy for us to see the possible values of it. So VS Code is very useful. And many people are using old editors which were used a long time ago. If you know their correct plugins, you have been set a lot in it, then you can do it. VS Code is modern, switch to VS Code. Everyone uses VS Code. All the big developers you see, you will see using VS Code. If you want to do coding on mobile, I recommend replit. An app called replit comes. And I would like to give a shoutout to replit.com here. Because I use it a lot. I think it's very good. So you can use replit.com in your mobile as well. If your computer power is not that much, then you can use it. You get templates in it. We will cover it more in the coming videos. But now I will stick to VS Code. I hope you understood here ordered list, unordered list, definition list. Now see, we have completed 5 videos in the Sigma web development series. I want you to go to the first video and put your comment that how do you like this course. Give me a star out of 5 stars that what is the initial review of this course. You have seen 5 videos, according to that. I know that after one minute of our order getting late, Swiggy Zomato Delivery Trader was a person who does this and that. Now a days, YouTube doesn't comment that much. But still I want your comment that you guys comment below. Tell me how is the course going. Go to the first video and keep writing Sigma batch OP in the comment. You get a lot of motivation. This way we will have a two way interaction. If you guys keep commenting me, I will keep watching. I like it a lot. It feels like a two way interaction. So I will give the source code in the description. Access it. Here is the playlist. Access it. Like the video. Write Sigma batch OP in the comment. And give your village land to me. Thank you so much guys for watching this video. And I will see you next time."
+}

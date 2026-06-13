@@ -1,0 +1,21 @@
+# Python Virtual Environments
+venv/
+env/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Large Data & Media Files
+# (We ignore these so you don't accidentally push gigabytes of data to GitHub)
+output_mp3/
+embeddings.joblib
+
+# Temporary Text Files
+prompt.txt
+response.txt

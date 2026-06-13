@@ -1,0 +1,1355 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": " What's up guys, you are back to the Sigma web development course."
+    },
+    {
+      "start": 3.72,
+      "end": 7.36,
+      "text": " I'm really very happy that you guys have given so much love to this course."
+    },
+    {
+      "start": 7.36,
+      "end": 9.36,
+      "text": " Like this course with high energy."
+    },
+    {
+      "start": 9.36,
+      "end": 13.120000000000001,
+      "text": " Because for a Sigma free course, you need to like the Sigma chats."
+    },
+    {
+      "start": 13.120000000000001,
+      "end": 17.56,
+      "text": " In today's video, I'll explain you the basic structure of a website."
+    },
+    {
+      "start": 17.56,
+      "end": 20.72,
+      "text": " Along with that, I'll tell you a mobile trick"
+    },
+    {
+      "start": 20.72,
+      "end": 25.76,
+      "text": " which will help you know how to preview your website on your phone."
+    },
+    {
+      "start": 25.76,
+      "end": 26.88,
+      "text": " I have a request from you guys."
+    },
+    {
+      "start": 26.88,
+      "end": 30.599999999999998,
+      "text": " You guys write in the comment section that do you know HTML or not."
+    },
+    {
+      "start": 30.599999999999998,
+      "end": 32.6,
+      "text": " That will help me structure this course better."
+    },
+    {
+      "start": 32.6,
+      "end": 35.48,
+      "text": " In this video, I'll tell you the impact of chat GPT."
+    },
+    {
+      "start": 35.48,
+      "end": 38.44,
+      "text": " Because there are a lot of talks going on about chat GPT these days."
+    },
+    {
+      "start": 38.44,
+      "end": 41.04,
+      "text": " In the coming videos, I'm going to give you guys quizzes."
+    },
+    {
+      "start": 41.04,
+      "end": 44.32,
+      "text": " So understand this video very carefully and learn all the concepts."
+    },
+    {
+      "start": 44.32,
+      "end": 45.84,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "start": 45.84,
+      "end": 47.28,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 47.28,
+      "end": 57.84,
+      "text": " So guys, I have come to my computer screen."
+    },
+    {
+      "start": 57.84,
+      "end": 64.52000000000001,
+      "text": " And now we will talk about how to create a lay of a website based on opening text, closing text, and structure."
+    },
+    {
+      "start": 64.52000000000001,
+      "end": 68.04,
+      "text": " So here I will make a folder named video3."
+    },
+    {
+      "start": 68.04,
+      "end": 70.36,
+      "text": " New folder, video3."
+    },
+    {
+      "start": 70.36,
+      "end": 73.76,
+      "text": " And in video3, I will open the code by right-clicking and selecting open with."
+    },
+    {
+      "start": 73.88000000000001,
+      "end": 77.64,
+      "text": " And here you can see that my theme is blue."
+    },
+    {
+      "start": 77.64,
+      "end": 79.76,
+      "text": " And a lot of people said that blue theme is not good."
+    },
+    {
+      "start": 79.76,
+      "end": 82.16000000000001,
+      "text": " See, the theme is your own choice."
+    },
+    {
+      "start": 82.16000000000001,
+      "end": 86.64,
+      "text": " If you want to change the color theme, then you can change your color theme."
+    },
+    {
+      "start": 86.64,
+      "end": 89.84,
+      "text": " I want to use the dark one of GitHub, so I can use the dark one of GitHub."
+    },
+    {
+      "start": 89.84,
+      "end": 90.56,
+      "text": " It's your choice."
+    },
+    {
+      "start": 90.56,
+      "end": 94.04,
+      "text": " To make a new file, I will put index.html here."
+    },
+    {
+      "start": 94.04,
+      "end": 97.96000000000001,
+      "text": " We had already talked about writing the title of the page here."
+    },
+    {
+      "start": 97.96000000000001,
+      "end": 99.44,
+      "text": " And write content here."
+    },
+    {
+      "start": 99.44,
+      "end": 106.44,
+      "text": " And then I can use the link tag here and link style.css using Emmet."
+    },
+    {
+      "start": 106.44,
+      "end": 109.56,
+      "text": " I am doing it so fast because we have already talked about it in the last video."
+    },
+    {
+      "start": 109.56,
+      "end": 115.4,
+      "text": " And if I write script.js here, and if I write let us say alert hello here,"
+    },
+    {
+      "start": 115.4,
+      "end": 120.75999999999999,
+      "text": " then I will not tell you again and again that if I put a script tag here just before the body,"
+    },
+    {
+      "start": 120.75999999999999,
+      "end": 125.64,
+      "text": " and then I put script colon src here and made it script.js,"
+    },
+    {
+      "start": 125.64,
+      "end": 128.6,
+      "text": " and then I clicked here and made it open with browser,"
+    },
+    {
+      "start": 128.6,
+      "end": 132.76,
+      "text": " then this hello will come and if I make the background of the body red, then it will be red."
+    },
+    {
+      "start": 132.76,
+      "end": 136.8,
+      "text": " I will not tell you all this, because I have already told you this."
+    },
+    {
+      "start": 136.8,
+      "end": 140.6,
+      "text": " Now I will tell you what does this structure mean?"
+    },
+    {
+      "start": 140.6,
+      "end": 141.92000000000002,
+      "text": " Why did I write so big?"
+    },
+    {
+      "start": 141.92000000000002,
+      "end": 146.08,
+      "text": " A beginner has a doubt that we can't directly write this title and this content."
+    },
+    {
+      "start": 146.08,
+      "end": 148.24,
+      "text": " What is the need to write so much?"
+    },
+    {
+      "start": 148.24,
+      "end": 150.72,
+      "text": " So I will tell you what is the need to write so much."
+    },
+    {
+      "start": 150.72,
+      "end": 151.48,
+      "text": " I will reload it."
+    },
+    {
+      "start": 151.48,
+      "end": 155.48,
+      "text": " See, the content that we had here came and it became red here."
+    },
+    {
+      "start": 155.48,
+      "end": 158.07999999999998,
+      "text": " Now here you saw that I needed to reload the page."
+    },
+    {
+      "start": 158.07999999999998,
+      "end": 163.0,
+      "text": " Many of you must have asked why did I need to reload when it already reloads live."
+    },
+    {
+      "start": 163.0,
+      "end": 164.76,
+      "text": " So see I changed the CSS file."
+    },
+    {
+      "start": 164.76,
+      "end": 168.28,
+      "text": " When I change the CSS file, at times we need to reload."
+    },
+    {
+      "start": 168.28,
+      "end": 170.6,
+      "text": " If you are making changes in the HTML file,"
+    },
+    {
+      "start": 170.6,
+      "end": 174.72,
+      "text": " then you will not need to reload the changes of the HTML file."
+    },
+    {
+      "start": 174.72,
+      "end": 178.88,
+      "text": " Now here what I will do is I will come back and explain to you."
+    },
+    {
+      "start": 178.88,
+      "end": 181.76,
+      "text": " This is a basic structure of any HTML website."
+    },
+    {
+      "start": 181.84,
+      "end": 185.72,
+      "text": " First we write doc-type HTML, then HTML tag."
+    },
+    {
+      "start": 185.72,
+      "end": 187.28,
+      "text": " Now look here is the opening tag of this HTML tag,"
+    },
+    {
+      "start": 187.28,
+      "end": 188.28,
+      "text": " this is the closing tag."
+    },
+    {
+      "start": 188.28,
+      "end": 190.56,
+      "text": " The opening tag of this body, this is the closing tag."
+    },
+    {
+      "start": 190.56,
+      "end": 193.23999999999998,
+      "text": " This is the opening tag of the head and this is the closing tag."
+    },
+    {
+      "start": 193.23999999999998,
+      "end": 195.95999999999998,
+      "text": " Anymasala inside this is the content of the head."
+    },
+    {
+      "start": 195.95999999999998,
+      "end": 199.28,
+      "text": " Anymasala inside the HTML is the HTML content."
+    },
+    {
+      "start": 199.28,
+      "end": 202.48,
+      "text": " Accordingly, anything inside the title is the title content."
+    },
+    {
+      "start": 202.48,
+      "end": 204.68,
+      "text": " Now you will ask what is the content of the meta?"
+    },
+    {
+      "start": 204.68,
+      "end": 207.28,
+      "text": " So meta is a self-closing tag."
+    },
+    {
+      "start": 207.28,
+      "end": 208.6,
+      "text": " There are two types of tags in HTML."
+    },
+    {
+      "start": 208.6,
+      "end": 211.04,
+      "text": " One is the self-closing tag and one is the pair tag."
+    },
+    {
+      "start": 211.04,
+      "end": 214.79999999999998,
+      "text": " In pair tag, there is an opening tag and closing tag."
+    },
+    {
+      "start": 214.79999999999998,
+      "end": 216.95999999999998,
+      "text": " So this is the basic structure of HTML website."
+    },
+    {
+      "start": 216.95999999999998,
+      "end": 219.04,
+      "text": " Now here you can see that the background has turned red."
+    },
+    {
+      "start": 219.04,
+      "end": 220.79999999999998,
+      "text": " What is the reason for this?"
+    },
+    {
+      "start": 220.79999999999998,
+      "end": 222.32,
+      "text": " This is because of CSS."
+    },
+    {
+      "start": 222.32,
+      "end": 226.07999999999998,
+      "text": " If I remove CSS from here and tell CSS to move away from here quickly,"
+    },
+    {
+      "start": 226.07999999999998,
+      "end": 227.68,
+      "text": " What will I say to CSS?"
+    },
+    {
+      "start": 227.68,
+      "end": 229.2,
+      "text": " Move away quickly."
+    },
+    {
+      "start": 229.2,
+      "end": 231.51999999999998,
+      "text": " And as soon as I tell CSS to move away quickly,"
+    },
+    {
+      "start": 231.51999999999998,
+      "end": 232.72,
+      "text": " It will have to move away from here."
+    },
+    {
+      "start": 232.72,
+      "end": 233.68,
+      "text": " I will reload the page."
+    },
+    {
+      "start": 233.68,
+      "end": 235.44,
+      "text": " So you can see that it has moved away."
+    },
+    {
+      "start": 235.44,
+      "end": 237.68,
+      "text": " Similarly, I can also say from JavaScript,"
+    },
+    {
+      "start": 237.68,
+      "end": 239.28,
+      "text": " Move away quickly."
+    },
+    {
+      "start": 239.28,
+      "end": 241.52,
+      "text": " Now if I say from here, the alert will also stop."
+    },
+    {
+      "start": 241.52,
+      "end": 244.88,
+      "text": " So you can see that if I reload, the alert has also stopped."
+    },
+    {
+      "start": 244.88,
+      "end": 249.04,
+      "text": " So the CSS and JavaScript I added to the HTML content,"
+    },
+    {
+      "start": 249.04,
+      "end": 252.64,
+      "text": " This is additionally CSS and JavaScript functionalities"
+    },
+    {
+      "start": 252.64,
+      "end": 255.68,
+      "text": " We used to link with this HTML page."
+    },
+    {
+      "start": 255.68,
+      "end": 257.68,
+      "text": " Now I have already told you about the title tag."
+    },
+    {
+      "start": 257.68,
+      "end": 259.92,
+      "text": " This page is used to set the title."
+    },
+    {
+      "start": 259.92,
+      "end": 263.2,
+      "text": " Now the only purpose of this is that you see the title above."
+    },
+    {
+      "start": 263.2,
+      "end": 266.56,
+      "text": " The search engines also use this."
+    },
+    {
+      "start": 266.56,
+      "end": 271.68,
+      "text": " If you write here, Code with Harry HTML,"
+    },
+    {
+      "start": 271.68,
+      "end": 276.8,
+      "text": " So I have put all the titles of Code with Harry, HTML introduction, HTML working on the page."
+    },
+    {
+      "start": 276.8,
+      "end": 279.84000000000003,
+      "text": " You see here above, HTML introduction is the title of the page."
+    },
+    {
+      "start": 279.84000000000003,
+      "end": 284.56,
+      "text": " So these titles of the page are used by search engines and are parsed."
+    },
+    {
+      "start": 284.56,
+      "end": 286.56,
+      "text": " Now if I change the page here,"
+    },
+    {
+      "start": 286.56,
+      "end": 288.56,
+      "text": " So here the title of HTML is working."
+    },
+    {
+      "start": 288.56,
+      "end": 290.56,
+      "text": " Now I will change the page again,"
+    },
+    {
+      "start": 290.56,
+      "end": 292.56,
+      "text": " You see here the title of HTML installation has been done."
+    },
+    {
+      "start": 292.56,
+      "end": 294.88,
+      "text": " So the titles keep changing."
+    },
+    {
+      "start": 294.88,
+      "end": 298.64,
+      "text": " As I keep changing, it will keep changing."
+    },
+    {
+      "start": 298.64,
+      "end": 300.64,
+      "text": " As you can see."
+    },
+    {
+      "start": 300.64,
+      "end": 305.76,
+      "text": " So the title of HTML pages does not mean that you see this above."
+    },
+    {
+      "start": 305.76,
+      "end": 307.76,
+      "text": " This is also very useful in SEO."
+    },
+    {
+      "start": 307.76,
+      "end": 310.64,
+      "text": " And it tells what is the content inside the page."
+    },
+    {
+      "start": 310.64,
+      "end": 312.64,
+      "text": " So this describes the page content."
+    },
+    {
+      "start": 312.64,
+      "end": 315.36,
+      "text": " Like I am getting to know what is HTML execution."
+    },
+    {
+      "start": 315.36,
+      "end": 317.36,
+      "text": " HTML execution means how HTML is being executed."
+    },
+    {
+      "start": 317.36,
+      "end": 319.36,
+      "text": " I am being told about this page."
+    },
+    {
+      "start": 319.36,
+      "end": 322.0,
+      "text": " So changing the title of the page is a very good SEO practice."
+    },
+    {
+      "start": 322.0,
+      "end": 324.0,
+      "text": " So we will make a website from any framework."
+    },
+    {
+      "start": 324.0,
+      "end": 326.0,
+      "text": " We will keep changing the title of the page."
+    },
+    {
+      "start": 326.0,
+      "end": 328.0,
+      "text": " Now here is the head section."
+    },
+    {
+      "start": 328.0,
+      "end": 330.0,
+      "text": " The metadata of the page is inside the head section."
+    },
+    {
+      "start": 330.0,
+      "end": 332.0,
+      "text": " Like the title is done."
+    },
+    {
+      "start": 332.0,
+      "end": 334.0,
+      "text": " And which script do you want to link with."
+    },
+    {
+      "start": 334.0,
+      "end": 336.0,
+      "text": " That is done."
+    },
+    {
+      "start": 336.0,
+      "end": 338.0,
+      "text": " Along with that, there are other meta tags."
+    },
+    {
+      "start": 338.0,
+      "end": 340.0,
+      "text": " I will tell you about them later."
+    },
+    {
+      "start": 340.0,
+      "end": 342.0,
+      "text": " Meta tags basically mean that."
+    },
+    {
+      "start": 342.0,
+      "end": 344.0,
+      "text": " How is the HTML document?"
+    },
+    {
+      "start": 344.0,
+      "end": 346.0,
+      "text": " Keywords are put, description is put."
+    },
+    {
+      "start": 346.0,
+      "end": 350.0,
+      "text": " Meta description is a very important keyword for SEO."
+    },
+    {
+      "start": 350.0,
+      "end": 352.0,
+      "text": " You can see the page here."
+    },
+    {
+      "start": 352.0,
+      "end": 354.0,
+      "text": " If you go to my website, you will see."
+    },
+    {
+      "start": 354.0,
+      "end": 356.0,
+      "text": " In view page source."
+    },
+    {
+      "start": 356.0,
+      "end": 358.0,
+      "text": " Meta description tag is there."
+    },
+    {
+      "start": 358.0,
+      "end": 360.0,
+      "text": " This is compressed HTML."
+    },
+    {
+      "start": 360.0,
+      "end": 362.0,
+      "text": " So don't get confused with this."
+    },
+    {
+      "start": 362.0,
+      "end": 364.0,
+      "text": " But here you can see the meta description tag."
+    },
+    {
+      "start": 364.0,
+      "end": 366.0,
+      "text": " Which describes this page."
+    },
+    {
+      "start": 366.0,
+      "end": 368.0,
+      "text": " If we talk about Google, then the meta description is shown here."
+    },
+    {
+      "start": 368.0,
+      "end": 370.0,
+      "text": " Now I want to show you people."
+    },
+    {
+      "start": 370.0,
+      "end": 372.0,
+      "text": " Dog type, HTML, what happens inside the head."
+    },
+    {
+      "start": 372.0,
+      "end": 374.0,
+      "text": " Key page meta tags, title tags, script tags."
+    },
+    {
+      "start": 374.0,
+      "end": 376.0,
+      "text": " There are also link tags."
+    },
+    {
+      "start": 376.0,
+      "end": 378.0,
+      "text": " So now the script tag."
+    },
+    {
+      "start": 378.0,
+      "end": 380.0,
+      "text": " You can put the script tag just before the body."
+    },
+    {
+      "start": 380.0,
+      "end": 382.0,
+      "text": " You can also put it above."
+    },
+    {
+      "start": 382.0,
+      "end": 384.0,
+      "text": " And what is the difference in this."
+    },
+    {
+      "start": 384.0,
+      "end": 386.0,
+      "text": " We will talk about it in the course."
+    },
+    {
+      "start": 386.0,
+      "end": 388.0,
+      "text": " But here you can see that I have used the link."
+    },
+    {
+      "start": 388.0,
+      "end": 390.0,
+      "text": " I added CSS again."
+    },
+    {
+      "start": 390.0,
+      "end": 392.0,
+      "text": " Then after this, the body is the main content of the website."
+    },
+    {
+      "start": 392.0,
+      "end": 394.0,
+      "text": " Which you can see on this page."
+    },
+    {
+      "start": 394.0,
+      "end": 396.0,
+      "text": " So what you will see on this page."
+    },
+    {
+      "start": 396.0,
+      "end": 398.0,
+      "text": " That will be the body."
+    },
+    {
+      "start": 398.0,
+      "end": 400.0,
+      "text": " Whatever you put inside the body, you will see here."
+    },
+    {
+      "start": 400.0,
+      "end": 402.0,
+      "text": " And whatever script you put, it will be executed."
+    },
+    {
+      "start": 402.0,
+      "end": 404.0,
+      "text": " Now by putting a script here."
+    },
+    {
+      "start": 404.0,
+      "end": 406.0,
+      "text": " And by putting a script in the head."
+    },
+    {
+      "start": 406.0,
+      "end": 408.0,
+      "text": " What will happen, I will tell you in the course."
+    },
+    {
+      "start": 408.0,
+      "end": 410.0,
+      "text": " But this is a basic structure of the HTML website."
+    },
+    {
+      "start": 410.0,
+      "end": 412.0,
+      "text": " Lang is equal to en is an attribute."
+    },
+    {
+      "start": 412.0,
+      "end": 414.0,
+      "text": " With any tag inside."
+    },
+    {
+      "start": 414.0,
+      "end": 416.0,
+      "text": " Lang is equal to en."
+    },
+    {
+      "start": 416.0,
+      "end": 418.0,
+      "text": " So lang is an attribute whose value is en."
+    },
+    {
+      "start": 418.0,
+      "end": 420.0,
+      "text": " So these key value pairs are used."
+    },
+    {
+      "start": 420.0,
+      "end": 422.0,
+      "text": " Which tell about this tag."
+    },
+    {
+      "start": 422.0,
+      "end": 424.0,
+      "text": " Like in the meta tag, name is equal to description is used."
+    },
+    {
+      "start": 424.0,
+      "end": 426.0,
+      "text": " So the name is equal to description."
+    },
+    {
+      "start": 426.0,
+      "end": 428.0,
+      "text": " That is an attribute."
+    },
+    {
+      "start": 428.0,
+      "end": 430.0,
+      "text": " And if you hover in VS code, then it will tell you a lot about it."
+    },
+    {
+      "start": 430.0,
+      "end": 432.0,
+      "text": " See I hovered on the name."
+    },
+    {
+      "start": 432.0,
+      "end": 434.0,
+      "text": " So it is telling about this whole attribute."
+    },
+    {
+      "start": 434.0,
+      "end": 436.0,
+      "text": " Why, how, how it is used."
+    },
+    {
+      "start": 436.0,
+      "end": 438.0,
+      "text": " Now most of the content inside the body."
+    },
+    {
+      "start": 438.0,
+      "end": 440.0,
+      "text": " Mostly the HTML raw."
+    },
+    {
+      "start": 440.0,
+      "end": 442.0,
+      "text": " You will copy it."
+    },
+    {
+      "start": 442.0,
+      "end": 444.0,
+      "text": " Mostly from websites like codewithari.com."
+    },
+    {
+      "start": 444.0,
+      "end": 446.0,
+      "text": " You will come here and copy the source code."
+    },
+    {
+      "start": 446.0,
+      "end": 448.0,
+      "text": " Like if I talk about forms."
+    },
+    {
+      "start": 448.0,
+      "end": 450.0,
+      "text": " So you will come to this page of HTML forms."
+    },
+    {
+      "start": 450.0,
+      "end": 452.0,
+      "text": " You will copy it from here."
+    },
+    {
+      "start": 452.0,
+      "end": 454.0,
+      "text": " And you will start making your form and modify it."
+    },
+    {
+      "start": 454.0,
+      "end": 456.0,
+      "text": " So copying and pasting is very important."
+    },
+    {
+      "start": 456.0,
+      "end": 458.0,
+      "text": " According to me, as a senior developer, you should know."
+    },
+    {
+      "start": 458.0,
+      "end": 460.0,
+      "text": " Where to copy and paste."
+    },
+    {
+      "start": 460.0,
+      "end": 462.0,
+      "text": " And when to do it."
+    },
+    {
+      "start": 462.0,
+      "end": 464.0,
+      "text": " I am not saying sarcastically."
+    },
+    {
+      "start": 464.0,
+      "end": 466.0,
+      "text": " This thing will always be the same."
+    },
+    {
+      "start": 466.0,
+      "end": 468.0,
+      "text": " Now you type it or copy and paste it."
+    },
+    {
+      "start": 468.0,
+      "end": 470.0,
+      "text": " Obviously you will prefer to copy and paste it."
+    },
+    {
+      "start": 470.0,
+      "end": 472.0,
+      "text": " Because this change is not going to happen."
+    },
+    {
+      "start": 472.0,
+      "end": 474.0,
+      "text": " The form will remain the same."
+    },
+    {
+      "start": 474.0,
+      "end": 476.0,
+      "text": " And if you copy and paste, then your time will be saved."
+    },
+    {
+      "start": 476.0,
+      "end": 478.0,
+      "text": " Then innovation you have to put your mind there."
+    },
+    {
+      "start": 478.0,
+      "end": 480.0,
+      "text": " Which cannot be copied and pasted."
+    },
+    {
+      "start": 480.0,
+      "end": 482.0,
+      "text": " So you understand it as a sigma rule."
+    },
+    {
+      "start": 482.0,
+      "end": 484.0,
+      "text": " That you will copy and paste."
+    },
+    {
+      "start": 484.0,
+      "end": 486.0,
+      "text": " Which has to be copied and pasted."
+    },
+    {
+      "start": 486.0,
+      "end": 488.0,
+      "text": " And where you have to put your mind, it cannot be copied and pasted."
+    },
+    {
+      "start": 488.0,
+      "end": 490.0,
+      "text": " So you will save time and put your mind there."
+    },
+    {
+      "start": 492.0,
+      "end": 494.0,
+      "text": " So the most important part of being a senior software developer."
+    },
+    {
+      "start": 494.0,
+      "end": 496.0,
+      "text": " Is to where to copy and paste from."
+    },
+    {
+      "start": 496.0,
+      "end": 498.0,
+      "text": " Which stack overflow question to copy and paste from."
+    },
+    {
+      "start": 498.0,
+      "end": 500.0,
+      "text": " And how to paste it from."
+    },
+    {
+      "start": 500.0,
+      "end": 502.0,
+      "text": " Where copyright code is there."
+    },
+    {
+      "start": 502.0,
+      "end": 504.0,
+      "text": " 2024, 2025, 2026 whatever you understand."
+    },
+    {
+      "start": 504.0,
+      "end": 506.0,
+      "text": " I have said my copyright statement."
+    },
+    {
+      "start": 506.0,
+      "end": 508.0,
+      "text": " But this statement is very strong."
+    },
+    {
+      "start": 508.0,
+      "end": 510.0,
+      "text": " Now I will tell you about a technique."
+    },
+    {
+      "start": 510.0,
+      "end": 512.0,
+      "text": " With which you can develop this website."
+    },
+    {
+      "start": 512.0,
+      "end": 514.0,
+      "text": " Whatever we will develop here."
+    },
+    {
+      "start": 514.0,
+      "end": 516.0,
+      "text": " You will be able to see it in this mobile."
+    },
+    {
+      "start": 516.0,
+      "end": 518.0,
+      "text": " Now listen to the steps carefully."
+    },
+    {
+      "start": 518.0,
+      "end": 520.0,
+      "text": " Right click, open terminal."
+    },
+    {
+      "start": 520.0,
+      "end": 522.0,
+      "text": " And write ipconfig."
+    },
+    {
+      "start": 522.0,
+      "end": 524.0,
+      "text": " If you are in the old version, then you can open command prompt or powershell."
+    },
+    {
+      "start": 524.0,
+      "end": 526.0,
+      "text": " After writing ipconfig, as soon as you enter."
+    },
+    {
+      "start": 526.0,
+      "end": 528.0,
+      "text": " You will see here."
+    },
+    {
+      "start": 528.0,
+      "end": 530.0,
+      "text": " You will get to see ipv4 address."
+    },
+    {
+      "start": 530.0,
+      "end": 532.0,
+      "text": " 192.168.1.199"
+    },
+    {
+      "start": 532.0,
+      "end": 534.0,
+      "text": " Now the ip address we have got here."
+    },
+    {
+      "start": 534.0,
+      "end": 536.0,
+      "text": " I will copy it."
+    },
+    {
+      "start": 536.0,
+      "end": 538.0,
+      "text": " I will copy this ipv4 address."
+    },
+    {
+      "start": 538.0,
+      "end": 540.0,
+      "text": " And I will write in my settings."
+    },
+    {
+      "start": 540.0,
+      "end": 542.0,
+      "text": " Live preview."
+    },
+    {
+      "start": 542.0,
+      "end": 544.0,
+      "text": " This local IP host address to host your files on."
+    },
+    {
+      "start": 544.0,
+      "end": 546.0,
+      "text": " This is written."
+    },
+    {
+      "start": 546.0,
+      "end": 548.0,
+      "text": " I will write my ip address in its place."
+    },
+    {
+      "start": 548.0,
+      "end": 550.0,
+      "text": " And I will restart my vscode."
+    },
+    {
+      "start": 550.0,
+      "end": 552.0,
+      "text": " You have to ensure one more thing."
+    },
+    {
+      "start": 552.0,
+      "end": 554.0,
+      "text": " Go to your wifi settings."
+    },
+    {
+      "start": 554.0,
+      "end": 556.0,
+      "text": " And make your network private."
+    },
+    {
+      "start": 556.0,
+      "end": 558.0,
+      "text": " It should not be a public network."
+    },
+    {
+      "start": 558.0,
+      "end": 560.0,
+      "text": " It should be a private network."
+    },
+    {
+      "start": 560.0,
+      "end": 562.0,
+      "text": " Network and internet, wifi."
+    },
+    {
+      "start": 562.0,
+      "end": 564.0,
+      "text": " Make your network private."
+    },
+    {
+      "start": 564.0,
+      "end": 566.0,
+      "text": " Now you will right click and show preview."
+    },
+    {
+      "start": 566.0,
+      "end": 568.0,
+      "text": " You will see here."
+    },
+    {
+      "start": 568.0,
+      "end": 570.0,
+      "text": " You will get to see your ip address."
+    },
+    {
+      "start": 570.0,
+      "end": 572.0,
+      "text": " I can use this on my phone."
+    },
+    {
+      "start": 572.0,
+      "end": 574.0,
+      "text": " I will put this ip address here."
+    },
+    {
+      "start": 574.0,
+      "end": 576.0,
+      "text": " I put 192.168.1.199"
+    },
+    {
+      "start": 576.0,
+      "end": 578.0,
+      "text": " 192.168.1.199"
+    },
+    {
+      "start": 578.0,
+      "end": 580.0,
+      "text": " colon 5000"
+    },
+    {
+      "start": 580.0,
+      "end": 582.0,
+      "text": " You can put 3000 also."
+    },
+    {
+      "start": 582.0,
+      "end": 584.0,
+      "text": " And you can see here."
+    },
+    {
+      "start": 584.0,
+      "end": 586.0,
+      "text": " My website is previewed on my mobile."
+    },
+    {
+      "start": 586.0,
+      "end": 588.0,
+      "text": " This trick is very useful."
+    },
+    {
+      "start": 588.0,
+      "end": 590.0,
+      "text": " When we want to preview on our mobile."
+    },
+    {
+      "start": 590.0,
+      "end": 592.0,
+      "text": " Because nowadays most of the websites"
+    },
+    {
+      "start": 592.0,
+      "end": 594.0,
+      "text": " are seen on the phone."
+    },
+    {
+      "start": 594.0,
+      "end": 596.0,
+      "text": " So we want our phone users."
+    },
+    {
+      "start": 596.0,
+      "end": 598.0,
+      "text": " They can enjoy our website."
+    },
+    {
+      "start": 598.0,
+      "end": 600.0,
+      "text": " And we are developing in the computer."
+    },
+    {
+      "start": 600.0,
+      "end": 602.0,
+      "text": " So that testing will be done."
+    },
+    {
+      "start": 602.0,
+      "end": 604.0,
+      "text": " Now if you have not put your review in the first video."
+    },
+    {
+      "start": 604.0,
+      "end": 606.0,
+      "text": " So I will request you."
+    },
+    {
+      "start": 606.0,
+      "end": 608.0,
+      "text": " To review your course in the first video."
+    },
+    {
+      "start": 608.0,
+      "end": 610.0,
+      "text": " I told you in the last video."
+    },
+    {
+      "start": 610.0,
+      "end": 612.0,
+      "text": " Please review this."
+    },
+    {
+      "start": 612.0,
+      "end": 614.0,
+      "text": " Put an initial review."
+    },
+    {
+      "start": 614.0,
+      "end": 616.0,
+      "text": " Write initial review."
+    },
+    {
+      "start": 616.0,
+      "end": 618.0,
+      "text": " As soon as you write initial review."
+    },
+    {
+      "start": 618.0,
+      "end": 620.0,
+      "text": " People will know what is the initial review of this course."
+    },
+    {
+      "start": 620.0,
+      "end": 622.0,
+      "text": " You give me 5 stars."
+    },
+    {
+      "start": 622.0,
+      "end": 624.0,
+      "text": " And also access it from the playlist description."
+    },
+    {
+      "start": 624.0,
+      "end": 626.0,
+      "text": " Click here and bookmark it."
+    },
+    {
+      "start": 626.0,
+      "end": 628.0,
+      "text": " Or click on the star."
+    },
+    {
+      "start": 628.0,
+      "end": 630.0,
+      "text": " And it will start showing in your bookmarks."
+    },
+    {
+      "start": 630.0,
+      "end": 632.0,
+      "text": " I have bookmarked it here."
+    },
+    {
+      "start": 632.0,
+      "end": 634.0,
+      "text": " Click here and save it."
+    },
+    {
+      "start": 634.0,
+      "end": 636.0,
+      "text": " Very few people have accessed the playlist."
+    },
+    {
+      "start": 636.0,
+      "end": 638.0,
+      "text": " So I want everyone to access this playlist."
+    },
+    {
+      "start": 638.0,
+      "end": 640.0,
+      "text": " Bookmark and save this playlist."
+    },
+    {
+      "start": 640.0,
+      "end": 642.0,
+      "text": " So access the playlist."
+    },
+    {
+      "start": 642.0,
+      "end": 644.0,
+      "text": " Like the video."
+    },
+    {
+      "start": 644.0,
+      "end": 646.0,
+      "text": " Give your village and uncle's land to me."
+    },
+    {
+      "start": 646.0,
+      "end": 648.0,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "start": 648.0,
+      "end": 650.0,
+      "text": " And I will see you next time."
+    },
+    {
+      "start": 650.0,
+      "end": 672.0,
+      "text": " Music."
+    }
+  ],
+  "full_text": "What's up guys, you are back to the Sigma web development course. I'm really very happy that you guys have given so much love to this course. Like this course with high energy. Because for a Sigma free course, you need to like the Sigma chats. In today's video, I'll explain you the basic structure of a website. Along with that, I'll tell you a mobile trick which will help you know how to preview your website on your phone. I have a request from you guys. You guys write in the comment section that do you know HTML or not. That will help me structure this course better. In this video, I'll tell you the impact of chat GPT. Because there are a lot of talks going on about chat GPT these days. In the coming videos, I'm going to give you guys quizzes. So understand this video very carefully and learn all the concepts. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. And now we will talk about how to create a lay of a website based on opening text, closing text, and structure. So here I will make a folder named video3. New folder, video3. And in video3, I will open the code by right-clicking and selecting open with. And here you can see that my theme is blue. And a lot of people said that blue theme is not good. See, the theme is your own choice. If you want to change the color theme, then you can change your color theme. I want to use the dark one of GitHub, so I can use the dark one of GitHub. It's your choice. To make a new file, I will put index.html here. We had already talked about writing the title of the page here. And write content here. And then I can use the link tag here and link style.css using Emmet. I am doing it so fast because we have already talked about it in the last video. And if I write script.js here, and if I write let us say alert hello here, then I will not tell you again and again that if I put a script tag here just before the body, and then I put script colon src here and made it script.js, and then I clicked here and made it open with browser, then this hello will come and if I make the background of the body red, then it will be red. I will not tell you all this, because I have already told you this. Now I will tell you what does this structure mean? Why did I write so big? A beginner has a doubt that we can't directly write this title and this content. What is the need to write so much? So I will tell you what is the need to write so much. I will reload it. See, the content that we had here came and it became red here. Now here you saw that I needed to reload the page. Many of you must have asked why did I need to reload when it already reloads live. So see I changed the CSS file. When I change the CSS file, at times we need to reload. If you are making changes in the HTML file, then you will not need to reload the changes of the HTML file. Now here what I will do is I will come back and explain to you. This is a basic structure of any HTML website. First we write doc-type HTML, then HTML tag. Now look here is the opening tag of this HTML tag, this is the closing tag. The opening tag of this body, this is the closing tag. This is the opening tag of the head and this is the closing tag. Anymasala inside this is the content of the head. Anymasala inside the HTML is the HTML content. Accordingly, anything inside the title is the title content. Now you will ask what is the content of the meta? So meta is a self-closing tag. There are two types of tags in HTML. One is the self-closing tag and one is the pair tag. In pair tag, there is an opening tag and closing tag. So this is the basic structure of HTML website. Now here you can see that the background has turned red. What is the reason for this? This is because of CSS. If I remove CSS from here and tell CSS to move away from here quickly, What will I say to CSS? Move away quickly. And as soon as I tell CSS to move away quickly, It will have to move away from here. I will reload the page. So you can see that it has moved away. Similarly, I can also say from JavaScript, Move away quickly. Now if I say from here, the alert will also stop. So you can see that if I reload, the alert has also stopped. So the CSS and JavaScript I added to the HTML content, This is additionally CSS and JavaScript functionalities We used to link with this HTML page. Now I have already told you about the title tag. This page is used to set the title. Now the only purpose of this is that you see the title above. The search engines also use this. If you write here, Code with Harry HTML, So I have put all the titles of Code with Harry, HTML introduction, HTML working on the page. You see here above, HTML introduction is the title of the page. So these titles of the page are used by search engines and are parsed. Now if I change the page here, So here the title of HTML is working. Now I will change the page again, You see here the title of HTML installation has been done. So the titles keep changing. As I keep changing, it will keep changing. As you can see. So the title of HTML pages does not mean that you see this above. This is also very useful in SEO. And it tells what is the content inside the page. So this describes the page content. Like I am getting to know what is HTML execution. HTML execution means how HTML is being executed. I am being told about this page. So changing the title of the page is a very good SEO practice. So we will make a website from any framework. We will keep changing the title of the page. Now here is the head section. The metadata of the page is inside the head section. Like the title is done. And which script do you want to link with. That is done. Along with that, there are other meta tags. I will tell you about them later. Meta tags basically mean that. How is the HTML document? Keywords are put, description is put. Meta description is a very important keyword for SEO. You can see the page here. If you go to my website, you will see. In view page source. Meta description tag is there. This is compressed HTML. So don't get confused with this. But here you can see the meta description tag. Which describes this page. If we talk about Google, then the meta description is shown here. Now I want to show you people. Dog type, HTML, what happens inside the head. Key page meta tags, title tags, script tags. There are also link tags. So now the script tag. You can put the script tag just before the body. You can also put it above. And what is the difference in this. We will talk about it in the course. But here you can see that I have used the link. I added CSS again. Then after this, the body is the main content of the website. Which you can see on this page. So what you will see on this page. That will be the body. Whatever you put inside the body, you will see here. And whatever script you put, it will be executed. Now by putting a script here. And by putting a script in the head. What will happen, I will tell you in the course. But this is a basic structure of the HTML website. Lang is equal to en is an attribute. With any tag inside. Lang is equal to en. So lang is an attribute whose value is en. So these key value pairs are used. Which tell about this tag. Like in the meta tag, name is equal to description is used. So the name is equal to description. That is an attribute. And if you hover in VS code, then it will tell you a lot about it. See I hovered on the name. So it is telling about this whole attribute. Why, how, how it is used. Now most of the content inside the body. Mostly the HTML raw. You will copy it. Mostly from websites like codewithari.com. You will come here and copy the source code. Like if I talk about forms. So you will come to this page of HTML forms. You will copy it from here. And you will start making your form and modify it. So copying and pasting is very important. According to me, as a senior developer, you should know. Where to copy and paste. And when to do it. I am not saying sarcastically. This thing will always be the same. Now you type it or copy and paste it. Obviously you will prefer to copy and paste it. Because this change is not going to happen. The form will remain the same. And if you copy and paste, then your time will be saved. Then innovation you have to put your mind there. Which cannot be copied and pasted. So you understand it as a sigma rule. That you will copy and paste. Which has to be copied and pasted. And where you have to put your mind, it cannot be copied and pasted. So you will save time and put your mind there. So the most important part of being a senior software developer. Is to where to copy and paste from. Which stack overflow question to copy and paste from. And how to paste it from. Where copyright code is there. 2024, 2025, 2026 whatever you understand. I have said my copyright statement. But this statement is very strong. Now I will tell you about a technique. With which you can develop this website. Whatever we will develop here. You will be able to see it in this mobile. Now listen to the steps carefully. Right click, open terminal. And write ipconfig. If you are in the old version, then you can open command prompt or powershell. After writing ipconfig, as soon as you enter. You will see here. You will get to see ipv4 address. 192.168.1.199 Now the ip address we have got here. I will copy it. I will copy this ipv4 address. And I will write in my settings. Live preview. This local IP host address to host your files on. This is written. I will write my ip address in its place. And I will restart my vscode. You have to ensure one more thing. Go to your wifi settings. And make your network private. It should not be a public network. It should be a private network. Network and internet, wifi. Make your network private. Now you will right click and show preview. You will see here. You will get to see your ip address. I can use this on my phone. I will put this ip address here. I put 192.168.1.199 192.168.1.199 colon 5000 You can put 3000 also. And you can see here. My website is previewed on my mobile. This trick is very useful. When we want to preview on our mobile. Because nowadays most of the websites are seen on the phone. So we want our phone users. They can enjoy our website. And we are developing in the computer. So that testing will be done. Now if you have not put your review in the first video. So I will request you. To review your course in the first video. I told you in the last video. Please review this. Put an initial review. Write initial review. As soon as you write initial review. People will know what is the initial review of this course. You give me 5 stars. And also access it from the playlist description. Click here and bookmark it. Or click on the star. And it will start showing in your bookmarks. I have bookmarked it here. Click here and save it. Very few people have accessed the playlist. So I want everyone to access this playlist. Bookmark and save this playlist. So access the playlist. Like the video. Give your village and uncle's land to me. Thank you so much guys for watching this video. And I will see you next time. Music."
+}

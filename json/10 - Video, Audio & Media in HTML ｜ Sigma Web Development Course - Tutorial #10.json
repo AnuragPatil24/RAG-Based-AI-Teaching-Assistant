@@ -1,0 +1,3325 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 5.6000000000000005,
+      "text": " In today's video, we will learn how audio, video and media elements are used in HTML."
+    },
+    {
+      "start": 5.6000000000000005,
+      "end": 10.6,
+      "text": " We saw in our very first video that we can embed videos in HTML."
+    },
+    {
+      "start": 10.6,
+      "end": 13.4,
+      "text": " Today I will tell you how the video is auto-played,"
+    },
+    {
+      "start": 13.4,
+      "end": 15.4,
+      "text": " how to keep a muted video,"
+    },
+    {
+      "start": 15.4,
+      "end": 19.900000000000002,
+      "text": " and how you can enable and disable the video controls."
+    },
+    {
+      "start": 19.900000000000002,
+      "end": 22.6,
+      "text": " Along with that, we will also see very closely about audio,"
+    },
+    {
+      "start": 22.6,
+      "end": 25.6,
+      "text": " how media can be shown in an overall page."
+    },
+    {
+      "start": 25.6,
+      "end": 28.6,
+      "text": " So do like this video and stay in this video"
+    },
+    {
+      "start": 28.6,
+      "end": 32.6,
+      "text": " because the examples I have used for video tags are very amazing."
+    },
+    {
+      "start": 32.6,
+      "end": 34.0,
+      "text": " Let's go to the video screen."
+    },
+    {
+      "start": 34.0,
+      "end": 35.2,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 35.2,
+      "end": 44.2,
+      "text": " Intro"
+    },
+    {
+      "start": 44.2,
+      "end": 47.2,
+      "text": " Friends, this time I have made a folder named video10"
+    },
+    {
+      "start": 47.2,
+      "end": 51.6,
+      "text": " and I will not waste your time by opening Open With Code by right-clicking and shifting."
+    },
+    {
+      "start": 51.6,
+      "end": 53.8,
+      "text": " In fact, I will make it in index.html."
+    },
+    {
+      "start": 53.8,
+      "end": 56.8,
+      "text": " And the topic of today's video is video."
+    },
+    {
+      "start": 57.0,
+      "end": 62.599999999999994,
+      "text": " How to play a video, how to put a video in an HTML file,"
+    },
+    {
+      "start": 62.599999999999994,
+      "end": 66.0,
+      "text": " how to put audio, how to put media."
+    },
+    {
+      "start": 66.0,
+      "end": 68.6,
+      "text": " So adding a video is very straightforward."
+    },
+    {
+      "start": 68.6,
+      "end": 72.0,
+      "text": " I will copy it here, which is our video tag."
+    },
+    {
+      "start": 72.0,
+      "end": 75.6,
+      "text": " It has an src attribute and it has some other attributes"
+    },
+    {
+      "start": 75.6,
+      "end": 77.2,
+      "text": " which I will discuss with you."
+    },
+    {
+      "start": 77.2,
+      "end": 79.2,
+      "text": " But first of all, I want to tell you here"
+    },
+    {
+      "start": 79.2,
+      "end": 81.8,
+      "text": " that video src is equal to, you will write here like this."
+    },
+    {
+      "start": 81.8,
+      "end": 84.6,
+      "text": " So if you have video.mp4, it will play."
+    },
+    {
+      "start": 84.6,
+      "end": 86.0,
+      "text": " I have video.mp4."
+    },
+    {
+      "start": 86.0,
+      "end": 88.6,
+      "text": " So let's see here, I have put it here with control."
+    },
+    {
+      "start": 88.6,
+      "end": 90.8,
+      "text": " And I will click here and preview it."
+    },
+    {
+      "start": 90.8,
+      "end": 93.4,
+      "text": " And you can see here that this video has come."
+    },
+    {
+      "start": 93.4,
+      "end": 95.8,
+      "text": " Now it is a very big video."
+    },
+    {
+      "start": 95.8,
+      "end": 98.2,
+      "text": " So what can I do? I can give its width."
+    },
+    {
+      "start": 98.2,
+      "end": 101.8,
+      "text": " So I can say here width is equal to 555 pixels."
+    },
+    {
+      "start": 101.8,
+      "end": 104.2,
+      "text": " And as soon as I do 555 pixels,"
+    },
+    {
+      "start": 104.2,
+      "end": 106.8,
+      "text": " in fact, I don't need to write px, I will just do 555."
+    },
+    {
+      "start": 106.8,
+      "end": 109.2,
+      "text": " Like we don't need to write px in the image."
+    },
+    {
+      "start": 109.2,
+      "end": 111.6,
+      "text": " Here too we will not need to write px."
+    },
+    {
+      "start": 111.6,
+      "end": 114.4,
+      "text": " So as soon as I did width is equal to 555,"
+    },
+    {
+      "start": 114.4,
+      "end": 117.60000000000001,
+      "text": " in fact, I do one thing, I do height is equal to 555"
+    },
+    {
+      "start": 117.60000000000001,
+      "end": 119.0,
+      "text": " so that it gets smaller."
+    },
+    {
+      "start": 119.0,
+      "end": 121.60000000000001,
+      "text": " In fact, I make it smaller. I make it 255."
+    },
+    {
+      "start": 121.60000000000001,
+      "end": 123.60000000000001,
+      "text": " And you see it came here, okay."
+    },
+    {
+      "start": 123.60000000000001,
+      "end": 125.2,
+      "text": " Now I play it because I have control."
+    },
+    {
+      "start": 125.2,
+      "end": 126.4,
+      "text": " I can play it."
+    },
+    {
+      "start": 126.4,
+      "end": 128.20000000000002,
+      "text": " Look here, there is a better road than America."
+    },
+    {
+      "start": 128.20000000000002,
+      "end": 129.6,
+      "text": " What name did you tell?"
+    },
+    {
+      "start": 129.6,
+      "end": 130.4,
+      "text": " Gopindra Jogi."
+    },
+    {
+      "start": 130.4,
+      "end": 131.4,
+      "text": " Where did you go in the US?"
+    },
+    {
+      "start": 131.4,
+      "end": 132.6,
+      "text": " I have been to many places in the US."
+    },
+    {
+      "start": 132.6,
+      "end": 133.20000000000002,
+      "text": " Tell me the name."
+    },
+    {
+      "start": 133.20000000000002,
+      "end": 134.0,
+      "text": " Gopindra Jogi."
+    },
+    {
+      "start": 134.0,
+      "end": 135.20000000000002,
+      "text": " Hahaha."
+    },
+    {
+      "start": 135.20000000000002,
+      "end": 138.4,
+      "text": " So the thing is that you can play the video like this."
+    },
+    {
+      "start": 138.4,
+      "end": 140.4,
+      "text": " Now there are some attributes of the video tag here."
+    },
+    {
+      "start": 140.4,
+      "end": 142.20000000000002,
+      "text": " See, using the video tag is very simple."
+    },
+    {
+      "start": 142.20000000000002,
+      "end": 143.4,
+      "text": " You should have a video."
+    },
+    {
+      "start": 143.4,
+      "end": 145.0,
+      "text": " You have given the path of the video."
+    },
+    {
+      "start": 145.0,
+      "end": 146.20000000000002,
+      "text": " After that you have given the controls."
+    },
+    {
+      "start": 146.20000000000002,
+      "end": 147.8,
+      "text": " So these controls will come to you."
+    },
+    {
+      "start": 147.8,
+      "end": 149.0,
+      "text": " You can download it."
+    },
+    {
+      "start": 149.0,
+      "end": 150.0,
+      "text": " You can do full screen."
+    },
+    {
+      "start": 150.0,
+      "end": 151.20000000000002,
+      "text": " You can mute."
+    },
+    {
+      "start": 151.20000000000002,
+      "end": 152.8,
+      "text": " You can do picture in picture."
+    },
+    {
+      "start": 152.8,
+      "end": 155.0,
+      "text": " All this is automatically provided by your browser."
+    },
+    {
+      "start": 155.0,
+      "end": 156.4,
+      "text": " But let me tell you about some attributes."
+    },
+    {
+      "start": 156.4,
+      "end": 157.8,
+      "text": " The first attribute is SRC."
+    },
+    {
+      "start": 157.8,
+      "end": 160.4,
+      "text": " So you know that put the video here."
+    },
+    {
+      "start": 160.4,
+      "end": 162.0,
+      "text": " The name of the video file is SRC."
+    },
+    {
+      "start": 162.0,
+      "end": 165.0,
+      "text": " This video file can also come from the external URL."
+    },
+    {
+      "start": 165.0,
+      "end": 169.0,
+      "text": " You understand that if I have uploaded a video on Amazon S3 or somewhere else,"
+    },
+    {
+      "start": 169.0,
+      "end": 170.6,
+      "text": " then I can also put the URL there."
+    },
+    {
+      "start": 170.6,
+      "end": 173.0,
+      "text": " I mean, it is not necessary that the file is in your computer."
+    },
+    {
+      "start": 173.0,
+      "end": 174.4,
+      "text": " It can also be on your server."
+    },
+    {
+      "start": 174.4,
+      "end": 175.8,
+      "text": " It can also come from third party."
+    },
+    {
+      "start": 175.8,
+      "end": 177.4,
+      "text": " Now what does the controls do?"
+    },
+    {
+      "start": 177.4,
+      "end": 179.6,
+      "text": " Adds video controls like play, pause and volume."
+    },
+    {
+      "start": 179.6,
+      "end": 182.2,
+      "text": " Which we saw here in the Bhopendra Jogi video."
+    },
+    {
+      "start": 182.2,
+      "end": 185.2,
+      "text": " That you are getting the controls here."
+    },
+    {
+      "start": 185.2,
+      "end": 187.2,
+      "text": " Now what is this thing?"
+    },
+    {
+      "start": 187.2,
+      "end": 188.8,
+      "text": " The browser automatically checks"
+    },
+    {
+      "start": 188.8,
+      "end": 191.8,
+      "text": " what control ads will be in your video and what will not be."
+    },
+    {
+      "start": 191.8,
+      "end": 193.2,
+      "text": " Then see what will autoplay do?"
+    },
+    {
+      "start": 193.2,
+      "end": 195.2,
+      "text": " It will automatically play as soon as the page loads."
+    },
+    {
+      "start": 195.2,
+      "end": 195.8,
+      "text": " Okay."
+    },
+    {
+      "start": 195.8,
+      "end": 197.2,
+      "text": " So if I put autoplay here,"
+    },
+    {
+      "start": 197.2,
+      "end": 198.4,
+      "text": " I mean, I put autoplay here."
+    },
+    {
+      "start": 198.4,
+      "end": 199.0,
+      "text": " Okay."
+    },
+    {
+      "start": 199.8,
+      "end": 201.2,
+      "text": " What did you see in the market?"
+    },
+    {
+      "start": 201.2,
+      "end": 202.0,
+      "text": " How is it happening?"
+    },
+    {
+      "start": 202.0,
+      "end": 203.0,
+      "text": " How is it happening?"
+    },
+    {
+      "start": 203.0,
+      "end": 203.8,
+      "text": " It's good."
+    },
+    {
+      "start": 203.8,
+      "end": 205.8,
+      "text": " So you can see here that it has been autoplayed."
+    },
+    {
+      "start": 205.8,
+      "end": 206.4,
+      "text": " Okay."
+    },
+    {
+      "start": 206.4,
+      "end": 208.0,
+      "text": " So I will remove autoplay from here."
+    },
+    {
+      "start": 208.0,
+      "end": 210.8,
+      "text": " And the next attribute is loop."
+    },
+    {
+      "start": 210.8,
+      "end": 214.8,
+      "text": " That is, once our video is played,"
+    },
+    {
+      "start": 214.8,
+      "end": 216.0,
+      "text": " it will keep looping."
+    },
+    {
+      "start": 216.0,
+      "end": 217.0,
+      "text": " Like I show you."
+    },
+    {
+      "start": 217.0,
+      "end": 218.6,
+      "text": " What did you see in the market?"
+    },
+    {
+      "start": 218.6,
+      "end": 219.4,
+      "text": " Bhopendra Jogi."
+    },
+    {
+      "start": 219.4,
+      "end": 220.6,
+      "text": " What did you see in the market?"
+    },
+    {
+      "start": 220.6,
+      "end": 221.6,
+      "text": " So it started again."
+    },
+    {
+      "start": 221.6,
+      "end": 224.6,
+      "text": " Once I finished it, it started again."
+    },
+    {
+      "start": 224.6,
+      "end": 225.0,
+      "text": " Okay."
+    },
+    {
+      "start": 225.0,
+      "end": 227.4,
+      "text": " So this loop works like this."
+    },
+    {
+      "start": 227.4,
+      "end": 228.8,
+      "text": " The next attribute is muted."
+    },
+    {
+      "start": 228.8,
+      "end": 230.20000000000002,
+      "text": " Muted mutes the video."
+    },
+    {
+      "start": 230.20000000000002,
+      "end": 231.8,
+      "text": " So if I write here muted,"
+    },
+    {
+      "start": 231.8,
+      "end": 233.8,
+      "text": " sometimes we want the video to be muted."
+    },
+    {
+      "start": 233.8,
+      "end": 236.20000000000002,
+      "text": " In fact, when I add videos here,"
+    },
+    {
+      "start": 236.20000000000002,
+      "end": 237.20000000000002,
+      "text": " on codewithhari.com,"
+    },
+    {
+      "start": 237.20000000000002,
+      "end": 238.60000000000002,
+      "text": " and I demonstrate something,"
+    },
+    {
+      "start": 238.60000000000002,
+      "end": 240.20000000000002,
+      "text": " like downloading VS Code or something,"
+    },
+    {
+      "start": 240.20000000000002,
+      "end": 242.20000000000002,
+      "text": " then I use the muted attribute."
+    },
+    {
+      "start": 242.20000000000002,
+      "end": 244.20000000000002,
+      "text": " Because I don't want that when I record a video,"
+    },
+    {
+      "start": 244.20000000000002,
+      "end": 245.20000000000002,
+      "text": " if there is any background noise,"
+    },
+    {
+      "start": 245.20000000000002,
+      "end": 246.20000000000002,
+      "text": " you can hear it."
+    },
+    {
+      "start": 246.20000000000002,
+      "end": 248.20000000000002,
+      "text": " For example, I want to show you that this is the element."
+    },
+    {
+      "start": 248.20000000000002,
+      "end": 250.20000000000002,
+      "text": " So I will make a video by scrolling like this."
+    },
+    {
+      "start": 250.20000000000002,
+      "end": 251.20000000000002,
+      "text": " I will highlight it like this."
+    },
+    {
+      "start": 251.20000000000002,
+      "end": 252.60000000000002,
+      "text": " So I don't need audio in it."
+    },
+    {
+      "start": 252.60000000000002,
+      "end": 254.20000000000002,
+      "text": " So I mute it."
+    },
+    {
+      "start": 254.20000000000002,
+      "end": 257.2,
+      "text": " So you can use the muted attribute on your website."
+    },
+    {
+      "start": 257.2,
+      "end": 258.40000000000003,
+      "text": " Then poster."
+    },
+    {
+      "start": 258.4,
+      "end": 259.4,
+      "text": " So poster is very important."
+    },
+    {
+      "start": 259.4,
+      "end": 261.4,
+      "text": " So I have an image here."
+    },
+    {
+      "start": 261.4,
+      "end": 262.4,
+      "text": " Download.jpg."
+    },
+    {
+      "start": 262.4,
+      "end": 263.4,
+      "text": " Okay."
+    },
+    {
+      "start": 263.4,
+      "end": 264.4,
+      "text": " If I write here,"
+    },
+    {
+      "start": 264.4,
+      "end": 265.4,
+      "text": " poster is equal to,"
+    },
+    {
+      "start": 265.4,
+      "end": 268.4,
+      "text": " and I write download.jpg,"
+    },
+    {
+      "start": 268.4,
+      "end": 270.4,
+      "text": " so you see, it will look something like this."
+    },
+    {
+      "start": 270.4,
+      "end": 271.4,
+      "text": " Okay. This is how the poster looks."
+    },
+    {
+      "start": 271.4,
+      "end": 272.4,
+      "text": " Then I will play it."
+    },
+    {
+      "start": 272.4,
+      "end": 273.4,
+      "text": " So the video will play."
+    },
+    {
+      "start": 273.4,
+      "end": 274.4,
+      "text": " So in a way, thumbnail."
+    },
+    {
+      "start": 274.4,
+      "end": 275.4,
+      "text": " Okay."
+    },
+    {
+      "start": 275.4,
+      "end": 276.4,
+      "text": " You saw the thumbnail of the YouTube video, right?"
+    },
+    {
+      "start": 276.4,
+      "end": 277.4,
+      "text": " This is exactly the same."
+    },
+    {
+      "start": 277.4,
+      "end": 278.4,
+      "text": " This is the poster attribute."
+    },
+    {
+      "start": 278.4,
+      "end": 281.4,
+      "text": " So you can use all these attributes."
+    },
+    {
+      "start": 281.4,
+      "end": 282.4,
+      "text": " Width and height."
+    },
+    {
+      "start": 282.4,
+      "end": 284.4,
+      "text": " You know that it specifies the dimension of the video."
+    },
+    {
+      "start": 284.4,
+      "end": 286.4,
+      "text": " Like I have added both width and height here."
+    },
+    {
+      "start": 286.4,
+      "end": 287.4,
+      "text": " You saw."
+    },
+    {
+      "start": 287.4,
+      "end": 290.4,
+      "text": " So I hope you understood this thing."
+    },
+    {
+      "start": 290.4,
+      "end": 294.4,
+      "text": " Now, the thing I want to tell you after this is audio."
+    },
+    {
+      "start": 294.4,
+      "end": 296.4,
+      "text": " So this is for all the attributes of your video."
+    },
+    {
+      "start": 296.4,
+      "end": 297.4,
+      "text": " It is very straightforward."
+    },
+    {
+      "start": 297.4,
+      "end": 299.4,
+      "text": " I want you to make a good website."
+    },
+    {
+      "start": 299.4,
+      "end": 302.4,
+      "text": " Which I am going to give you at the end of this video."
+    },
+    {
+      "start": 302.4,
+      "end": 303.4,
+      "text": " In quick quiz."
+    },
+    {
+      "start": 303.4,
+      "end": 304.4,
+      "text": " So listen to the quick quiz."
+    },
+    {
+      "start": 304.4,
+      "end": 305.4,
+      "text": " In fact, I will put the heading here."
+    },
+    {
+      "start": 305.4,
+      "end": 306.4,
+      "text": " Quick quiz."
+    },
+    {
+      "start": 306.4,
+      "end": 307.4,
+      "text": " Okay."
+    },
+    {
+      "start": 307.4,
+      "end": 308.4,
+      "text": " So that I don't forget."
+    },
+    {
+      "start": 309.4,
+      "end": 310.4,
+      "text": " I will give you this now."
+    },
+    {
+      "start": 310.4,
+      "end": 312.4,
+      "text": " And this is going to be a very interesting quiz."
+    },
+    {
+      "start": 312.4,
+      "end": 313.4,
+      "text": " And everyone must solve it."
+    },
+    {
+      "start": 313.4,
+      "end": 315.4,
+      "text": " But before that,"
+    },
+    {
+      "start": 315.4,
+      "end": 317.4,
+      "text": " As soon as you write audio,"
+    },
+    {
+      "start": 317.4,
+      "end": 318.4,
+      "text": " SRC comes here."
+    },
+    {
+      "start": 318.4,
+      "end": 320.4,
+      "text": " And I have to put SRC in sachin.mp3."
+    },
+    {
+      "start": 320.4,
+      "end": 322.4,
+      "text": " So as soon as I put it in sachin.mp3,"
+    },
+    {
+      "start": 322.4,
+      "end": 323.4,
+      "text": " Now see here."
+    },
+    {
+      "start": 323.4,
+      "end": 324.4,
+      "text": " I will reload it."
+    },
+    {
+      "start": 324.4,
+      "end": 326.4,
+      "text": " And there is no audio here."
+    },
+    {
+      "start": 326.4,
+      "end": 327.4,
+      "text": " Which is strange."
+    },
+    {
+      "start": 327.4,
+      "end": 328.4,
+      "text": " Let's see what the problem is here."
+    },
+    {
+      "start": 328.4,
+      "end": 330.4,
+      "text": " I put src is equal to."
+    },
+    {
+      "start": 330.4,
+      "end": 332.4,
+      "text": " I have to write controls here too."
+    },
+    {
+      "start": 332.4,
+      "end": 334.4,
+      "text": " So if I don't write controls,"
+    },
+    {
+      "start": 334.4,
+      "end": 335.4,
+      "text": " I won't see the audio."
+    },
+    {
+      "start": 335.4,
+      "end": 336.4,
+      "text": " See, now the audio has come."
+    },
+    {
+      "start": 336.4,
+      "end": 337.4,
+      "text": " I can see the controls here."
+    },
+    {
+      "start": 337.4,
+      "end": 338.4,
+      "text": " I can also set its volume."
+    },
+    {
+      "start": 338.4,
+      "end": 339.4,
+      "text": " I play this audio."
+    },
+    {
+      "start": 339.4,
+      "end": 341.4,
+      "text": " What is Sachin in Sachin?"
+    },
+    {
+      "start": 341.4,
+      "end": 343.4,
+      "text": " Is Sachin a fool?"
+    },
+    {
+      "start": 343.4,
+      "end": 344.4,
+      "text": " Okay."
+    },
+    {
+      "start": 344.4,
+      "end": 345.4,
+      "text": " This is our audio."
+    },
+    {
+      "start": 345.4,
+      "end": 346.4,
+      "text": " If I mute it and run it,"
+    },
+    {
+      "start": 346.4,
+      "end": 347.4,
+      "text": " Then it won't work."
+    },
+    {
+      "start": 347.4,
+      "end": 348.4,
+      "text": " And I can also increase it."
+    },
+    {
+      "start": 348.4,
+      "end": 349.4,
+      "text": " Is Sachin a fool?"
+    },
+    {
+      "start": 349.4,
+      "end": 350.4,
+      "text": " Okay."
+    },
+    {
+      "start": 350.4,
+      "end": 351.4,
+      "text": " You have seen."
+    },
+    {
+      "start": 351.4,
+      "end": 352.4,
+      "text": " So this is audio named sachin.mp3."
+    },
+    {
+      "start": 352.4,
+      "end": 353.4,
+      "text": " Now what we will do is."
+    },
+    {
+      "start": 353.4,
+      "end": 355.4,
+      "text": " We will see some attributes of this audio."
+    },
+    {
+      "start": 355.4,
+      "end": 357.4,
+      "text": " SRC you know that."
+    },
+    {
+      "start": 357.4,
+      "end": 359.4,
+      "text": " Source of the video file."
+    },
+    {
+      "start": 359.4,
+      "end": 360.4,
+      "text": " Then after this,"
+    },
+    {
+      "start": 360.4,
+      "end": 361.4,
+      "text": " You know the controls."
+    },
+    {
+      "start": 361.4,
+      "end": 362.4,
+      "text": " Play, pause, volume."
+    },
+    {
+      "start": 362.4,
+      "end": 363.4,
+      "text": " Which we just saw."
+    },
+    {
+      "start": 363.4,
+      "end": 364.4,
+      "text": " What will autoplay do?"
+    },
+    {
+      "start": 364.4,
+      "end": 366.4,
+      "text": " It will play it automatically."
+    },
+    {
+      "start": 366.4,
+      "end": 367.4,
+      "text": " If I have here."
+    },
+    {
+      "start": 367.4,
+      "end": 368.4,
+      "text": " Autoplay."
+    },
+    {
+      "start": 368.4,
+      "end": 369.4,
+      "text": " What is Sachin in Sachin?"
+    },
+    {
+      "start": 369.4,
+      "end": 370.4,
+      "text": " It will play automatically."
+    },
+    {
+      "start": 370.4,
+      "end": 371.4,
+      "text": " Is Sachin a fool?"
+    },
+    {
+      "start": 371.4,
+      "end": 373.4,
+      "text": " So what does autoplay do?"
+    },
+    {
+      "start": 373.4,
+      "end": 374.4,
+      "text": " It will play automatically."
+    },
+    {
+      "start": 374.4,
+      "end": 375.4,
+      "text": " Our audio."
+    },
+    {
+      "start": 375.4,
+      "end": 376.4,
+      "text": " After this."
+    },
+    {
+      "start": 376.4,
+      "end": 377.4,
+      "text": " Next attribute is."
+    },
+    {
+      "start": 377.4,
+      "end": 378.4,
+      "text": " That is loop."
+    },
+    {
+      "start": 378.4,
+      "end": 379.4,
+      "text": " What will loop do?"
+    },
+    {
+      "start": 379.4,
+      "end": 380.4,
+      "text": " It will repeat."
+    },
+    {
+      "start": 380.4,
+      "end": 381.4,
+      "text": " If I want to loop it."
+    },
+    {
+      "start": 381.4,
+      "end": 382.4,
+      "text": " Then I autoplay."
+    },
+    {
+      "start": 382.4,
+      "end": 383.4,
+      "text": " And I loop."
+    },
+    {
+      "start": 383.4,
+      "end": 385.4,
+      "text": " What is Sachin in Sachin?"
+    },
+    {
+      "start": 385.4,
+      "end": 386.4,
+      "text": " Is Sachin a fool?"
+    },
+    {
+      "start": 386.4,
+      "end": 387.4,
+      "text": " Once."
+    },
+    {
+      "start": 387.4,
+      "end": 388.4,
+      "text": " What is Sachin in Sachin?"
+    },
+    {
+      "start": 388.4,
+      "end": 389.4,
+      "text": " Second time."
+    },
+    {
+      "start": 389.4,
+      "end": 390.4,
+      "text": " Is Sachin a fool?"
+    },
+    {
+      "start": 390.4,
+      "end": 391.4,
+      "text": " So you saw it was repeated."
+    },
+    {
+      "start": 391.4,
+      "end": 392.4,
+      "text": " Means once it was played."
+    },
+    {
+      "start": 392.4,
+      "end": 394.4,
+      "text": " Then after that it was played again."
+    },
+    {
+      "start": 394.4,
+      "end": 395.4,
+      "text": " Because I had looped the audio."
+    },
+    {
+      "start": 395.4,
+      "end": 396.4,
+      "text": " Okay."
+    },
+    {
+      "start": 396.4,
+      "end": 397.4,
+      "text": " So you have seen this thing."
+    },
+    {
+      "start": 397.4,
+      "end": 399.4,
+      "text": " I looped sachin.mp3."
+    },
+    {
+      "start": 399.4,
+      "end": 400.4,
+      "text": " Means it was played once."
+    },
+    {
+      "start": 400.4,
+      "end": 401.4,
+      "text": " Then it was played."
+    },
+    {
+      "start": 401.4,
+      "end": 402.4,
+      "text": " Then it was played."
+    },
+    {
+      "start": 402.4,
+      "end": 403.4,
+      "text": " What is Sachin?"
+    },
+    {
+      "start": 403.4,
+      "end": 404.4,
+      "text": " Sachin."
+    },
+    {
+      "start": 404.4,
+      "end": 405.4,
+      "text": " Okay."
+    },
+    {
+      "start": 405.4,
+      "end": 406.4,
+      "text": " It was repeated."
+    },
+    {
+      "start": 406.4,
+      "end": 407.4,
+      "text": " Because this mp3."
+    },
+    {
+      "start": 407.4,
+      "end": 408.4,
+      "text": " It will be played again and again."
+    },
+    {
+      "start": 408.4,
+      "end": 410.4,
+      "text": " So there are many use cases."
+    },
+    {
+      "start": 410.4,
+      "end": 411.4,
+      "text": " When you want."
+    },
+    {
+      "start": 411.4,
+      "end": 413.4,
+      "text": " This mp3 to be repeated."
+    },
+    {
+      "start": 413.4,
+      "end": 414.4,
+      "text": " Okay."
+    },
+    {
+      "start": 414.4,
+      "end": 415.4,
+      "text": " So if you want."
+    },
+    {
+      "start": 415.4,
+      "end": 416.4,
+      "text": " That your mp3 is repeated."
+    },
+    {
+      "start": 416.4,
+      "end": 417.4,
+      "text": " Then you can use it."
+    },
+    {
+      "start": 417.4,
+      "end": 418.4,
+      "text": " Now."
+    },
+    {
+      "start": 418.4,
+      "end": 419.4,
+      "text": " After this."
+    },
+    {
+      "start": 419.4,
+      "end": 420.4,
+      "text": " What will mutate do?"
+    },
+    {
+      "start": 420.4,
+      "end": 421.4,
+      "text": " It will mute the audio."
+    },
+    {
+      "start": 421.4,
+      "end": 423.4,
+      "text": " And definitely you don't want."
+    },
+    {
+      "start": 423.4,
+      "end": 425.4,
+      "text": " That by default your audio is mute."
+    },
+    {
+      "start": 425.4,
+      "end": 426.4,
+      "text": " In most of the cases."
+    },
+    {
+      "start": 426.4,
+      "end": 427.4,
+      "text": " But."
+    },
+    {
+      "start": 427.4,
+      "end": 428.4,
+      "text": " Sometimes we will want."
+    },
+    {
+      "start": 428.4,
+      "end": 429.4,
+      "text": " That."
+    },
+    {
+      "start": 429.4,
+      "end": 430.4,
+      "text": " The audio is muted."
+    },
+    {
+      "start": 430.4,
+      "end": 431.4,
+      "text": " And we can say here."
+    },
+    {
+      "start": 431.4,
+      "end": 432.4,
+      "text": " To the user."
+    },
+    {
+      "start": 432.4,
+      "end": 433.4,
+      "text": " That brother."
+    },
+    {
+      "start": 433.4,
+      "end": 434.4,
+      "text": " Who wants to listen."
+    },
+    {
+      "start": 434.4,
+      "end": 435.4,
+      "text": " Unmute it."
+    },
+    {
+      "start": 435.4,
+      "end": 436.4,
+      "text": " Sachin."
+    },
+    {
+      "start": 436.4,
+      "end": 437.4,
+      "text": " What is it?"
+    },
+    {
+      "start": 437.4,
+      "end": 438.4,
+      "text": " When do we do this?"
+    },
+    {
+      "start": 438.4,
+      "end": 439.4,
+      "text": " When there are multiple audios."
+    },
+    {
+      "start": 439.4,
+      "end": 440.4,
+      "text": " You want to show 5-6 audios at once."
+    },
+    {
+      "start": 440.4,
+      "end": 441.4,
+      "text": " You can mute them."
+    },
+    {
+      "start": 441.4,
+      "end": 442.4,
+      "text": " Whatever user you want."
+    },
+    {
+      "start": 442.4,
+      "end": 443.4,
+      "text": " Can play and see."
+    },
+    {
+      "start": 443.4,
+      "end": 444.4,
+      "text": " Okay."
+    },
+    {
+      "start": 444.4,
+      "end": 445.4,
+      "text": " So."
+    },
+    {
+      "start": 445.4,
+      "end": 446.4,
+      "text": " You have control in your hand."
+    },
+    {
+      "start": 446.4,
+      "end": 447.4,
+      "text": " If you want."
+    },
+    {
+      "start": 447.4,
+      "end": 448.4,
+      "text": " You can use this thing."
+    },
+    {
+      "start": 448.4,
+      "end": 449.4,
+      "text": " Okay."
+    },
+    {
+      "start": 449.4,
+      "end": 450.4,
+      "text": " All in all."
+    },
+    {
+      "start": 450.4,
+      "end": 451.4,
+      "text": " This is the thing."
+    },
+    {
+      "start": 451.4,
+      "end": 452.4,
+      "text": " So."
+    },
+    {
+      "start": 452.4,
+      "end": 453.4,
+      "text": " I hope you understood this thing."
+    },
+    {
+      "start": 453.4,
+      "end": 454.4,
+      "text": " You must have enjoyed."
+    },
+    {
+      "start": 454.4,
+      "end": 455.4,
+      "text": " Now preload."
+    },
+    {
+      "start": 455.4,
+      "end": 456.4,
+      "text": " The most confusing attribute."
+    },
+    {
+      "start": 456.4,
+      "end": 457.4,
+      "text": " And that's why I have."
+    },
+    {
+      "start": 457.4,
+      "end": 458.4,
+      "text": " Explained it on codewithaddy.com."
+    },
+    {
+      "start": 458.4,
+      "end": 459.4,
+      "text": " That the preload attribute."
+    },
+    {
+      "start": 459.4,
+      "end": 460.4,
+      "text": " It can have these values."
+    },
+    {
+      "start": 460.4,
+      "end": 461.4,
+      "text": " The first value can be none."
+    },
+    {
+      "start": 461.4,
+      "end": 462.4,
+      "text": " This is the default value."
+    },
+    {
+      "start": 462.4,
+      "end": 463.4,
+      "text": " It indicates that the browser."
+    },
+    {
+      "start": 463.4,
+      "end": 464.4,
+      "text": " Should not preload the audio at all."
+    },
+    {
+      "start": 464.4,
+      "end": 465.4,
+      "text": " Okay."
+    },
+    {
+      "start": 465.4,
+      "end": 466.4,
+      "text": " Preload means."
+    },
+    {
+      "start": 466.4,
+      "end": 467.4,
+      "text": " If you want."
+    },
+    {
+      "start": 467.4,
+      "end": 468.4,
+      "text": " The browser to fetch the data."
+    },
+    {
+      "start": 468.4,
+      "end": 469.4,
+      "text": " Then you will use the preload attribute."
+    },
+    {
+      "start": 469.4,
+      "end": 470.4,
+      "text": " Otherwise."
+    },
+    {
+      "start": 470.4,
+      "end": 471.4,
+      "text": " You will not use the preload attribute."
+    },
+    {
+      "start": 471.4,
+      "end": 472.4,
+      "text": " Okay."
+    },
+    {
+      "start": 472.4,
+      "end": 473.4,
+      "text": " Preload is equal to none."
+    },
+    {
+      "start": 473.4,
+      "end": 474.4,
+      "text": " It is the default value."
+    },
+    {
+      "start": 474.4,
+      "end": 475.4,
+      "text": " Preload is equal to metadata."
+    },
+    {
+      "start": 475.4,
+      "end": 476.4,
+      "text": " Means."
+    },
+    {
+      "start": 476.4,
+      "end": 477.4,
+      "text": " That the browser."
+    },
+    {
+      "start": 477.4,
+      "end": 478.4,
+      "text": " Only metadata."
+    },
+    {
+      "start": 478.4,
+      "end": 479.4,
+      "text": " That is."
+    },
+    {
+      "start": 479.4,
+      "end": 480.4,
+      "text": " The information about that audio file."
+    },
+    {
+      "start": 480.4,
+      "end": 481.4,
+      "text": " It will preload it."
+    },
+    {
+      "start": 481.4,
+      "end": 482.4,
+      "text": " That is."
+    },
+    {
+      "start": 482.4,
+      "end": 483.4,
+      "text": " It will load it from the beginning."
+    },
+    {
+      "start": 483.4,
+      "end": 484.4,
+      "text": " And what will happen by doing auto."
+    },
+    {
+      "start": 484.4,
+      "end": 485.4,
+      "text": " That the browser."
+    },
+    {
+      "start": 485.4,
+      "end": 486.4,
+      "text": " Will preload the audio."
+    },
+    {
+      "start": 486.4,
+      "end": 487.4,
+      "text": " And it will fetch it."
+    },
+    {
+      "start": 487.4,
+      "end": 488.4,
+      "text": " Okay."
+    },
+    {
+      "start": 488.4,
+      "end": 489.4,
+      "text": " So."
+    },
+    {
+      "start": 489.4,
+      "end": 490.4,
+      "text": " The browser."
+    },
+    {
+      "start": 490.4,
+      "end": 491.4,
+      "text": " Will preload the entire audio."
+    },
+    {
+      "start": 491.4,
+      "end": 492.4,
+      "text": " Okay."
+    },
+    {
+      "start": 492.4,
+      "end": 493.4,
+      "text": " So preload is equal to auto."
+    },
+    {
+      "start": 493.4,
+      "end": 494.4,
+      "text": " If I do."
+    },
+    {
+      "start": 494.4,
+      "end": 495.4,
+      "text": " It will download."
+    },
+    {
+      "start": 495.4,
+      "end": 496.4,
+      "text": " And automatically load."
+    },
+    {
+      "start": 496.4,
+      "end": 497.4,
+      "text": " So that whenever the user plays it."
+    },
+    {
+      "start": 497.4,
+      "end": 498.4,
+      "text": " Then the audio is saved."
+    },
+    {
+      "start": 498.4,
+      "end": 499.4,
+      "text": " Okay."
+    },
+    {
+      "start": 499.4,
+      "end": 500.4,
+      "text": " So."
+    },
+    {
+      "start": 500.4,
+      "end": 501.4,
+      "text": " This is the work of the preload attribute."
+    },
+    {
+      "start": 501.4,
+      "end": 502.4,
+      "text": " And in interviews."
+    },
+    {
+      "start": 502.4,
+      "end": 503.4,
+      "text": " This preload attribute is asked a lot."
+    },
+    {
+      "start": 503.4,
+      "end": 504.4,
+      "text": " So you should know."
+    },
+    {
+      "start": 504.4,
+      "end": 505.4,
+      "text": " What is the preload attribute?"
+    },
+    {
+      "start": 505.4,
+      "end": 506.4,
+      "text": " Before moving forward."
+    },
+    {
+      "start": 506.4,
+      "end": 507.4,
+      "text": " I want you to share this playlist."
+    },
+    {
+      "start": 507.4,
+      "end": 508.4,
+      "text": " With your friends."
+    },
+    {
+      "start": 508.4,
+      "end": 509.4,
+      "text": " Because I am seeing."
+    },
+    {
+      "start": 509.4,
+      "end": 510.4,
+      "text": " That the interest is declining a lot."
+    },
+    {
+      "start": 510.4,
+      "end": 511.4,
+      "text": " As we are moving forward in the videos."
+    },
+    {
+      "start": 511.4,
+      "end": 512.4,
+      "text": " My request to you is."
+    },
+    {
+      "start": 512.4,
+      "end": 513.4,
+      "text": " That you like this video."
+    },
+    {
+      "start": 513.4,
+      "end": 514.4,
+      "text": " And along with that."
+    },
+    {
+      "start": 514.4,
+      "end": 515.4,
+      "text": " If you have any questions."
+    },
+    {
+      "start": 515.4,
+      "end": 516.4,
+      "text": " Then."
+    },
+    {
+      "start": 516.4,
+      "end": 517.4,
+      "text": " You can ask me."
+    },
+    {
+      "start": 517.4,
+      "end": 518.4,
+      "text": " In the comment section."
+    },
+    {
+      "start": 518.4,
+      "end": 519.4,
+      "text": " And along with that."
+    },
+    {
+      "start": 519.4,
+      "end": 520.4,
+      "text": " As you are."
+    },
+    {
+      "start": 520.4,
+      "end": 521.4,
+      "text": " Forking this repository."
+    },
+    {
+      "start": 521.4,
+      "end": 522.4,
+      "text": " You can star it."
+    },
+    {
+      "start": 522.4,
+      "end": 523.4,
+      "text": " Okay."
+    },
+    {
+      "start": 523.4,
+      "end": 524.4,
+      "text": " Your star."
+    },
+    {
+      "start": 524.4,
+      "end": 525.4,
+      "text": " Your likes."
+    },
+    {
+      "start": 525.4,
+      "end": 526.4,
+      "text": " All this will help me a lot."
+    },
+    {
+      "start": 526.4,
+      "end": 527.4,
+      "text": " To bring such free courses."
+    },
+    {
+      "start": 527.4,
+      "end": 528.4,
+      "text": " So."
+    },
+    {
+      "start": 528.4,
+      "end": 529.4,
+      "text": " This was about."
+    },
+    {
+      "start": 529.4,
+      "end": 530.4,
+      "text": " Audio and video tags."
+    },
+    {
+      "start": 530.4,
+      "end": 531.4,
+      "text": " Okay."
+    },
+    {
+      "start": 531.4,
+      "end": 532.4,
+      "text": " I have told you all the attributes."
+    },
+    {
+      "start": 532.4,
+      "end": 533.4,
+      "text": " And you definitely."
+    },
+    {
+      "start": 533.4,
+      "end": 534.4,
+      "text": " Use it."
+    },
+    {
+      "start": 534.4,
+      "end": 535.4,
+      "text": " All these images."
+    },
+    {
+      "start": 535.4,
+      "end": 536.4,
+      "text": " I will give you."
+    },
+    {
+      "start": 536.4,
+      "end": 537.4,
+      "text": " So that you can try it out."
+    },
+    {
+      "start": 537.4,
+      "end": 538.4,
+      "text": " This thing."
+    },
+    {
+      "start": 538.4,
+      "end": 539.4,
+      "text": " Now many people were asking."
+    },
+    {
+      "start": 539.4,
+      "end": 540.4,
+      "text": " That can we use replit."
+    },
+    {
+      "start": 540.4,
+      "end": 541.4,
+      "text": " See."
+    },
+    {
+      "start": 541.4,
+      "end": 542.4,
+      "text": " In this course."
+    },
+    {
+      "start": 542.4,
+      "end": 543.4,
+      "text": " I have not used replit."
+    },
+    {
+      "start": 543.4,
+      "end": 544.4,
+      "text": " But replit.com."
+    },
+    {
+      "start": 544.4,
+      "end": 545.4,
+      "text": " Is an amazing website."
+    },
+    {
+      "start": 545.4,
+      "end": 546.4,
+      "text": " If you want."
+    },
+    {
+      "start": 546.4,
+      "end": 547.4,
+      "text": " You can."
+    },
+    {
+      "start": 547.4,
+      "end": 548.4,
+      "text": " Use it in your phone."
+    },
+    {
+      "start": 548.4,
+      "end": 549.4,
+      "text": " If you want to run."
+    },
+    {
+      "start": 549.4,
+      "end": 550.4,
+      "text": " HTML."
+    },
+    {
+      "start": 550.4,
+      "end": 551.4,
+      "text": " If you want to run."
+    },
+    {
+      "start": 551.4,
+      "end": 552.4,
+      "text": " There is also a replit app."
+    },
+    {
+      "start": 552.4,
+      "end": 553.4,
+      "text": " For iOS."
+    },
+    {
+      "start": 553.4,
+      "end": 554.4,
+      "text": " There is also for Android."
+    },
+    {
+      "start": 554.4,
+      "end": 555.4,
+      "text": " So you can try it out."
+    },
+    {
+      "start": 555.4,
+      "end": 556.4,
+      "text": " Many people are asking."
+    },
+    {
+      "start": 556.4,
+      "end": 557.4,
+      "text": " How to do recording in the phone."
+    },
+    {
+      "start": 557.4,
+      "end": 558.4,
+      "text": " Replit."
+    },
+    {
+      "start": 558.4,
+      "end": 559.4,
+      "text": " But what I want now."
+    },
+    {
+      "start": 559.4,
+      "end": 560.4,
+      "text": " VS Code."
+    },
+    {
+      "start": 560.4,
+      "end": 561.4,
+      "text": " Which most of the people."
+    },
+    {
+      "start": 561.4,
+      "end": 562.4,
+      "text": " Want to use."
+    },
+    {
+      "start": 562.4,
+      "end": 563.4,
+      "text": " Prefer."
+    },
+    {
+      "start": 563.4,
+      "end": 564.4,
+      "text": " So I thought."
+    },
+    {
+      "start": 564.4,
+      "end": 565.4,
+      "text": " Why not make videos in VS Code."
+    },
+    {
+      "start": 565.4,
+      "end": 566.4,
+      "text": " But I."
+    },
+    {
+      "start": 566.4,
+      "end": 567.4,
+      "text": " Personally."
+    },
+    {
+      "start": 567.4,
+      "end": 568.4,
+      "text": " I use replit a lot."
+    },
+    {
+      "start": 568.4,
+      "end": 569.4,
+      "text": " Infact."
+    },
+    {
+      "start": 569.4,
+      "end": 570.4,
+      "text": " Videos also come in replit."
+    },
+    {
+      "start": 570.4,
+      "end": 571.4,
+      "text": " The next topic."
+    },
+    {
+      "start": 571.4,
+      "end": 572.4,
+      "text": " Is SVG."
+    },
+    {
+      "start": 572.4,
+      "end": 573.4,
+      "text": " Related to media."
+    },
+    {
+      "start": 573.4,
+      "end": 574.4,
+      "text": " What is SVG."
+    },
+    {
+      "start": 574.4,
+      "end": 575.4,
+      "text": " SVG is a format."
+    },
+    {
+      "start": 575.4,
+      "end": 576.4,
+      "text": " In which."
+    },
+    {
+      "start": 576.4,
+      "end": 577.4,
+      "text": " You can create."
+    },
+    {
+      "start": 577.4,
+      "end": 578.4,
+      "text": " Image."
+    },
+    {
+      "start": 578.4,
+      "end": 579.4,
+      "text": " With high graphics."
+    },
+    {
+      "start": 579.4,
+      "end": 580.4,
+      "text": " Vector images."
+    },
+    {
+      "start": 580.4,
+      "end": 581.4,
+      "text": " So if you copy."
+    },
+    {
+      "start": 581.4,
+      "end": 582.4,
+      "text": " You can make."
+    },
+    {
+      "start": 582.4,
+      "end": 583.4,
+      "text": " Circle."
+    },
+    {
+      "start": 583.4,
+      "end": 584.4,
+      "text": " In it."
+    },
+    {
+      "start": 584.4,
+      "end": 585.4,
+      "text": " So SVG."
+    },
+    {
+      "start": 585.4,
+      "end": 586.4,
+      "text": " Is used."
+    },
+    {
+      "start": 586.4,
+      "end": 587.4,
+      "text": " In the same way."
+    },
+    {
+      "start": 587.4,
+      "end": 588.4,
+      "text": " As."
+    },
+    {
+      "start": 588.4,
+      "end": 589.4,
+      "text": " Is used."
+    },
+    {
+      "start": 589.4,
+      "end": 590.4,
+      "text": " In our."
+    },
+    {
+      "start": 590.4,
+      "end": 591.4,
+      "text": " IMG tag."
+    },
+    {
+      "start": 591.4,
+      "end": 592.4,
+      "text": " So if I put SVG."
+    },
+    {
+      "start": 592.4,
+      "end": 593.4,
+      "text": " Here."
+    },
+    {
+      "start": 593.4,
+      "end": 594.4,
+      "text": " SVG will come here."
+    },
+    {
+      "start": 594.4,
+      "end": 595.4,
+      "text": " So this circle."
+    },
+    {
+      "start": 595.4,
+      "end": 596.4,
+      "text": " And SVG."
+    },
+    {
+      "start": 596.4,
+      "end": 597.4,
+      "text": " Came here."
+    },
+    {
+      "start": 597.4,
+      "end": 598.4,
+      "text": " Video."
+    },
+    {
+      "start": 598.4,
+      "end": 599.4,
+      "text": " Audio."
+    },
+    {
+      "start": 599.4,
+      "end": 600.4,
+      "text": " SVG."
+    },
+    {
+      "start": 600.4,
+      "end": 601.4,
+      "text": " These are inline elements."
+    },
+    {
+      "start": 601.4,
+      "end": 602.4,
+      "text": " That's why."
+    },
+    {
+      "start": 602.4,
+      "end": 603.4,
+      "text": " We are getting to see in line."
+    },
+    {
+      "start": 603.4,
+      "end": 604.4,
+      "text": " You have seen here."
+    },
+    {
+      "start": 604.4,
+      "end": 605.4,
+      "text": " Now."
+    },
+    {
+      "start": 605.4,
+      "end": 606.4,
+      "text": " What is here."
+    },
+    {
+      "start": 606.4,
+      "end": 607.4,
+      "text": " You can save."
+    },
+    {
+      "start": 607.4,
+      "end": 608.4,
+      "text": " SVG file separately."
+    },
+    {
+      "start": 608.4,
+      "end": 609.4,
+      "text": " You can save."
+    },
+    {
+      "start": 609.4,
+      "end": 610.4,
+      "text": " SVG file separately."
+    },
+    {
+      "start": 610.4,
+      "end": 611.4,
+      "text": " Like if I write here."
+    },
+    {
+      "start": 611.4,
+      "end": 612.4,
+      "text": " That."
+    },
+    {
+      "start": 612.4,
+      "end": 613.4,
+      "text": " IMG.SVG."
+    },
+    {
+      "start": 613.4,
+      "end": 614.4,
+      "text": " And save the content of SVG."
+    },
+    {
+      "start": 614.4,
+      "end": 615.4,
+      "text": " So if I."
+    },
+    {
+      "start": 615.4,
+      "end": 616.4,
+      "text": " Write it here."
+    },
+    {
+      "start": 616.4,
+      "end": 617.4,
+      "text": " IMG."
+    },
+    {
+      "start": 617.4,
+      "end": 618.4,
+      "text": " And write."
+    },
+    {
+      "start": 618.4,
+      "end": 619.4,
+      "text": " IMG.SVG."
+    },
+    {
+      "start": 619.4,
+      "end": 620.4,
+      "text": " So you guys."
+    },
+    {
+      "start": 620.4,
+      "end": 621.4,
+      "text": " Look here."
+    },
+    {
+      "start": 621.4,
+      "end": 622.4,
+      "text": " That I did not get to see."
+    },
+    {
+      "start": 622.4,
+      "end": 623.4,
+      "text": " If I write."
+    },
+    {
+      "start": 623.4,
+      "end": 624.4,
+      "text": " Alt here."
+    },
+    {
+      "start": 624.4,
+      "end": 625.4,
+      "text": " And write."
+    },
+    {
+      "start": 625.4,
+      "end": 626.4,
+      "text": " My."
+    },
+    {
+      "start": 626.4,
+      "end": 627.4,
+      "text": " SVG."
+    },
+    {
+      "start": 627.4,
+      "end": 628.4,
+      "text": " Image."
+    },
+    {
+      "start": 628.4,
+      "end": 629.4,
+      "text": " So you see here."
+    },
+    {
+      "start": 629.4,
+      "end": 630.4,
+      "text": " That my SVG image."
+    },
+    {
+      "start": 630.4,
+      "end": 631.4,
+      "text": " Came like this."
+    },
+    {
+      "start": 631.4,
+      "end": 632.4,
+      "text": " But I did not get to see."
+    },
+    {
+      "start": 632.4,
+      "end": 633.4,
+      "text": " SVG."
+    },
+    {
+      "start": 633.4,
+      "end": 634.4,
+      "text": " What is this."
+    },
+    {
+      "start": 634.4,
+      "end": 635.4,
+      "text": " I did not get to see."
+    },
+    {
+      "start": 635.4,
+      "end": 636.4,
+      "text": " Why did this happen."
+    },
+    {
+      "start": 636.4,
+      "end": 637.4,
+      "text": " This happened because."
+    },
+    {
+      "start": 637.4,
+      "end": 638.4,
+      "text": " Because the SVG."
+    },
+    {
+      "start": 638.4,
+      "end": 639.4,
+      "text": " SVG file."
+    },
+    {
+      "start": 639.4,
+      "end": 640.4,
+      "text": " In."
+    },
+    {
+      "start": 640.4,
+      "end": 641.4,
+      "text": " Browser."
+    },
+    {
+      "start": 641.4,
+      "end": 642.4,
+      "text": " I write."
+    },
+    {
+      "start": 642.4,
+      "end": 643.4,
+      "text": " And."
+    },
+    {
+      "start": 643.4,
+      "end": 644.4,
+      "text": " SVG file."
+    },
+    {
+      "start": 644.4,
+      "end": 645.4,
+      "text": " Whenever you want in the browser."
+    },
+    {
+      "start": 645.4,
+      "end": 646.4,
+      "text": " That you see."
+    },
+    {
+      "start": 646.4,
+      "end": 647.4,
+      "text": " So you."
+    },
+    {
+      "start": 647.4,
+      "end": 648.4,
+      "text": " Put a declaration on top."
+    },
+    {
+      "start": 648.4,
+      "end": 649.4,
+      "text": " I show you."
+    },
+    {
+      "start": 649.4,
+      "end": 650.4,
+      "text": " So I wrote here."
+    },
+    {
+      "start": 650.4,
+      "end": 651.4,
+      "text": " SVG."
+    },
+    {
+      "start": 651.4,
+      "end": 652.4,
+      "text": " File not showing."
+    },
+    {
+      "start": 652.4,
+      "end": 653.4,
+      "text": " So here."
+    },
+    {
+      "start": 653.4,
+      "end": 654.4,
+      "text": " Stack overflow."
+    },
+    {
+      "start": 654.4,
+      "end": 655.4,
+      "text": " There is an answer."
+    },
+    {
+      "start": 655.4,
+      "end": 656.4,
+      "text": " Which will tell you."
+    },
+    {
+      "start": 656.4,
+      "end": 657.4,
+      "text": " So you have to write this."
+    },
+    {
+      "start": 657.4,
+      "end": 658.4,
+      "text": " I show you."
+    },
+    {
+      "start": 658.4,
+      "end": 659.4,
+      "text": " XML."
+    },
+    {
+      "start": 659.4,
+      "end": 660.4,
+      "text": " Something like this."
+    },
+    {
+      "start": 660.4,
+      "end": 661.4,
+      "text": " See."
+    },
+    {
+      "start": 661.4,
+      "end": 662.4,
+      "text": " You have to add this."
+    },
+    {
+      "start": 662.4,
+      "end": 663.4,
+      "text": " Name space."
+    },
+    {
+      "start": 663.4,
+      "end": 664.4,
+      "text": " So this SVG."
+    },
+    {
+      "start": 664.4,
+      "end": 665.4,
+      "text": " You have to add this."
+    },
+    {
+      "start": 665.4,
+      "end": 666.4,
+      "text": " And."
+    },
+    {
+      "start": 666.4,
+      "end": 667.4,
+      "text": " Now you see here."
+    },
+    {
+      "start": 667.4,
+      "end": 668.4,
+      "text": " SVG."
+    },
+    {
+      "start": 668.4,
+      "end": 669.4,
+      "text": " So this thing is very important."
+    },
+    {
+      "start": 669.4,
+      "end": 670.4,
+      "text": " And many people."
+    },
+    {
+      "start": 670.4,
+      "end": 671.4,
+      "text": " In the future."
+    },
+    {
+      "start": 671.4,
+      "end": 672.4,
+      "text": " Whenever you make websites."
+    },
+    {
+      "start": 672.4,
+      "end": 673.4,
+      "text": " Your own."
+    },
+    {
+      "start": 673.4,
+      "end": 674.4,
+      "text": " So."
+    },
+    {
+      "start": 674.4,
+      "end": 675.4,
+      "text": " Will definitely get stuck in this problem."
+    },
+    {
+      "start": 675.4,
+      "end": 676.4,
+      "text": " I keep getting stuck."
+    },
+    {
+      "start": 676.4,
+      "end": 677.4,
+      "text": " Okay."
+    },
+    {
+      "start": 677.4,
+      "end": 678.4,
+      "text": " So I am telling you."
+    },
+    {
+      "start": 678.4,
+      "end": 679.4,
+      "text": " That the problem in which you will get stuck."
+    },
+    {
+      "start": 679.4,
+      "end": 680.4,
+      "text": " I told you before."
+    },
+    {
+      "start": 680.4,
+      "end": 681.4,
+      "text": " You have not got the problem."
+    },
+    {
+      "start": 681.4,
+      "end": 682.4,
+      "text": " I told you the problem."
+    },
+    {
+      "start": 682.4,
+      "end": 683.4,
+      "text": " That is coming."
+    },
+    {
+      "start": 683.4,
+      "end": 684.4,
+      "text": " And also told the solution."
+    },
+    {
+      "start": 684.4,
+      "end": 685.4,
+      "text": " Next topic is iframes."
+    },
+    {
+      "start": 685.4,
+      "end": 686.4,
+      "text": " Iframes is also."
+    },
+    {
+      "start": 686.4,
+      "end": 687.4,
+      "text": " Very simple thing."
+    },
+    {
+      "start": 687.4,
+      "end": 688.4,
+      "text": " That."
+    },
+    {
+      "start": 688.4,
+      "end": 689.4,
+      "text": " You can embed another website."
+    },
+    {
+      "start": 689.4,
+      "end": 690.4,
+      "text": " From iframes."
+    },
+    {
+      "start": 690.4,
+      "end": 691.4,
+      "text": " In your website."
+    },
+    {
+      "start": 691.4,
+      "end": 692.4,
+      "text": " Okay."
+    },
+    {
+      "start": 692.4,
+      "end": 693.4,
+      "text": " So."
+    },
+    {
+      "start": 693.4,
+      "end": 694.4,
+      "text": " If I want."
+    },
+    {
+      "start": 694.4,
+      "end": 695.4,
+      "text": " That I embed this web page."
+    },
+    {
+      "start": 695.4,
+      "end": 696.4,
+      "text": " So I can do it."
+    },
+    {
+      "start": 696.4,
+      "end": 697.4,
+      "text": " By using iframes."
+    },
+    {
+      "start": 697.4,
+      "end": 698.4,
+      "text": " So see."
+    },
+    {
+      "start": 698.4,
+      "end": 699.4,
+      "text": " I have written iframe this."
+    },
+    {
+      "start": 699.4,
+      "end": 700.4,
+      "text": " And I will copy this URL."
+    },
+    {
+      "start": 700.4,
+      "end": 701.4,
+      "text": " And I will paste it here."
+    },
+    {
+      "start": 701.4,
+      "end": 702.4,
+      "text": " And you see here."
+    },
+    {
+      "start": 702.4,
+      "end": 703.4,
+      "text": " That this website."
+    },
+    {
+      "start": 703.4,
+      "end": 704.4,
+      "text": " Is fully embedded."
+    },
+    {
+      "start": 704.4,
+      "end": 705.4,
+      "text": " In this much."
+    },
+    {
+      "start": 705.4,
+      "end": 706.4,
+      "text": " Iframe."
+    },
+    {
+      "start": 706.4,
+      "end": 707.4,
+      "text": " Okay."
+    },
+    {
+      "start": 707.4,
+      "end": 708.4,
+      "text": " You definitely want."
+    },
+    {
+      "start": 708.4,
+      "end": 709.4,
+      "text": " That you embed in this big iframe."
+    },
+    {
+      "start": 709.4,
+      "end": 710.4,
+      "text": " But if you want."
+    },
+    {
+      "start": 710.4,
+      "end": 711.4,
+      "text": " That it is embedded."
+    },
+    {
+      "start": 711.4,
+      "end": 712.4,
+      "text": " So you can embed it."
+    },
+    {
+      "start": 712.4,
+      "end": 713.4,
+      "text": " Like this."
+    },
+    {
+      "start": 713.4,
+      "end": 714.4,
+      "text": " I work."
+    },
+    {
+      "start": 714.4,
+      "end": 715.4,
+      "text": " I increase its height a little."
+    },
+    {
+      "start": 715.4,
+      "end": 716.4,
+      "text": " So width is equal to width."
+    },
+    {
+      "start": 716.4,
+      "end": 717.4,
+      "text": " It is written."
+    },
+    {
+      "start": 717.4,
+      "end": 718.4,
+      "text": " Width is equal to."
+    },
+    {
+      "start": 718.4,
+      "end": 719.4,
+      "text": " Let me do it."
+    },
+    {
+      "start": 719.4,
+      "end": 720.4,
+      "text": " Let us say."
+    },
+    {
+      "start": 720.4,
+      "end": 721.4,
+      "text": " 122."
+    },
+    {
+      "start": 721.4,
+      "end": 722.4,
+      "text": " Height is equal to."
+    },
+    {
+      "start": 722.4,
+      "end": 723.4,
+      "text": " Let me do it."
+    },
+    {
+      "start": 723.4,
+      "end": 724.4,
+      "text": " 444."
+    },
+    {
+      "start": 724.4,
+      "end": 725.4,
+      "text": " Okay."
+    },
+    {
+      "start": 725.4,
+      "end": 726.4,
+      "text": " Assume."
+    },
+    {
+      "start": 726.4,
+      "end": 727.4,
+      "text": " So see."
+    },
+    {
+      "start": 727.4,
+      "end": 728.4,
+      "text": " It came like this."
+    },
+    {
+      "start": 728.4,
+      "end": 729.4,
+      "text": " Okay."
+    },
+    {
+      "start": 729.4,
+      "end": 730.4,
+      "text": " Now definitely."
+    },
+    {
+      "start": 730.4,
+      "end": 731.4,
+      "text": " It was coming in this width."
+    },
+    {
+      "start": 731.4,
+      "end": 732.4,
+      "text": " So it came in this line."
+    },
+    {
+      "start": 732.4,
+      "end": 733.4,
+      "text": " But if I increase the width a little."
+    },
+    {
+      "start": 733.4,
+      "end": 734.4,
+      "text": " Let us say."
+    },
+    {
+      "start": 734.4,
+      "end": 735.4,
+      "text": " I increase the width."
+    },
+    {
+      "start": 735.4,
+      "end": 736.4,
+      "text": " 322."
+    },
+    {
+      "start": 736.4,
+      "end": 737.4,
+      "text": " Okay."
+    },
+    {
+      "start": 737.4,
+      "end": 738.4,
+      "text": " So see."
+    },
+    {
+      "start": 738.4,
+      "end": 739.4,
+      "text": " It is fully embedded here."
+    },
+    {
+      "start": 739.4,
+      "end": 740.4,
+      "text": " My website."
+    },
+    {
+      "start": 740.4,
+      "end": 741.4,
+      "text": " You see."
+    },
+    {
+      "start": 741.4,
+      "end": 742.4,
+      "text": " So you can embed a website."
+    },
+    {
+      "start": 742.4,
+      "end": 743.4,
+      "text": " Another use case of iframe."
+    },
+    {
+      "start": 743.4,
+      "end": 744.4,
+      "text": " Is YouTube video."
+    },
+    {
+      "start": 744.4,
+      "end": 745.4,
+      "text": " If you want."
+    },
+    {
+      "start": 745.4,
+      "end": 746.4,
+      "text": " You share YouTube video."
+    },
+    {
+      "start": 746.4,
+      "end": 747.4,
+      "text": " And click on embed here."
+    },
+    {
+      "start": 747.4,
+      "end": 748.4,
+      "text": " So it will give you."
+    },
+    {
+      "start": 748.4,
+      "end": 749.4,
+      "text": " Iframe code."
+    },
+    {
+      "start": 749.4,
+      "end": 750.4,
+      "text": " And you."
+    },
+    {
+      "start": 750.4,
+      "end": 751.4,
+      "text": " Can start it here."
+    },
+    {
+      "start": 751.4,
+      "end": 752.4,
+      "text": " In any way."
+    },
+    {
+      "start": 752.4,
+      "end": 753.4,
+      "text": " If you want."
+    },
+    {
+      "start": 753.4,
+      "end": 754.4,
+      "text": " If you want to start at a particular time."
+    },
+    {
+      "start": 754.4,
+      "end": 755.4,
+      "text": " Then you can do that here."
+    },
+    {
+      "start": 755.4,
+      "end": 756.4,
+      "text": " The point at which you start."
+    },
+    {
+      "start": 756.4,
+      "end": 757.4,
+      "text": " And you will share it."
+    },
+    {
+      "start": 757.4,
+      "end": 758.4,
+      "text": " That time comes here."
+    },
+    {
+      "start": 758.4,
+      "end": 759.4,
+      "text": " I will show you."
+    },
+    {
+      "start": 759.4,
+      "end": 760.4,
+      "text": " Wait."
+    },
+    {
+      "start": 760.4,
+      "end": 761.4,
+      "text": " Assume."
+    },
+    {
+      "start": 761.4,
+      "end": 762.4,
+      "text": " I want to start from here."
+    },
+    {
+      "start": 762.4,
+      "end": 763.4,
+      "text": " Okay."
+    },
+    {
+      "start": 763.4,
+      "end": 764.4,
+      "text": " Assume."
+    },
+    {
+      "start": 764.4,
+      "end": 765.4,
+      "text": " The video starts from here."
+    },
+    {
+      "start": 765.4,
+      "end": 766.4,
+      "text": " So what I will do."
+    },
+    {
+      "start": 766.4,
+      "end": 767.4,
+      "text": " I will click on share."
+    },
+    {
+      "start": 767.4,
+      "end": 768.4,
+      "text": " After clicking on share."
+    },
+    {
+      "start": 768.4,
+      "end": 769.4,
+      "text": " I will click on embed."
+    },
+    {
+      "start": 769.4,
+      "end": 770.4,
+      "text": " I will do start at 1219."
+    },
+    {
+      "start": 770.4,
+      "end": 771.4,
+      "text": " And I will copy it."
+    },
+    {
+      "start": 771.4,
+      "end": 772.4,
+      "text": " Here is the copy button."
+    },
+    {
+      "start": 772.4,
+      "end": 773.4,
+      "text": " See."
+    },
+    {
+      "start": 773.4,
+      "end": 774.4,
+      "text": " And I will put it here in my code."
+    },
+    {
+      "start": 774.4,
+      "end": 775.4,
+      "text": " So I will comment this iframe."
+    },
+    {
+      "start": 775.4,
+      "end": 776.4,
+      "text": " And I put it in the iframe below."
+    },
+    {
+      "start": 776.4,
+      "end": 777.4,
+      "text": " Okay."
+    },
+    {
+      "start": 777.4,
+      "end": 778.4,
+      "text": " Word document."
+    },
+    {
+      "start": 778.4,
+      "end": 779.4,
+      "text": " Okay."
+    },
+    {
+      "start": 779.4,
+      "end": 780.4,
+      "text": " I will do word wrap."
+    },
+    {
+      "start": 780.4,
+      "end": 782.4,
+      "text": " So that you can see the code properly."
+    },
+    {
+      "start": 782.4,
+      "end": 784.4,
+      "text": " So now what I will do."
+    },
+    {
+      "start": 784.4,
+      "end": 785.4,
+      "text": " After pasting this."
+    },
+    {
+      "start": 785.4,
+      "end": 786.4,
+      "text": " I."
+    },
+    {
+      "start": 786.4,
+      "end": 788.4,
+      "text": " I will show you the document."
+    },
+    {
+      "start": 788.4,
+      "end": 790.4,
+      "text": " See this video is embedded here."
+    },
+    {
+      "start": 790.4,
+      "end": 791.4,
+      "text": " Okay."
+    },
+    {
+      "start": 791.4,
+      "end": 793.4,
+      "text": " So I hope you understood this thing."
+    },
+    {
+      "start": 793.4,
+      "end": 794.4,
+      "text": " And."
+    },
+    {
+      "start": 794.4,
+      "end": 796.4,
+      "text": " Media is only this much in HTML."
+    },
+    {
+      "start": 796.4,
+      "end": 797.4,
+      "text": " Pretty much."
+    },
+    {
+      "start": 797.4,
+      "end": 798.4,
+      "text": " Miscellaneous."
+    },
+    {
+      "start": 798.4,
+      "end": 800.4,
+      "text": " You will get to see a lot of things in every topic."
+    },
+    {
+      "start": 800.4,
+      "end": 801.4,
+      "text": " But pretty much."
+    },
+    {
+      "start": 801.4,
+      "end": 802.4,
+      "text": " That's all about media."
+    },
+    {
+      "start": 802.4,
+      "end": 804.4,
+      "text": " Audio, video, media in HTML."
+    },
+    {
+      "start": 804.4,
+      "end": 805.4,
+      "text": " That's all."
+    },
+    {
+      "start": 805.4,
+      "end": 806.4,
+      "text": " This is."
+    },
+    {
+      "start": 806.4,
+      "end": 807.4,
+      "text": " What you will use."
+    },
+    {
+      "start": 807.4,
+      "end": 808.4,
+      "text": " 95% of the times."
+    },
+    {
+      "start": 808.4,
+      "end": 809.4,
+      "text": " Okay."
+    },
+    {
+      "start": 809.4,
+      "end": 810.4,
+      "text": " Now I will give you a quick quiz."
+    },
+    {
+      "start": 810.4,
+      "end": 812.4,
+      "text": " And your quick quiz is."
+    },
+    {
+      "start": 812.4,
+      "end": 814.4,
+      "text": " Create a website."
+    },
+    {
+      "start": 814.4,
+      "end": 815.4,
+      "text": " Which shows."
+    },
+    {
+      "start": 815.4,
+      "end": 817.4,
+      "text": " Videos of different categories."
+    },
+    {
+      "start": 817.4,
+      "end": 818.4,
+      "text": " Okay."
+    },
+    {
+      "start": 818.4,
+      "end": 820.4,
+      "text": " And audios of different categories."
+    },
+    {
+      "start": 820.4,
+      "end": 821.4,
+      "text": " You can use."
+    },
+    {
+      "start": 821.4,
+      "end": 823.4,
+      "text": " YouTube videos."
+    },
+    {
+      "start": 823.4,
+      "end": 824.4,
+      "text": " In an iframe."
+    },
+    {
+      "start": 824.4,
+      "end": 826.4,
+      "text": " Using YouTube's embedding feature."
+    },
+    {
+      "start": 826.4,
+      "end": 827.4,
+      "text": " Okay."
+    },
+    {
+      "start": 827.4,
+      "end": 828.4,
+      "text": " So what you have to do."
+    },
+    {
+      "start": 828.4,
+      "end": 830.4,
+      "text": " You have to make a website."
+    },
+    {
+      "start": 830.4,
+      "end": 832.4,
+      "text": " In which you will get a lot of content."
+    },
+    {
+      "start": 832.4,
+      "end": 834.4,
+      "text": " Now you use the video audio tags."
+    },
+    {
+      "start": 834.4,
+      "end": 835.4,
+      "text": " And YouTube."
+    },
+    {
+      "start": 835.4,
+      "end": 837.4,
+      "text": " Using this share feature."
+    },
+    {
+      "start": 837.4,
+      "end": 839.4,
+      "text": " The way I did this YouTube video."
+    },
+    {
+      "start": 839.4,
+      "end": 841.4,
+      "text": " You can also do the same here."
+    },
+    {
+      "start": 841.4,
+      "end": 843.4,
+      "text": " And make a very good website."
+    },
+    {
+      "start": 843.4,
+      "end": 844.4,
+      "text": " And show me."
+    },
+    {
+      "start": 844.4,
+      "end": 845.4,
+      "text": " If you want."
+    },
+    {
+      "start": 845.4,
+      "end": 846.4,
+      "text": " You can give me a GitHub comment."
+    },
+    {
+      "start": 846.4,
+      "end": 847.4,
+      "text": " And if you want."
+    },
+    {
+      "start": 847.4,
+      "end": 849.4,
+      "text": " You can also tell me the code."
+    },
+    {
+      "start": 849.4,
+      "end": 850.4,
+      "text": " You can explain."
+    },
+    {
+      "start": 850.4,
+      "end": 851.4,
+      "text": " But do attempt this quiz."
+    },
+    {
+      "start": 851.4,
+      "end": 852.4,
+      "text": " And in the comment section."
+    },
+    {
+      "start": 852.4,
+      "end": 854.4,
+      "text": " Do write Sigma Batch OP."
+    },
+    {
+      "start": 854.4,
+      "end": 856.4,
+      "text": " Access this playlist."
+    },
+    {
+      "start": 856.4,
+      "end": 857.4,
+      "text": " Like the video."
+    },
+    {
+      "start": 857.4,
+      "end": 859.4,
+      "text": " Do write Sigma Batch OP."
+    },
+    {
+      "start": 859.4,
+      "end": 860.4,
+      "text": " That's all for this video guys."
+    },
+    {
+      "start": 860.4,
+      "end": 861.4,
+      "text": " Thank you so much guys."
+    },
+    {
+      "start": 861.4,
+      "end": 862.4,
+      "text": " For watching this video."
+    },
+    {
+      "start": 862.4,
+      "end": 863.4,
+      "text": " And I will see you."
+    },
+    {
+      "start": 863.4,
+      "end": 864.4,
+      "text": " Next time."
+    },
+    {
+      "start": 864.4,
+      "end": 886.4,
+      "text": " Music."
+    }
+  ],
+  "full_text": "In today's video, we will learn how audio, video and media elements are used in HTML. We saw in our very first video that we can embed videos in HTML. Today I will tell you how the video is auto-played, how to keep a muted video, and how you can enable and disable the video controls. Along with that, we will also see very closely about audio, how media can be shown in an overall page. So do like this video and stay in this video because the examples I have used for video tags are very amazing. Let's go to the video screen. Let's roll the intro. Intro Friends, this time I have made a folder named video10 and I will not waste your time by opening Open With Code by right-clicking and shifting. In fact, I will make it in index.html. And the topic of today's video is video. How to play a video, how to put a video in an HTML file, how to put audio, how to put media. So adding a video is very straightforward. I will copy it here, which is our video tag. It has an src attribute and it has some other attributes which I will discuss with you. But first of all, I want to tell you here that video src is equal to, you will write here like this. So if you have video.mp4, it will play. I have video.mp4. So let's see here, I have put it here with control. And I will click here and preview it. And you can see here that this video has come. Now it is a very big video. So what can I do? I can give its width. So I can say here width is equal to 555 pixels. And as soon as I do 555 pixels, in fact, I don't need to write px, I will just do 555. Like we don't need to write px in the image. Here too we will not need to write px. So as soon as I did width is equal to 555, in fact, I do one thing, I do height is equal to 555 so that it gets smaller. In fact, I make it smaller. I make it 255. And you see it came here, okay. Now I play it because I have control. I can play it. Look here, there is a better road than America. What name did you tell? Gopindra Jogi. Where did you go in the US? I have been to many places in the US. Tell me the name. Gopindra Jogi. Hahaha. So the thing is that you can play the video like this. Now there are some attributes of the video tag here. See, using the video tag is very simple. You should have a video. You have given the path of the video. After that you have given the controls. So these controls will come to you. You can download it. You can do full screen. You can mute. You can do picture in picture. All this is automatically provided by your browser. But let me tell you about some attributes. The first attribute is SRC. So you know that put the video here. The name of the video file is SRC. This video file can also come from the external URL. You understand that if I have uploaded a video on Amazon S3 or somewhere else, then I can also put the URL there. I mean, it is not necessary that the file is in your computer. It can also be on your server. It can also come from third party. Now what does the controls do? Adds video controls like play, pause and volume. Which we saw here in the Bhopendra Jogi video. That you are getting the controls here. Now what is this thing? The browser automatically checks what control ads will be in your video and what will not be. Then see what will autoplay do? It will automatically play as soon as the page loads. Okay. So if I put autoplay here, I mean, I put autoplay here. Okay. What did you see in the market? How is it happening? How is it happening? It's good. So you can see here that it has been autoplayed. Okay. So I will remove autoplay from here. And the next attribute is loop. That is, once our video is played, it will keep looping. Like I show you. What did you see in the market? Bhopendra Jogi. What did you see in the market? So it started again. Once I finished it, it started again. Okay. So this loop works like this. The next attribute is muted. Muted mutes the video. So if I write here muted, sometimes we want the video to be muted. In fact, when I add videos here, on codewithhari.com, and I demonstrate something, like downloading VS Code or something, then I use the muted attribute. Because I don't want that when I record a video, if there is any background noise, you can hear it. For example, I want to show you that this is the element. So I will make a video by scrolling like this. I will highlight it like this. So I don't need audio in it. So I mute it. So you can use the muted attribute on your website. Then poster. So poster is very important. So I have an image here. Download.jpg. Okay. If I write here, poster is equal to, and I write download.jpg, so you see, it will look something like this. Okay. This is how the poster looks. Then I will play it. So the video will play. So in a way, thumbnail. Okay. You saw the thumbnail of the YouTube video, right? This is exactly the same. This is the poster attribute. So you can use all these attributes. Width and height. You know that it specifies the dimension of the video. Like I have added both width and height here. You saw. So I hope you understood this thing. Now, the thing I want to tell you after this is audio. So this is for all the attributes of your video. It is very straightforward. I want you to make a good website. Which I am going to give you at the end of this video. In quick quiz. So listen to the quick quiz. In fact, I will put the heading here. Quick quiz. Okay. So that I don't forget. I will give you this now. And this is going to be a very interesting quiz. And everyone must solve it. But before that, As soon as you write audio, SRC comes here. And I have to put SRC in sachin.mp3. So as soon as I put it in sachin.mp3, Now see here. I will reload it. And there is no audio here. Which is strange. Let's see what the problem is here. I put src is equal to. I have to write controls here too. So if I don't write controls, I won't see the audio. See, now the audio has come. I can see the controls here. I can also set its volume. I play this audio. What is Sachin in Sachin? Is Sachin a fool? Okay. This is our audio. If I mute it and run it, Then it won't work. And I can also increase it. Is Sachin a fool? Okay. You have seen. So this is audio named sachin.mp3. Now what we will do is. We will see some attributes of this audio. SRC you know that. Source of the video file. Then after this, You know the controls. Play, pause, volume. Which we just saw. What will autoplay do? It will play it automatically. If I have here. Autoplay. What is Sachin in Sachin? It will play automatically. Is Sachin a fool? So what does autoplay do? It will play automatically. Our audio. After this. Next attribute is. That is loop. What will loop do? It will repeat. If I want to loop it. Then I autoplay. And I loop. What is Sachin in Sachin? Is Sachin a fool? Once. What is Sachin in Sachin? Second time. Is Sachin a fool? So you saw it was repeated. Means once it was played. Then after that it was played again. Because I had looped the audio. Okay. So you have seen this thing. I looped sachin.mp3. Means it was played once. Then it was played. Then it was played. What is Sachin? Sachin. Okay. It was repeated. Because this mp3. It will be played again and again. So there are many use cases. When you want. This mp3 to be repeated. Okay. So if you want. That your mp3 is repeated. Then you can use it. Now. After this. What will mutate do? It will mute the audio. And definitely you don't want. That by default your audio is mute. In most of the cases. But. Sometimes we will want. That. The audio is muted. And we can say here. To the user. That brother. Who wants to listen. Unmute it. Sachin. What is it? When do we do this? When there are multiple audios. You want to show 5-6 audios at once. You can mute them. Whatever user you want. Can play and see. Okay. So. You have control in your hand. If you want. You can use this thing. Okay. All in all. This is the thing. So. I hope you understood this thing. You must have enjoyed. Now preload. The most confusing attribute. And that's why I have. Explained it on codewithaddy.com. That the preload attribute. It can have these values. The first value can be none. This is the default value. It indicates that the browser. Should not preload the audio at all. Okay. Preload means. If you want. The browser to fetch the data. Then you will use the preload attribute. Otherwise. You will not use the preload attribute. Okay. Preload is equal to none. It is the default value. Preload is equal to metadata. Means. That the browser. Only metadata. That is. The information about that audio file. It will preload it. That is. It will load it from the beginning. And what will happen by doing auto. That the browser. Will preload the audio. And it will fetch it. Okay. So. The browser. Will preload the entire audio. Okay. So preload is equal to auto. If I do. It will download. And automatically load. So that whenever the user plays it. Then the audio is saved. Okay. So. This is the work of the preload attribute. And in interviews. This preload attribute is asked a lot. So you should know. What is the preload attribute? Before moving forward. I want you to share this playlist. With your friends. Because I am seeing. That the interest is declining a lot. As we are moving forward in the videos. My request to you is. That you like this video. And along with that. If you have any questions. Then. You can ask me. In the comment section. And along with that. As you are. Forking this repository. You can star it. Okay. Your star. Your likes. All this will help me a lot. To bring such free courses. So. This was about. Audio and video tags. Okay. I have told you all the attributes. And you definitely. Use it. All these images. I will give you. So that you can try it out. This thing. Now many people were asking. That can we use replit. See. In this course. I have not used replit. But replit.com. Is an amazing website. If you want. You can. Use it in your phone. If you want to run. HTML. If you want to run. There is also a replit app. For iOS. There is also for Android. So you can try it out. Many people are asking. How to do recording in the phone. Replit. But what I want now. VS Code. Which most of the people. Want to use. Prefer. So I thought. Why not make videos in VS Code. But I. Personally. I use replit a lot. Infact. Videos also come in replit. The next topic. Is SVG. Related to media. What is SVG. SVG is a format. In which. You can create. Image. With high graphics. Vector images. So if you copy. You can make. Circle. In it. So SVG. Is used. In the same way. As. Is used. In our. IMG tag. So if I put SVG. Here. SVG will come here. So this circle. And SVG. Came here. Video. Audio. SVG. These are inline elements. That's why. We are getting to see in line. You have seen here. Now. What is here. You can save. SVG file separately. You can save. SVG file separately. Like if I write here. That. IMG.SVG. And save the content of SVG. So if I. Write it here. IMG. And write. IMG.SVG. So you guys. Look here. That I did not get to see. If I write. Alt here. And write. My. SVG. Image. So you see here. That my SVG image. Came like this. But I did not get to see. SVG. What is this. I did not get to see. Why did this happen. This happened because. Because the SVG. SVG file. In. Browser. I write. And. SVG file. Whenever you want in the browser. That you see. So you. Put a declaration on top. I show you. So I wrote here. SVG. File not showing. So here. Stack overflow. There is an answer. Which will tell you. So you have to write this. I show you. XML. Something like this. See. You have to add this. Name space. So this SVG. You have to add this. And. Now you see here. SVG. So this thing is very important. And many people. In the future. Whenever you make websites. Your own. So. Will definitely get stuck in this problem. I keep getting stuck. Okay. So I am telling you. That the problem in which you will get stuck. I told you before. You have not got the problem. I told you the problem. That is coming. And also told the solution. Next topic is iframes. Iframes is also. Very simple thing. That. You can embed another website. From iframes. In your website. Okay. So. If I want. That I embed this web page. So I can do it. By using iframes. So see. I have written iframe this. And I will copy this URL. And I will paste it here. And you see here. That this website. Is fully embedded. In this much. Iframe. Okay. You definitely want. That you embed in this big iframe. But if you want. That it is embedded. So you can embed it. Like this. I work. I increase its height a little. So width is equal to width. It is written. Width is equal to. Let me do it. Let us say. 122. Height is equal to. Let me do it. 444. Okay. Assume. So see. It came like this. Okay. Now definitely. It was coming in this width. So it came in this line. But if I increase the width a little. Let us say. I increase the width. 322. Okay. So see. It is fully embedded here. My website. You see. So you can embed a website. Another use case of iframe. Is YouTube video. If you want. You share YouTube video. And click on embed here. So it will give you. Iframe code. And you. Can start it here. In any way. If you want. If you want to start at a particular time. Then you can do that here. The point at which you start. And you will share it. That time comes here. I will show you. Wait. Assume. I want to start from here. Okay. Assume. The video starts from here. So what I will do. I will click on share. After clicking on share. I will click on embed. I will do start at 1219. And I will copy it. Here is the copy button. See. And I will put it here in my code. So I will comment this iframe. And I put it in the iframe below. Okay. Word document. Okay. I will do word wrap. So that you can see the code properly. So now what I will do. After pasting this. I. I will show you the document. See this video is embedded here. Okay. So I hope you understood this thing. And. Media is only this much in HTML. Pretty much. Miscellaneous. You will get to see a lot of things in every topic. But pretty much. That's all about media. Audio, video, media in HTML. That's all. This is. What you will use. 95% of the times. Okay. Now I will give you a quick quiz. And your quick quiz is. Create a website. Which shows. Videos of different categories. Okay. And audios of different categories. You can use. YouTube videos. In an iframe. Using YouTube's embedding feature. Okay. So what you have to do. You have to make a website. In which you will get a lot of content. Now you use the video audio tags. And YouTube. Using this share feature. The way I did this YouTube video. You can also do the same here. And make a very good website. And show me. If you want. You can give me a GitHub comment. And if you want. You can also tell me the code. You can explain. But do attempt this quiz. And in the comment section. Do write Sigma Batch OP. Access this playlist. Like the video. Do write Sigma Batch OP. That's all for this video guys. Thank you so much guys. For watching this video. And I will see you. Next time. Music."
+}

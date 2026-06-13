@@ -1,0 +1,2760 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 3.2,
+      "text": " In today's video, I will tell you about heading and paragraphs."
+    },
+    {
+      "start": 3.2,
+      "end": 6.36,
+      "text": " Along with that, I will also tell you about anchor text."
+    },
+    {
+      "start": 6.36,
+      "end": 9.84,
+      "text": " If you have found this course awesome till now, then do like this video."
+    },
+    {
+      "start": 9.84,
+      "end": 12.280000000000001,
+      "text": " Your likes will help me in getting such free courses."
+    },
+    {
+      "start": 12.280000000000001,
+      "end": 15.6,
+      "text": " In this video, we will make a small project which will be a bookmark website."
+    },
+    {
+      "start": 15.6,
+      "end": 20.240000000000002,
+      "text": " This bookmark website will help you to bring all your favorite websites in one place."
+    },
+    {
+      "start": 20.240000000000002,
+      "end": 22.080000000000002,
+      "text": " And you will be able to use it in actual."
+    },
+    {
+      "start": 22.080000000000002,
+      "end": 23.44,
+      "text": " So let's start quickly."
+    },
+    {
+      "start": 23.44,
+      "end": 26.400000000000002,
+      "text": " Write down in the comment quickly, Sigma batch OP."
+    },
+    {
+      "start": 26.400000000000002,
+      "end": 27.84,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 30.0,
+      "end": 40.4,
+      "text": " So guys, as you can see, I have entered my computer screen."
+    },
+    {
+      "start": 40.4,
+      "end": 43.84,
+      "text": " And if you have not accessed the playlist yet, then you can access it."
+    },
+    {
+      "start": 43.84,
+      "end": 52.8,
+      "text": " One more thing I want to tell you is that if you go to GitHub.com, then you will get the GitHub repo of the Sigma web course."
+    },
+    {
+      "start": 52.8,
+      "end": 55.84,
+      "text": " Now I have made folders for all the videos in it."
+    },
+    {
+      "start": 55.84,
+      "end": 57.68,
+      "text": " And the commit is also made according to different folders."
+    },
+    {
+      "start": 58.48,
+      "end": 62.0,
+      "text": " So you guys must access it so that you get the source code."
+    },
+    {
+      "start": 62.0,
+      "end": 64.24,
+      "text": " I will also put the source code of the video in the description."
+    },
+    {
+      "start": 64.24,
+      "end": 65.84,
+      "text": " So there is no problem."
+    },
+    {
+      "start": 65.84,
+      "end": 69.36,
+      "text": " Now we will make a very basic website today."
+    },
+    {
+      "start": 69.36,
+      "end": 73.36,
+      "text": " But it will be very important for us because it will be our first useful website."
+    },
+    {
+      "start": 73.36,
+      "end": 78.88,
+      "text": " So without taking much time, I will make a new folder in this folder of Sigma web dev."
+    },
+    {
+      "start": 78.88,
+      "end": 82.0,
+      "text": " And I will name it video 4 because it is our fourth video."
+    },
+    {
+      "start": 82.24,
+      "end": 84.0,
+      "text": " So I will make it with the name of video 4."
+    },
+    {
+      "start": 84.0,
+      "end": 86.56,
+      "text": " I will click on the open with code by clicking on the shift right."
+    },
+    {
+      "start": 86.56,
+      "end": 88.56,
+      "text": " So that this folder opens in our VS code."
+    },
+    {
+      "start": 88.56,
+      "end": 91.6,
+      "text": " After doing this, I will do what we have always done."
+    },
+    {
+      "start": 91.6,
+      "end": 98.0,
+      "text": " Index.html, main.css, style.css and script.js"
+    },
+    {
+      "start": 98.0,
+      "end": 99.76,
+      "text": " We usually make these three files."
+    },
+    {
+      "start": 99.76,
+      "end": 101.36,
+      "text": " If I write CSS, I will put it here."
+    },
+    {
+      "start": 101.36,
+      "end": 102.72,
+      "text": " If I write script, I will put it here."
+    },
+    {
+      "start": 102.72,
+      "end": 107.6,
+      "text": " But for now, I will write exclamation mark here and write it in the document."
+    },
+    {
+      "start": 107.6,
+      "end": 109.52,
+      "text": " My bookmarks"
+    },
+    {
+      "start": 109.6,
+      "end": 111.6,
+      "text": " So we are going to make a bookmark website."
+    },
+    {
+      "start": 111.6,
+      "end": 113.6,
+      "text": " And I will write codeway diary here."
+    },
+    {
+      "start": 113.6,
+      "end": 115.6,
+      "text": " So you must have seen such titles."
+    },
+    {
+      "start": 115.6,
+      "end": 117.6,
+      "text": " Now I will write h1 here."
+    },
+    {
+      "start": 117.6,
+      "end": 118.8,
+      "text": " Now what happens with h1?"
+    },
+    {
+      "start": 118.8,
+      "end": 122.08,
+      "text": " You can put a heading from h1 on your web page."
+    },
+    {
+      "start": 122.08,
+      "end": 123.6,
+      "text": " We talked about the basic structure."
+    },
+    {
+      "start": 123.6,
+      "end": 125.6,
+      "text": " We said that it tells that it is an HTML page."
+    },
+    {
+      "start": 125.6,
+      "end": 127.28,
+      "text": " HTML lang is equal to en."
+    },
+    {
+      "start": 127.28,
+      "end": 129.28,
+      "text": " Lang is an attribute and its value is en."
+    },
+    {
+      "start": 129.28,
+      "end": 131.28,
+      "text": " That is, the content of this page is in English."
+    },
+    {
+      "start": 131.28,
+      "end": 132.8,
+      "text": " It tells the search engines."
+    },
+    {
+      "start": 132.8,
+      "end": 135.76,
+      "text": " Or if anyone is sitting with the link of this web page,"
+    },
+    {
+      "start": 135.76,
+      "end": 137.76,
+      "text": " He will know that this web page is in English."
+    },
+    {
+      "start": 137.76,
+      "end": 139.76,
+      "text": " He can parse this web page accordingly."
+    },
+    {
+      "start": 139.76,
+      "end": 143.76,
+      "text": " The browser will also know that your web page is in English."
+    },
+    {
+      "start": 143.76,
+      "end": 145.76,
+      "text": " Now here is the head in which metadata,"
+    },
+    {
+      "start": 145.76,
+      "end": 147.76,
+      "text": " What is the title of the page,"
+    },
+    {
+      "start": 147.76,
+      "end": 149.76,
+      "text": " What CSS is linked,"
+    },
+    {
+      "start": 149.76,
+      "end": 151.76,
+      "text": " All these things are information."
+    },
+    {
+      "start": 151.76,
+      "end": 153.76,
+      "text": " The main content is inside the body."
+    },
+    {
+      "start": 153.76,
+      "end": 155.76,
+      "text": " Now there is a tag inside the body to put a heading."
+    },
+    {
+      "start": 155.76,
+      "end": 157.76,
+      "text": " Its name is h1 and I am going to write my bookmarks on it."
+    },
+    {
+      "start": 157.76,
+      "end": 159.76,
+      "text": " So if I write my bookmarks here,"
+    },
+    {
+      "start": 159.76,
+      "end": 161.76,
+      "text": " So we will write it with h1 tag."
+    },
+    {
+      "start": 161.76,
+      "end": 163.76,
+      "text": " And if I want to make it live here,"
+    },
+    {
+      "start": 163.76,
+      "end": 165.76,
+      "text": " I will click here and then"
+    },
+    {
+      "start": 165.76,
+      "end": 167.76,
+      "text": " I will open it in the browser."
+    },
+    {
+      "start": 167.76,
+      "end": 169.76,
+      "text": " So see how my bookmarks are visible."
+    },
+    {
+      "start": 169.76,
+      "end": 171.76,
+      "text": " Now why should we always use h1?"
+    },
+    {
+      "start": 171.76,
+      "end": 173.76,
+      "text": " Why didn't I write my bookmark directly?"
+    },
+    {
+      "start": 173.76,
+      "end": 175.76,
+      "text": " Because I am telling the browser that"
+    },
+    {
+      "start": 175.76,
+      "end": 177.76,
+      "text": " This is my heading and this is my first level heading."
+    },
+    {
+      "start": 177.76,
+      "end": 179.76,
+      "text": " Now let's say in my bookmarks"
+    },
+    {
+      "start": 179.76,
+      "end": 181.76,
+      "text": " I want to keep two types of bookmarks."
+    },
+    {
+      "start": 181.76,
+      "end": 183.76,
+      "text": " One main bookmark and one secondary bookmark."
+    },
+    {
+      "start": 183.76,
+      "end": 185.76,
+      "text": " So I will use h2."
+    },
+    {
+      "start": 185.76,
+      "end": 187.76,
+      "text": " That is, the second level heading."
+    },
+    {
+      "start": 187.76,
+      "end": 189.76,
+      "text": " So if you have used Microsoft Word,"
+    },
+    {
+      "start": 189.76,
+      "end": 191.76,
+      "text": " Then you will know what h1 and h2 are."
+    },
+    {
+      "start": 191.76,
+      "end": 193.76,
+      "text": " If you don't know, then I will tell you."
+    },
+    {
+      "start": 193.76,
+      "end": 195.76,
+      "text": " h1 is your main level heading."
+    },
+    {
+      "start": 195.76,
+      "end": 197.76,
+      "text": " And the second level heading is from h2."
+    },
+    {
+      "start": 197.76,
+      "end": 199.76,
+      "text": " Let's say I say main bookmarks"
+    },
+    {
+      "start": 199.76,
+      "end": 201.76,
+      "text": " and secondary bookmarks."
+    },
+    {
+      "start": 201.76,
+      "end": 203.76,
+      "text": " Let's say I do something like this."
+    },
+    {
+      "start": 203.76,
+      "end": 205.76,
+      "text": " And here I will press"
+    },
+    {
+      "start": 205.76,
+      "end": 207.76,
+      "text": " Alt, Shift and Down Arrow."
+    },
+    {
+      "start": 207.76,
+      "end": 209.76,
+      "text": " Let me do one thing."
+    },
+    {
+      "start": 209.76,
+      "end": 211.76,
+      "text": " Why don't I turn on screencast mode?"
+    },
+    {
+      "start": 211.76,
+      "end": 213.76,
+      "text": " So what I did here is"
+    },
+    {
+      "start": 213.76,
+      "end": 215.76,
+      "text": " I pressed Alt, Shift and Down Arrow."
+    },
+    {
+      "start": 215.76,
+      "end": 217.76,
+      "text": " So this is a shortcut of VS Code."
+    },
+    {
+      "start": 217.76,
+      "end": 219.76,
+      "text": " I would like to tell you one more shortcut of VS Code."
+    },
+    {
+      "start": 219.76,
+      "end": 221.76,
+      "text": " So you will type it in your keyboard."
+    },
+    {
+      "start": 221.76,
+      "end": 223.76,
+      "text": " And wherever you click, there will be a cursor."
+    },
+    {
+      "start": 223.76,
+      "end": 225.76,
+      "text": " Let's say I click here, there will be only one cursor."
+    },
+    {
+      "start": 225.76,
+      "end": 227.76,
+      "text": " But by pressing Alt,"
+    },
+    {
+      "start": 227.76,
+      "end": 229.76,
+      "text": " If I click somewhere else,"
+    },
+    {
+      "start": 229.76,
+      "end": 231.76,
+      "text": " Cursors will keep coming."
+    },
+    {
+      "start": 231.76,
+      "end": 233.76,
+      "text": " Let's say I want to make all bookmarks"
+    },
+    {
+      "start": 233.76,
+      "end": 235.76,
+      "text": " Code With Harry."
+    },
+    {
+      "start": 235.76,
+      "end": 237.76,
+      "text": " I can write something like this."
+    },
+    {
+      "start": 237.76,
+      "end": 239.76,
+      "text": " How did I do this?"
+    },
+    {
+      "start": 239.76,
+      "end": 241.76,
+      "text": " I clicked here, then I pressed Alt."
+    },
+    {
+      "start": 241.76,
+      "end": 243.76,
+      "text": " And wherever I click, I will get multiple cursors."
+    },
+    {
+      "start": 243.76,
+      "end": 245.76,
+      "text": " Then whatever I type,"
+    },
+    {
+      "start": 245.76,
+      "end": 247.76,
+      "text": " It will come in multiple cursors."
+    },
+    {
+      "start": 247.76,
+      "end": 249.76,
+      "text": " So wherever there are cursors,"
+    },
+    {
+      "start": 249.76,
+      "end": 251.76,
+      "text": " Whatever I type there, it will be visible."
+    },
+    {
+      "start": 251.76,
+      "end": 253.76,
+      "text": " Isn't it fun? Like it."
+    },
+    {
+      "start": 253.76,
+      "end": 255.76,
+      "text": " So I will remove it here."
+    },
+    {
+      "start": 255.76,
+      "end": 257.76,
+      "text": " And you will see that it will be updated."
+    },
+    {
+      "start": 257.76,
+      "end": 259.76,
+      "text": " So this is my main heading."
+    },
+    {
+      "start": 259.76,
+      "end": 261.76,
+      "text": " This is my H2."
+    },
+    {
+      "start": 261.76,
+      "end": 263.76,
+      "text": " Similarly, we have headings from H1 to H2 to H6."
+    },
+    {
+      "start": 263.76,
+      "end": 265.76,
+      "text": " Let's say you gave the main heading."
+    },
+    {
+      "start": 265.76,
+      "end": 267.76,
+      "text": " After the main heading, you gave a secondary heading."
+    },
+    {
+      "start": 267.76,
+      "end": 269.76,
+      "text": " Then you had to give some headings inside it."
+    },
+    {
+      "start": 269.76,
+      "end": 271.76,
+      "text": " And so on. You had to give a lot of subheadings."
+    },
+    {
+      "start": 271.76,
+      "end": 273.76,
+      "text": " Then you can give a heading up to H6."
+    },
+    {
+      "start": 273.76,
+      "end": 275.76,
+      "text": " H6 is more than enough."
+    },
+    {
+      "start": 275.76,
+      "end": 277.76,
+      "text": " Headings have been added up to H6."
+    },
+    {
+      "start": 277.76,
+      "end": 279.76,
+      "text": " You will never need H7."
+    },
+    {
+      "start": 279.76,
+      "end": 281.76,
+      "text": " If we talk about practical life."
+    },
+    {
+      "start": 281.76,
+      "end": 283.76,
+      "text": " And if you have to, you can use H6 repeatedly."
+    },
+    {
+      "start": 283.76,
+      "end": 285.76,
+      "text": " Because it gets so small after H1."
+    },
+    {
+      "start": 285.76,
+      "end": 287.76,
+      "text": " That H6 will be very small for you."
+    },
+    {
+      "start": 287.76,
+      "end": 289.76,
+      "text": " So you don't want it to be so small."
+    },
+    {
+      "start": 289.76,
+      "end": 291.76,
+      "text": " Now what I will do here."
+    },
+    {
+      "start": 291.76,
+      "end": 293.76,
+      "text": " I will replicate it with Alt Shift Down Arrow."
+    },
+    {
+      "start": 293.76,
+      "end": 295.76,
+      "text": " And I will click here."
+    },
+    {
+      "start": 295.76,
+      "end": 297.76,
+      "text": " I will press Alt."
+    },
+    {
+      "start": 297.76,
+      "end": 299.76,
+      "text": " I am telling you all these shortcuts so that your productivity increases."
+    },
+    {
+      "start": 299.76,
+      "end": 301.76,
+      "text": " Now I have put two cursors here and here."
+    },
+    {
+      "start": 301.76,
+      "end": 303.76,
+      "text": " I will press backspace and make it H3."
+    },
+    {
+      "start": 303.76,
+      "end": 305.76,
+      "text": " Then I will click here."
+    },
+    {
+      "start": 305.76,
+      "end": 307.76,
+      "text": " I will press Alt. I will click here. I will make it H4."
+    },
+    {
+      "start": 307.76,
+      "end": 309.76,
+      "text": " And I will click here."
+    },
+    {
+      "start": 309.76,
+      "end": 311.76,
+      "text": " I will click here. I will make it H5."
+    },
+    {
+      "start": 311.76,
+      "end": 313.76,
+      "text": " After that I will click here."
+    },
+    {
+      "start": 313.76,
+      "end": 315.76,
+      "text": " I will click here."
+    },
+    {
+      "start": 315.76,
+      "end": 317.76,
+      "text": " I will make it H6. So it is up to H6."
+    },
+    {
+      "start": 317.76,
+      "end": 319.76,
+      "text": " Now what I will do. I will write here."
+    },
+    {
+      "start": 319.76,
+      "end": 321.76,
+      "text": " Using H1 so that you know."
+    },
+    {
+      "start": 321.76,
+      "end": 323.76,
+      "text": " I will write using here at least."
+    },
+    {
+      "start": 323.76,
+      "end": 325.76,
+      "text": " I will press space. I will write using."
+    },
+    {
+      "start": 325.76,
+      "end": 327.76,
+      "text": " I will write H. And now my work is left."
+    },
+    {
+      "start": 327.76,
+      "end": 331.76,
+      "text": " By clicking. Just write 2, 3, 4, 5 and 6."
+    },
+    {
+      "start": 331.76,
+      "end": 333.76,
+      "text": " Now you can see."
+    },
+    {
+      "start": 333.76,
+      "end": 335.76,
+      "text": " H1 is like this. H2 is like this."
+    },
+    {
+      "start": 335.76,
+      "end": 337.76,
+      "text": " H3 is this small. H4 is this small. H5 is this small."
+    },
+    {
+      "start": 337.76,
+      "end": 339.76,
+      "text": " H6 is this small."
+    },
+    {
+      "start": 339.76,
+      "end": 341.76,
+      "text": " And what will happen if H6 is smaller."
+    },
+    {
+      "start": 341.76,
+      "end": 343.76,
+      "text": " It will end at some point."
+    },
+    {
+      "start": 343.76,
+      "end": 345.76,
+      "text": " So H6 is more than enough."
+    },
+    {
+      "start": 345.76,
+      "end": 347.76,
+      "text": " So I will show you a practical demonstration of this."
+    },
+    {
+      "start": 347.76,
+      "end": 349.76,
+      "text": " For example, this is my HTML tutorial."
+    },
+    {
+      "start": 349.76,
+      "end": 351.76,
+      "text": " So here I have given the main heading. HTML introduction."
+    },
+    {
+      "start": 351.76,
+      "end": 353.76,
+      "text": " After this I have given the word as HTML."
+    },
+    {
+      "start": 353.76,
+      "end": 355.76,
+      "text": " Then I have given the features of HTML."
+    },
+    {
+      "start": 355.76,
+      "end": 357.76,
+      "text": " I gave this from H1. I gave this from H2."
+    },
+    {
+      "start": 357.76,
+      "end": 359.76,
+      "text": " After that if something came in H2."
+    },
+    {
+      "start": 359.76,
+      "end": 361.76,
+      "text": " Then I gave it from H3."
+    },
+    {
+      "start": 361.76,
+      "end": 363.76,
+      "text": " There is something in it."
+    },
+    {
+      "start": 363.76,
+      "end": 365.76,
+      "text": " Like here the term was hypertext and markup language."
+    },
+    {
+      "start": 365.76,
+      "end": 367.76,
+      "text": " This is heading 2."
+    },
+    {
+      "start": 367.76,
+      "end": 369.76,
+      "text": " What is the main heading page? HTML introduction."
+    },
+    {
+      "start": 369.76,
+      "end": 371.76,
+      "text": " After this, all these are headings."
+    },
+    {
+      "start": 371.76,
+      "end": 373.76,
+      "text": " I had to give a quick exercise in this too."
+    },
+    {
+      "start": 373.76,
+      "end": 375.76,
+      "text": " So I used H3 in it too."
+    },
+    {
+      "start": 375.76,
+      "end": 377.76,
+      "text": " Then again it came in H2."
+    },
+    {
+      "start": 377.76,
+      "end": 379.76,
+      "text": " Because it was in it."
+    },
+    {
+      "start": 379.76,
+      "end": 381.76,
+      "text": " So in building the hierarchy,"
+    },
+    {
+      "start": 381.76,
+      "end": 383.76,
+      "text": " H1, H2, H3, H4, H5, H6 are used."
+    },
+    {
+      "start": 383.76,
+      "end": 385.76,
+      "text": " I hope you all understood."
+    },
+    {
+      "start": 385.76,
+      "end": 387.76,
+      "text": " Many people are commenting that you are starting very slow."
+    },
+    {
+      "start": 387.76,
+      "end": 389.76,
+      "text": " I am making this course as a beginner course."
+    },
+    {
+      "start": 389.76,
+      "end": 391.76,
+      "text": " When I tell you HTML,"
+    },
+    {
+      "start": 391.76,
+      "end": 393.76,
+      "text": " Then you will say that it is very easy."
+    },
+    {
+      "start": 393.76,
+      "end": 395.76,
+      "text": " Then I will tell you a little CSL."
+    },
+    {
+      "start": 395.76,
+      "end": 397.76,
+      "text": " Then you will say that this too comes."
+    },
+    {
+      "start": 397.76,
+      "end": 399.76,
+      "text": " Then I will say JavaScript."
+    },
+    {
+      "start": 399.76,
+      "end": 401.76,
+      "text": " Then I will say Bootstrap."
+    },
+    {
+      "start": 401.76,
+      "end": 403.76,
+      "text": " Then you will say that this too will happen."
+    },
+    {
+      "start": 403.76,
+      "end": 405.76,
+      "text": " Then I will say React."
+    },
+    {
+      "start": 405.76,
+      "end": 407.76,
+      "text": " Then you will say what is happening."
+    },
+    {
+      "start": 407.76,
+      "end": 409.76,
+      "text": " Then suppose NodeJS."
+    },
+    {
+      "start": 409.76,
+      "end": 411.76,
+      "text": " Then I take things to MongoDB MySQL."
+    },
+    {
+      "start": 411.76,
+      "end": 413.76,
+      "text": " Then after that"
+    },
+    {
+      "start": 413.76,
+      "end": 415.76,
+      "text": " The level will go up so much."
+    },
+    {
+      "start": 415.76,
+      "end": 417.76,
+      "text": " I said that we will raise the bar like anything."
+    },
+    {
+      "start": 417.76,
+      "end": 419.76,
+      "text": " This is what I meant."
+    },
+    {
+      "start": 419.76,
+      "end": 421.76,
+      "text": " So when we will do React,"
+    },
+    {
+      "start": 421.76,
+      "end": 423.76,
+      "text": " When I will make projects there,"
+    },
+    {
+      "start": 423.76,
+      "end": 425.76,
+      "text": " Then I will ask for their comment."
+    },
+    {
+      "start": 425.76,
+      "end": 427.76,
+      "text": " Tell me what is the level."
+    },
+    {
+      "start": 427.76,
+      "end": 429.76,
+      "text": " So don't talk about the level."
+    },
+    {
+      "start": 429.76,
+      "end": 431.76,
+      "text": " The level is going to rise."
+    },
+    {
+      "start": 431.76,
+      "end": 433.76,
+      "text": " So these are our headings."
+    },
+    {
+      "start": 433.76,
+      "end": 435.76,
+      "text": " If we want to write a paragraph,"
+    },
+    {
+      "start": 435.76,
+      "end": 437.76,
+      "text": " Then you can use P tag."
+    },
+    {
+      "start": 437.76,
+      "end": 439.76,
+      "text": " If you hit P enter,"
+    },
+    {
+      "start": 439.76,
+      "end": 441.76,
+      "text": " This paragraph will come."
+    },
+    {
+      "start": 441.76,
+      "end": 443.76,
+      "text": " Now I will tell you a shortcut trick."
+    },
+    {
+      "start": 443.76,
+      "end": 445.76,
+      "text": " If you want to bring a dummy paragraph,"
+    },
+    {
+      "start": 445.76,
+      "end": 447.76,
+      "text": " Then what will you do?"
+    },
+    {
+      "start": 447.76,
+      "end": 449.76,
+      "text": " You will write lorem here."
+    },
+    {
+      "start": 449.76,
+      "end": 451.76,
+      "text": " I wrote lorem 23."
+    },
+    {
+      "start": 451.76,
+      "end": 453.76,
+      "text": " And here you will see the emmet abbreviation."
+    },
+    {
+      "start": 453.76,
+      "end": 455.76,
+      "text": " It will give me 23 words."
+    },
+    {
+      "start": 455.76,
+      "end": 457.76,
+      "text": " You can click on the view and wrap the word."
+    },
+    {
+      "start": 457.76,
+      "end": 459.76,
+      "text": " Then you will not get a horizontal scroll bar."
+    },
+    {
+      "start": 459.76,
+      "end": 461.76,
+      "text": " So wrap the word view."
+    },
+    {
+      "start": 461.76,
+      "end": 463.76,
+      "text": " Now you see lorem, ipsum, dollar, sit."
+    },
+    {
+      "start": 463.76,
+      "end": 465.76,
+      "text": " Here is a dummy text."
+    },
+    {
+      "start": 465.76,
+      "end": 467.76,
+      "text": " Why do we want dummy text sometimes?"
+    },
+    {
+      "start": 467.76,
+      "end": 469.76,
+      "text": " Because we are making templates."
+    },
+    {
+      "start": 469.76,
+      "end": 471.76,
+      "text": " And we have to fill that template with something."
+    },
+    {
+      "start": 471.76,
+      "end": 473.76,
+      "text": " Suppose you are making a website."
+    },
+    {
+      "start": 473.76,
+      "end": 475.76,
+      "text": " Which looks like OYO rooms."
+    },
+    {
+      "start": 475.76,
+      "end": 477.76,
+      "text": " Now here"
+    },
+    {
+      "start": 477.76,
+      "end": 479.76,
+      "text": " OYO become a member,"
+    },
+    {
+      "start": 479.76,
+      "end": 481.76,
+      "text": " OYO for business,"
+    },
+    {
+      "start": 481.76,
+      "end": 483.76,
+      "text": " I don't have to write anything here."
+    },
+    {
+      "start": 483.76,
+      "end": 485.76,
+      "text": " I have to write something here."
+    },
+    {
+      "start": 485.76,
+      "end": 487.76,
+      "text": " So I will write lorem 7 and enter."
+    },
+    {
+      "start": 487.76,
+      "end": 489.76,
+      "text": " Then I will give it to OYO people."
+    },
+    {
+      "start": 489.76,
+      "end": 491.76,
+      "text": " They will do whatever they want to write."
+    },
+    {
+      "start": 491.76,
+      "end": 493.76,
+      "text": " So here you use it to fill the placeholder."
+    },
+    {
+      "start": 493.76,
+      "end": 495.76,
+      "text": " My plan is that"
+    },
+    {
+      "start": 495.76,
+      "end": 497.76,
+      "text": " We will also make popular website clones."
+    },
+    {
+      "start": 497.76,
+      "end": 499.76,
+      "text": " So that you will know how things work."
+    },
+    {
+      "start": 499.76,
+      "end": 501.76,
+      "text": " This is also a very popular website."
+    },
+    {
+      "start": 501.76,
+      "end": 503.76,
+      "text": " If you have used their services,"
+    },
+    {
+      "start": 503.76,
+      "end": 505.76,
+      "text": " Then tell us in the comment section below."
+    },
+    {
+      "start": 505.76,
+      "end": 507.76,
+      "text": " Now we will see more things."
+    },
+    {
+      "start": 507.76,
+      "end": 509.76,
+      "text": " Like here is a paragraph."
+    },
+    {
+      "start": 509.76,
+      "end": 511.76,
+      "text": " How to style it."
+    },
+    {
+      "start": 511.76,
+      "end": 513.76,
+      "text": " And all these things are done through CSS."
+    },
+    {
+      "start": 513.76,
+      "end": 515.76,
+      "text": " Now in the paragraph,"
+    },
+    {
+      "start": 515.76,
+      "end": 517.76,
+      "text": " When I wrote lorem 23,"
+    },
+    {
+      "start": 517.76,
+      "end": 519.76,
+      "text": " So much text came."
+    },
+    {
+      "start": 519.76,
+      "end": 521.76,
+      "text": " Now I will hit p enter."
+    },
+    {
+      "start": 521.76,
+      "end": 523.76,
+      "text": " If I write lorem 10,"
+    },
+    {
+      "start": 523.76,
+      "end": 525.76,
+      "text": " Only 10 words will come."
+    },
+    {
+      "start": 525.76,
+      "end": 527.76,
+      "text": " And if I want to write lorem 100,"
+    },
+    {
+      "start": 527.76,
+      "end": 529.76,
+      "text": " So this lorem trick is very good."
+    },
+    {
+      "start": 529.76,
+      "end": 531.76,
+      "text": " You will enjoy it."
+    },
+    {
+      "start": 531.76,
+      "end": 533.76,
+      "text": " And whenever we make a popular website clone,"
+    },
+    {
+      "start": 533.76,
+      "end": 535.76,
+      "text": " Like I make a clone of Amazon.in."
+    },
+    {
+      "start": 535.76,
+      "end": 537.76,
+      "text": " I make a clone of Amazon.in."
+    },
+    {
+      "start": 537.76,
+      "end": 539.76,
+      "text": " So here I have to write something."
+    },
+    {
+      "start": 539.76,
+      "end": 541.76,
+      "text": " Now I can't see so much text here."
+    },
+    {
+      "start": 541.76,
+      "end": 543.76,
+      "text": " I have to write 3 words here."
+    },
+    {
+      "start": 543.76,
+      "end": 545.76,
+      "text": " I will not think about makeup products."
+    },
+    {
+      "start": 545.76,
+      "end": 547.76,
+      "text": " I will write lorem 4 here."
+    },
+    {
+      "start": 547.76,
+      "end": 549.76,
+      "text": " I will write lorem 2."
+    },
+    {
+      "start": 549.76,
+      "end": 551.76,
+      "text": " And I will make a template and get ready."
+    },
+    {
+      "start": 551.76,
+      "end": 553.76,
+      "text": " And then whatever is there,"
+    },
+    {
+      "start": 553.76,
+      "end": 555.76,
+      "text": " It will come in my database."
+    },
+    {
+      "start": 555.76,
+      "end": 557.76,
+      "text": " I can bring them."
+    },
+    {
+      "start": 557.76,
+      "end": 559.76,
+      "text": " Many people asked if this course will be job ready."
+    },
+    {
+      "start": 559.76,
+      "end": 561.76,
+      "text": " The answer is yes."
+    },
+    {
+      "start": 561.76,
+      "end": 563.76,
+      "text": " Absolutely, I will make you so that"
+    },
+    {
+      "start": 563.76,
+      "end": 565.76,
+      "text": " You can actually do industry level jobs"
+    },
+    {
+      "start": 565.76,
+      "end": 567.76,
+      "text": " Through the learning of this course."
+    },
+    {
+      "start": 567.76,
+      "end": 569.76,
+      "text": " Now let's talk about the attributes in HTML."
+    },
+    {
+      "start": 569.76,
+      "end": 571.76,
+      "text": " These attributes are in HTML."
+    },
+    {
+      "start": 571.76,
+      "end": 573.76,
+      "text": " Like I used the HTML tag."
+    },
+    {
+      "start": 573.76,
+      "end": 575.76,
+      "text": " Lang is equal to en."
+    },
+    {
+      "start": 575.76,
+      "end": 577.76,
+      "text": " We have not used any attribute in the body."
+    },
+    {
+      "start": 577.76,
+      "end": 579.76,
+      "text": " We have not used any attribute in h1."
+    },
+    {
+      "start": 579.76,
+      "end": 581.76,
+      "text": " We have not used any attribute in p."
+    },
+    {
+      "start": 581.76,
+      "end": 583.76,
+      "text": " But I can use a style attribute in p."
+    },
+    {
+      "start": 583.76,
+      "end": 585.76,
+      "text": " Which is also called inline CSS."
+    },
+    {
+      "start": 585.76,
+      "end": 587.76,
+      "text": " If I make the background color red here."
+    },
+    {
+      "start": 587.76,
+      "end": 589.76,
+      "text": " Like this."
+    },
+    {
+      "start": 589.76,
+      "end": 591.76,
+      "text": " So the background color of this will be red."
+    },
+    {
+      "start": 591.76,
+      "end": 593.76,
+      "text": " This is also called inline CSS."
+    },
+    {
+      "start": 593.76,
+      "end": 595.76,
+      "text": " Through style attribute."
+    },
+    {
+      "start": 595.76,
+      "end": 597.76,
+      "text": " So if you put style is equal to CSS."
+    },
+    {
+      "start": 597.76,
+      "end": 599.76,
+      "text": " First we learned to put CSS here."
+    },
+    {
+      "start": 599.76,
+      "end": 601.76,
+      "text": " But if you put style is equal to."
+    },
+    {
+      "start": 601.76,
+      "end": 603.76,
+      "text": " Then you will get this background red here."
+    },
+    {
+      "start": 603.76,
+      "end": 605.76,
+      "text": " Let me show you."
+    },
+    {
+      "start": 605.76,
+      "end": 607.76,
+      "text": " You got this red background."
+    },
+    {
+      "start": 607.76,
+      "end": 609.76,
+      "text": " I make it teal or this."
+    },
+    {
+      "start": 609.76,
+      "end": 611.76,
+      "text": " This color is looking good."
+    },
+    {
+      "start": 611.76,
+      "end": 613.76,
+      "text": " I can also put style inline."
+    },
+    {
+      "start": 613.76,
+      "end": 615.76,
+      "text": " But when you make industry level websites."
+    },
+    {
+      "start": 615.76,
+      "end": 617.76,
+      "text": " We use inline styles very little."
+    },
+    {
+      "start": 617.76,
+      "end": 619.76,
+      "text": " Because the maintainability is reduced."
+    },
+    {
+      "start": 619.76,
+      "end": 621.76,
+      "text": " Reusability is reduced."
+    },
+    {
+      "start": 621.76,
+      "end": 623.76,
+      "text": " So we want to ship a small bundle on the browser."
+    },
+    {
+      "start": 623.76,
+      "end": 625.76,
+      "text": " And our website is more and more optimized."
+    },
+    {
+      "start": 625.76,
+      "end": 627.76,
+      "text": " That's why we avoid all these things."
+    },
+    {
+      "start": 627.76,
+      "end": 629.76,
+      "text": " But inline CSS has a style tag."
+    },
+    {
+      "start": 629.76,
+      "end": 631.76,
+      "text": " But here style is an attribute."
+    },
+    {
+      "start": 631.76,
+      "end": 633.76,
+      "text": " P is a tag."
+    },
+    {
+      "start": 633.76,
+      "end": 635.76,
+      "text": " P tag has an attribute style."
+    },
+    {
+      "start": 635.76,
+      "end": 637.76,
+      "text": " Through which we can style this element."
+    },
+    {
+      "start": 637.76,
+      "end": 639.76,
+      "text": " We will also learn about many other attributes."
+    },
+    {
+      "start": 639.76,
+      "end": 641.76,
+      "text": " Attributes basically give an element."
+    },
+    {
+      "start": 641.76,
+      "end": 643.76,
+      "text": " Enhanced functionality."
+    },
+    {
+      "start": 643.76,
+      "end": 645.76,
+      "text": " Like we gave a style to this paragraph."
+    },
+    {
+      "start": 645.76,
+      "end": 647.76,
+      "text": " Which was a background color."
+    },
+    {
+      "start": 647.76,
+      "end": 649.76,
+      "text": " To give this background color."
+    },
+    {
+      "start": 649.76,
+      "end": 651.76,
+      "text": " We used style attribute."
+    },
+    {
+      "start": 651.76,
+      "end": 653.76,
+      "text": " In the same way."
+    },
+    {
+      "start": 653.76,
+      "end": 655.76,
+      "text": " To give properties to any tag."
+    },
+    {
+      "start": 655.76,
+      "end": 657.76,
+      "text": " To any element."
+    },
+    {
+      "start": 657.76,
+      "end": 659.76,
+      "text": " We use this kind of attributes."
+    },
+    {
+      "start": 659.76,
+      "end": 661.76,
+      "text": " Like if we talk."
+    },
+    {
+      "start": 661.76,
+      "end": 663.76,
+      "text": " We talked about link."
+    },
+    {
+      "start": 663.76,
+      "end": 665.76,
+      "text": " Link has a relic attribute."
+    },
+    {
+      "start": 665.76,
+      "end": 667.76,
+      "text": " Href has an attribute."
+    },
+    {
+      "start": 667.76,
+      "end": 669.76,
+      "text": " What can we do with this attribute?"
+    },
+    {
+      "start": 669.76,
+      "end": 671.76,
+      "text": " We can put this CSS style sheet."
+    },
+    {
+      "start": 671.76,
+      "end": 673.76,
+      "text": " Like if I say background."
+    },
+    {
+      "start": 673.76,
+      "end": 675.76,
+      "text": " Background color."
+    },
+    {
+      "start": 675.76,
+      "end": 677.76,
+      "text": " I say body first."
+    },
+    {
+      "start": 677.76,
+      "end": 679.76,
+      "text": " What do we need in the body?"
+    },
+    {
+      "start": 679.76,
+      "end": 681.76,
+      "text": " Background color."
+    },
+    {
+      "start": 681.76,
+      "end": 683.76,
+      "text": " And you don't have to worry about it."
+    },
+    {
+      "start": 683.76,
+      "end": 685.76,
+      "text": " Because all this will be told in CSS."
+    },
+    {
+      "start": 685.76,
+      "end": 687.76,
+      "text": " But I am telling you."
+    },
+    {
+      "start": 687.76,
+      "end": 689.76,
+      "text": " I do hot pink."
+    },
+    {
+      "start": 689.76,
+      "end": 691.76,
+      "text": " Another functionality of VS Code."
+    },
+    {
+      "start": 691.76,
+      "end": 693.76,
+      "text": " This ninja technique will be very useful."
+    },
+    {
+      "start": 693.76,
+      "end": 695.76,
+      "text": " Here hover the mouse."
+    },
+    {
+      "start": 695.76,
+      "end": 697.76,
+      "text": " You can choose any color."
+    },
+    {
+      "start": 697.76,
+      "end": 699.76,
+      "text": " Like this."
+    },
+    {
+      "start": 699.76,
+      "end": 701.76,
+      "text": " So you see here."
+    },
+    {
+      "start": 701.76,
+      "end": 703.76,
+      "text": " The background color of my body is this."
+    },
+    {
+      "start": 703.76,
+      "end": 705.76,
+      "text": " How did you like the ninja technique?"
+    },
+    {
+      "start": 705.76,
+      "end": 707.76,
+      "text": " Write in the comment."
+    },
+    {
+      "start": 707.76,
+      "end": 709.76,
+      "text": " Now here."
+    },
+    {
+      "start": 709.76,
+      "end": 711.76,
+      "text": " We have come back to index.html."
+    },
+    {
+      "start": 711.76,
+      "end": 713.76,
+      "text": " I can remove it if I want."
+    },
+    {
+      "start": 713.76,
+      "end": 715.76,
+      "text": " If I comment it out."
+    },
+    {
+      "start": 715.76,
+      "end": 717.76,
+      "text": " The background color was coming from this style sheet."
+    },
+    {
+      "start": 717.76,
+      "end": 719.76,
+      "text": " It was removed."
+    },
+    {
+      "start": 719.76,
+      "end": 721.76,
+      "text": " This background color was coming from inline CSS."
+    },
+    {
+      "start": 721.76,
+      "end": 723.76,
+      "text": " So it was not removed."
+    },
+    {
+      "start": 723.76,
+      "end": 725.76,
+      "text": " I did this style."
+    },
+    {
+      "start": 725.76,
+      "end": 727.76,
+      "text": " Because of which the background color was visible."
+    },
+    {
+      "start": 727.76,
+      "end": 729.76,
+      "text": " Now we are going to make a bookmark."
+    },
+    {
+      "start": 729.76,
+      "end": 731.76,
+      "text": " We are going to make a bookmark manager."
+    },
+    {
+      "start": 731.76,
+      "end": 733.76,
+      "text": " Bookmark manager.html."
+    },
+    {
+      "start": 733.76,
+      "end": 735.76,
+      "text": " And I am making it a separate file."
+    },
+    {
+      "start": 735.76,
+      "end": 737.76,
+      "text": " Because here I have told you."
+    },
+    {
+      "start": 737.76,
+      "end": 739.76,
+      "text": " Different types of headings."
+    },
+    {
+      "start": 739.76,
+      "end": 741.76,
+      "text": " I am going to make a useful bookmark manager."
+    },
+    {
+      "start": 741.76,
+      "end": 743.76,
+      "text": " So I will write here."
+    },
+    {
+      "start": 743.76,
+      "end": 745.76,
+      "text": " Bookmark manager."
+    },
+    {
+      "start": 745.76,
+      "end": 747.76,
+      "text": " Now you will say."
+    },
+    {
+      "start": 747.76,
+      "end": 749.76,
+      "text": " In Chrome, there is a bookmark manager."
+    },
+    {
+      "start": 749.76,
+      "end": 751.76,
+      "text": " Why are you making it?"
+    },
+    {
+      "start": 751.76,
+      "end": 753.76,
+      "text": " Because we have made it."
+    },
+    {
+      "start": 753.76,
+      "end": 755.76,
+      "text": " So you will have a different love for it."
+    },
+    {
+      "start": 755.76,
+      "end": 757.76,
+      "text": " Because you have made it yourself."
+    },
+    {
+      "start": 757.76,
+      "end": 759.76,
+      "text": " Someone made a software."
+    },
+    {
+      "start": 759.76,
+      "end": 761.76,
+      "text": " You bought it from somewhere."
+    },
+    {
+      "start": 761.76,
+      "end": 763.76,
+      "text": " You made a software yourself."
+    },
+    {
+      "start": 763.76,
+      "end": 765.76,
+      "text": " So the software you made yourself."
+    },
+    {
+      "start": 765.76,
+      "end": 767.76,
+      "text": " Now here you can see."
+    },
+    {
+      "start": 767.76,
+      "end": 769.76,
+      "text": " I will write h1 here."
+    },
+    {
+      "start": 769.76,
+      "end": 771.76,
+      "text": " And I will write my bookmarks."
+    },
+    {
+      "start": 771.76,
+      "end": 773.76,
+      "text": " Now I will write h2."
+    },
+    {
+      "start": 773.76,
+      "end": 775.76,
+      "text": " I will write primary bookmarks."
+    },
+    {
+      "start": 775.76,
+      "end": 777.76,
+      "text": " And after this I will write secondary bookmarks."
+    },
+    {
+      "start": 777.76,
+      "end": 779.76,
+      "text": " In fact, if I am here."
+    },
+    {
+      "start": 779.76,
+      "end": 781.76,
+      "text": " In fact, if I am here."
+    },
+    {
+      "start": 781.76,
+      "end": 783.76,
+      "text": " Alt Shift bottom space."
+    },
+    {
+      "start": 783.76,
+      "end": 785.76,
+      "text": " And I write here."
+    },
+    {
+      "start": 785.76,
+      "end": 787.76,
+      "text": " Secondary bookmarks."
+    },
+    {
+      "start": 787.76,
+      "end": 789.76,
+      "text": " So what will happen?"
+    },
+    {
+      "start": 789.76,
+      "end": 791.76,
+      "text": " I can put secondary bookmarks here."
+    },
+    {
+      "start": 791.76,
+      "end": 793.76,
+      "text": " Now what I will do."
+    },
+    {
+      "start": 793.76,
+      "end": 795.76,
+      "text": " I will write google in a paragraph."
+    },
+    {
+      "start": 795.76,
+      "end": 797.76,
+      "text": " Or I write like this."
+    },
+    {
+      "start": 797.76,
+      "end": 799.76,
+      "text": " We will write it from the list."
+    },
+    {
+      "start": 799.76,
+      "end": 801.76,
+      "text": " But in the coming videos."
+    },
+    {
+      "start": 801.76,
+      "end": 803.76,
+      "text": " I will tell you."
+    },
+    {
+      "start": 803.76,
+      "end": 805.76,
+      "text": " How to use the list."
+    },
+    {
+      "start": 805.76,
+      "end": 807.76,
+      "text": " For now, you understand like this."
+    },
+    {
+      "start": 807.76,
+      "end": 809.76,
+      "text": " Now I will enter here."
+    },
+    {
+      "start": 809.76,
+      "end": 811.76,
+      "text": " A has a mandatory attribute."
+    },
+    {
+      "start": 811.76,
+      "end": 813.76,
+      "text": " Href means to click on it."
+    },
+    {
+      "start": 813.76,
+      "end": 815.76,
+      "text": " So I will write href is equal to."
+    },
+    {
+      "start": 815.76,
+      "end": 817.76,
+      "text": " https://www.google.com"
+    },
+    {
+      "start": 817.76,
+      "end": 819.76,
+      "text": " This address will be used."
+    },
+    {
+      "start": 819.76,
+      "end": 821.76,
+      "text": " Whenever someone clicks on open google."
+    },
+    {
+      "start": 821.76,
+      "end": 823.76,
+      "text": " And I will cut this open google."
+    },
+    {
+      "start": 823.76,
+      "end": 825.76,
+      "text": " I will put it here."
+    },
+    {
+      "start": 825.76,
+      "end": 827.76,
+      "text": " The content of the stack will be like this."
+    },
+    {
+      "start": 827.76,
+      "end": 829.76,
+      "text": " And here you can see."
+    },
+    {
+      "start": 829.76,
+      "end": 831.76,
+      "text": " A href is equal to."
+    },
+    {
+      "start": 831.76,
+      "end": 833.76,
+      "text": " This is called anchor tag."
+    },
+    {
+      "start": 833.76,
+      "end": 835.76,
+      "text": " Which helps us to make links."
+    },
+    {
+      "start": 835.76,
+      "end": 837.76,
+      "text": " Now see here."
+    },
+    {
+      "start": 837.76,
+      "end": 839.76,
+      "text": " As soon as I go to bookmark manager.html."
+    },
+    {
+      "start": 841.76,
+      "end": 843.76,
+      "text": " You can see here."
+    },
+    {
+      "start": 843.76,
+      "end": 845.76,
+      "text": " You can see all the bookmarks."
+    },
+    {
+      "start": 845.76,
+      "end": 847.76,
+      "text": " Now I will click on it."
+    },
+    {
+      "start": 847.76,
+      "end": 849.76,
+      "text": " Now you have noticed one thing."
+    },
+    {
+      "start": 849.76,
+      "end": 851.76,
+      "text": " When I did not click on it."
+    },
+    {
+      "start": 851.76,
+      "end": 853.76,
+      "text": " Then its color was blue."
+    },
+    {
+      "start": 853.76,
+      "end": 855.76,
+      "text": " Now I visited it."
+    },
+    {
+      "start": 855.76,
+      "end": 857.76,
+      "text": " So its color changes."
+    },
+    {
+      "start": 857.76,
+      "end": 859.76,
+      "text": " It has been converted to a visited link."
+    },
+    {
+      "start": 859.76,
+      "end": 861.76,
+      "text": " Now I tell you one more thing."
+    },
+    {
+      "start": 861.76,
+      "end": 863.76,
+      "text": " If we want."
+    },
+    {
+      "start": 863.76,
+      "end": 865.76,
+      "text": " To open it in a new tab."
+    },
+    {
+      "start": 865.76,
+      "end": 867.76,
+      "text": " As I am clicking on it."
+    },
+    {
+      "start": 867.76,
+      "end": 869.76,
+      "text": " If you want to open it in a new tab."
+    },
+    {
+      "start": 869.76,
+      "end": 871.76,
+      "text": " Then you have two ways."
+    },
+    {
+      "start": 871.76,
+      "end": 873.76,
+      "text": " Either you can click on the mouse wheel."
+    },
+    {
+      "start": 873.76,
+      "end": 875.76,
+      "text": " Like this."
+    },
+    {
+      "start": 875.76,
+      "end": 877.76,
+      "text": " I will tell you another way."
+    },
+    {
+      "start": 877.76,
+      "end": 879.76,
+      "text": " If you want to open it in a new tab."
+    },
+    {
+      "start": 879.76,
+      "end": 881.76,
+      "text": " Then you can use an attribute."
+    },
+    {
+      "start": 881.76,
+      "end": 883.76,
+      "text": " You can write here."
+    },
+    {
+      "start": 883.76,
+      "end": 885.76,
+      "text": " Target is equal to."
+    },
+    {
+      "start": 885.76,
+      "end": 887.76,
+      "text": " Underscore blank."
+    },
+    {
+      "start": 887.76,
+      "end": 889.76,
+      "text": " And VS code gives you suggestions."
+    },
+    {
+      "start": 889.76,
+      "end": 891.76,
+      "text": " So I wrote it by hitting two enters."
+    },
+    {
+      "start": 891.76,
+      "end": 893.76,
+      "text": " If you write in a cheap editor."
+    },
+    {
+      "start": 893.76,
+      "end": 895.76,
+      "text": " Then according to the quality."
+    },
+    {
+      "start": 895.76,
+      "end": 897.76,
+      "text": " Free is also VS code."
+    },
+    {
+      "start": 897.76,
+      "end": 899.76,
+      "text": " But according to the quality."
+    },
+    {
+      "start": 899.76,
+      "end": 901.76,
+      "text": " If you use a cheap editor."
+    },
+    {
+      "start": 901.76,
+      "end": 903.76,
+      "text": " Then you have to type target is equal to underscore blank."
+    },
+    {
+      "start": 903.76,
+      "end": 905.76,
+      "text": " It is a little painful."
+    },
+    {
+      "start": 905.76,
+      "end": 907.76,
+      "text": " But if you write it in any way."
+    },
+    {
+      "start": 907.76,
+      "end": 909.76,
+      "text": " Now I will click on it."
+    },
+    {
+      "start": 909.76,
+      "end": 911.76,
+      "text": " I am not clicking on the mouse wheel."
+    },
+    {
+      "start": 911.76,
+      "end": 913.76,
+      "text": " I will click on it."
+    },
+    {
+      "start": 913.76,
+      "end": 915.76,
+      "text": " So I can open it like this."
+    },
+    {
+      "start": 915.76,
+      "end": 917.76,
+      "text": " I have written a very simple open google."
+    },
+    {
+      "start": 917.76,
+      "end": 919.76,
+      "text": " If you want."
+    },
+    {
+      "start": 919.76,
+      "end": 921.76,
+      "text": " You can put your favorite website."
+    },
+    {
+      "start": 921.76,
+      "end": 923.76,
+      "text": " You can put your favorite website."
+    },
+    {
+      "start": 923.76,
+      "end": 925.76,
+      "text": " I have put good websites."
+    },
+    {
+      "start": 925.76,
+      "end": 927.76,
+      "text": " Now I will write open facebook."
+    },
+    {
+      "start": 927.76,
+      "end": 929.76,
+      "text": " And here you see www.facebook.com"
+    },
+    {
+      "start": 929.76,
+      "end": 931.76,
+      "text": " And I write here."
+    },
+    {
+      "start": 931.76,
+      "end": 933.76,
+      "text": " Quora.com"
+    },
+    {
+      "start": 933.76,
+      "end": 935.76,
+      "text": " And codewithhari.com"
+    },
+    {
+      "start": 935.76,
+      "end": 937.76,
+      "text": " And then we put here."
+    },
+    {
+      "start": 937.76,
+      "end": 939.76,
+      "text": " Which website should I put?"
+    },
+    {
+      "start": 939.76,
+      "end": 941.76,
+      "text": " Youtube.com"
+    },
+    {
+      "start": 941.76,
+      "end": 943.76,
+      "text": " Let's see if it came here or not."
+    },
+    {
+      "start": 943.76,
+      "end": 945.76,
+      "text": " You have seen one thing."
+    },
+    {
+      "start": 945.76,
+      "end": 947.76,
+      "text": " It is coming in the same line."
+    },
+    {
+      "start": 947.76,
+      "end": 949.76,
+      "text": " So what will you do?"
+    },
+    {
+      "start": 949.76,
+      "end": 951.76,
+      "text": " You will put them in your paragraphs."
+    },
+    {
+      "start": 951.76,
+      "end": 953.76,
+      "text": " This is a very dirty way."
+    },
+    {
+      "start": 953.76,
+      "end": 955.76,
+      "text": " Why am I calling it a dirty way?"
+    },
+    {
+      "start": 955.76,
+      "end": 957.76,
+      "text": " I will tell you later."
+    },
+    {
+      "start": 957.76,
+      "end": 959.76,
+      "text": " But you can enclose it in a paragraph."
+    },
+    {
+      "start": 959.76,
+      "end": 961.76,
+      "text": " And I will press shift."
+    },
+    {
+      "start": 961.76,
+      "end": 963.76,
+      "text": " I will press the right arrow."
+    },
+    {
+      "start": 963.76,
+      "end": 965.76,
+      "text": " Then I will press the end key."
+    },
+    {
+      "start": 965.76,
+      "end": 967.76,
+      "text": " All the cursors will go to the end."
+    },
+    {
+      "start": 967.76,
+      "end": 969.76,
+      "text": " Because if you press the end key on one cursor."
+    },
+    {
+      "start": 969.76,
+      "end": 971.76,
+      "text": " Then it goes to the end."
+    },
+    {
+      "start": 971.76,
+      "end": 973.76,
+      "text": " Now I have used this shortcut a lot."
+    },
+    {
+      "start": 973.76,
+      "end": 975.76,
+      "text": " And many of you will be like this."
+    },
+    {
+      "start": 975.76,
+      "end": 977.76,
+      "text": " But what I did is."
+    },
+    {
+      "start": 977.76,
+      "end": 979.76,
+      "text": " I used the functionality of VS Code."
+    },
+    {
+      "start": 979.76,
+      "end": 981.76,
+      "text": " Multiple cursor functionality."
+    },
+    {
+      "start": 981.76,
+      "end": 983.76,
+      "text": " I brought multiple cursors by pressing alt."
+    },
+    {
+      "start": 983.76,
+      "end": 985.76,
+      "text": " And then I used it."
+    },
+    {
+      "start": 985.76,
+      "end": 987.76,
+      "text": " This is not a good way to use paragraphs."
+    },
+    {
+      "start": 987.76,
+      "end": 989.76,
+      "text": " We never make lists."
+    },
+    {
+      "start": 989.76,
+      "end": 991.76,
+      "text": " We make lists by using lists."
+    },
+    {
+      "start": 991.76,
+      "end": 993.76,
+      "text": " But because we have not read the list."
+    },
+    {
+      "start": 993.76,
+      "end": 995.76,
+      "text": " So we are using paragraphs."
+    },
+    {
+      "start": 995.76,
+      "end": 997.76,
+      "text": " And what we have not visited is blue."
+    },
+    {
+      "start": 997.76,
+      "end": 999.76,
+      "text": " We visited facebook."
+    },
+    {
+      "start": 999.76,
+      "end": 1001.76,
+      "text": " Its color also became purple."
+    },
+    {
+      "start": 1001.76,
+      "end": 1003.76,
+      "text": " Now these are your primary bookmarks."
+    },
+    {
+      "start": 1003.76,
+      "end": 1005.76,
+      "text": " Now which bookmarks will be yours?"
+    },
+    {
+      "start": 1005.76,
+      "end": 1007.76,
+      "text": " We put two secondary bookmarks."
+    },
+    {
+      "start": 1007.76,
+      "end": 1009.76,
+      "text": " Suppose your secondary bookmarks are those."
+    },
+    {
+      "start": 1009.76,
+      "end": 1011.76,
+      "text": " Which you visit sometimes."
+    },
+    {
+      "start": 1011.76,
+      "end": 1013.76,
+      "text": " Follow wikipedia.com."
+    },
+    {
+      "start": 1013.76,
+      "end": 1015.76,
+      "text": " And suppose stackoverflow.com."
+    },
+    {
+      "start": 1015.76,
+      "end": 1017.76,
+      "text": " We will write the spelling correctly."
+    },
+    {
+      "start": 1017.76,
+      "end": 1019.76,
+      "text": " Stackoverflow."
+    },
+    {
+      "start": 1019.76,
+      "end": 1021.76,
+      "text": " We will capitalize Stackoverflow."
+    },
+    {
+      "start": 1021.76,
+      "end": 1023.76,
+      "text": " And now you see here in secondary bookmarks."
+    },
+    {
+      "start": 1023.76,
+      "end": 1025.76,
+      "text": " Your wikipedia and stackoverflow have come."
+    },
+    {
+      "start": 1025.76,
+      "end": 1027.76,
+      "text": " So this has become your bookmark manager."
+    },
+    {
+      "start": 1027.76,
+      "end": 1029.76,
+      "text": " And you can make this bookmark manager even better."
+    },
+    {
+      "start": 1029.76,
+      "end": 1031.76,
+      "text": " We will learn styling from CSS."
+    },
+    {
+      "start": 1031.76,
+      "end": 1033.76,
+      "text": " So don't worry."
+    },
+    {
+      "start": 1033.76,
+      "end": 1035.76,
+      "text": " Don't say that it looks ugly."
+    },
+    {
+      "start": 1035.76,
+      "end": 1037.76,
+      "text": " Don't worry about that."
+    },
+    {
+      "start": 1037.76,
+      "end": 1039.76,
+      "text": " Because we will do styling in the coming time."
+    },
+    {
+      "start": 1039.76,
+      "end": 1041.76,
+      "text": " We will talk about all those things."
+    },
+    {
+      "start": 1041.76,
+      "end": 1043.76,
+      "text": " For now, your bookmark looks like this."
+    },
+    {
+      "start": 1043.76,
+      "end": 1045.76,
+      "text": " Bookmark manager code with Harry is your title."
+    },
+    {
+      "start": 1045.76,
+      "end": 1047.76,
+      "text": " And I also write it in h1."
+    },
+    {
+      "start": 1047.76,
+      "end": 1049.76,
+      "text": " So both will be the same."
+    },
+    {
+      "start": 1049.76,
+      "end": 1051.76,
+      "text": " Our title and h1 will be the same."
+    },
+    {
+      "start": 1051.76,
+      "end": 1053.76,
+      "text": " My bookmarks code with Harry will also be written here."
+    },
+    {
+      "start": 1053.76,
+      "end": 1055.76,
+      "text": " So this way you can make a bookmark manager."
+    },
+    {
+      "start": 1055.76,
+      "end": 1057.76,
+      "text": " You can actually use it."
+    },
+    {
+      "start": 1057.76,
+      "end": 1059.76,
+      "text": " Now if you save it in this way."
+    },
+    {
+      "start": 1059.76,
+      "end": 1061.76,
+      "text": " You can copy this and put it on your desktop."
+    },
+    {
+      "start": 1061.76,
+      "end": 1063.76,
+      "text": " Whenever you want to open a website."
+    },
+    {
+      "start": 1063.76,
+      "end": 1065.76,
+      "text": " You just double click it."
+    },
+    {
+      "start": 1065.76,
+      "end": 1067.76,
+      "text": " If it opens with double click vs code."
+    },
+    {
+      "start": 1067.76,
+      "end": 1069.76,
+      "text": " Then you have to do right click."
+    },
+    {
+      "start": 1069.76,
+      "end": 1071.76,
+      "text": " Open with."
+    },
+    {
+      "start": 1071.76,
+      "end": 1073.76,
+      "text": " Choose another app."
+    },
+    {
+      "start": 1073.76,
+      "end": 1075.76,
+      "text": " And then you have to choose google chrome."
+    },
+    {
+      "start": 1075.76,
+      "end": 1077.76,
+      "text": " Always."
+    },
+    {
+      "start": 1077.76,
+      "end": 1079.76,
+      "text": " I will choose google chrome."
+    },
+    {
+      "start": 1079.76,
+      "end": 1081.76,
+      "text": " And I will always."
+    },
+    {
+      "start": 1081.76,
+      "end": 1083.76,
+      "text": " So whenever I double click, it will open with google chrome."
+    },
+    {
+      "start": 1083.76,
+      "end": 1085.76,
+      "text": " So this was our bookmark manager."
+    },
+    {
+      "start": 1085.76,
+      "end": 1087.76,
+      "text": " I hope you liked it."
+    },
+    {
+      "start": 1087.76,
+      "end": 1089.76,
+      "text": " I have a request."
+    },
+    {
+      "start": 1089.76,
+      "end": 1091.76,
+      "text": " Today our 4 videos are completed."
+    },
+    {
+      "start": 1091.76,
+      "end": 1093.76,
+      "text": " So if you liked this course."
+    },
+    {
+      "start": 1093.76,
+      "end": 1095.76,
+      "text": " I want you to share it with your friends."
+    },
+    {
+      "start": 1095.76,
+      "end": 1097.76,
+      "text": " I know very few people will share."
+    },
+    {
+      "start": 1097.76,
+      "end": 1099.76,
+      "text": " But if you do."
+    },
+    {
+      "start": 1099.76,
+      "end": 1101.76,
+      "text": " Then I will try to bring more courses like this."
+    },
+    {
+      "start": 1101.76,
+      "end": 1103.76,
+      "text": " Many people are shocked."
+    },
+    {
+      "start": 1103.76,
+      "end": 1105.76,
+      "text": " How is this course free?"
+    },
+    {
+      "start": 1105.76,
+      "end": 1107.76,
+      "text": " How will you earn?"
+    },
+    {
+      "start": 1107.76,
+      "end": 1109.76,
+      "text": " I will find some other ways to make more money."
+    },
+    {
+      "start": 1109.76,
+      "end": 1111.76,
+      "text": " But the thing is."
+    },
+    {
+      "start": 1111.76,
+      "end": 1113.76,
+      "text": " I am going to mark this course as the best course."
+    },
+    {
+      "start": 1113.76,
+      "end": 1115.76,
+      "text": " With everything."
+    },
+    {
+      "start": 1115.76,
+      "end": 1117.76,
+      "text": " I will take less time to teach you."
+    },
+    {
+      "start": 1117.76,
+      "end": 1119.76,
+      "text": " Many people are upset with me."
+    },
+    {
+      "start": 1119.76,
+      "end": 1121.76,
+      "text": " Many companies are upset with me."
+    },
+    {
+      "start": 1121.76,
+      "end": 1123.76,
+      "text": " They said that they launch this course as a paid course."
+    },
+    {
+      "start": 1123.76,
+      "end": 1125.76,
+      "text": " I will not take names."
+    },
+    {
+      "start": 1125.76,
+      "end": 1127.76,
+      "text": " But many companies are upset with me."
+    },
+    {
+      "start": 1127.76,
+      "end": 1129.76,
+      "text": " They said that they launch this course as a paid course."
+    },
+    {
+      "start": 1129.76,
+      "end": 1131.76,
+      "text": " You will regret your decision."
+    },
+    {
+      "start": 1131.76,
+      "end": 1133.76,
+      "text": " But hopefully I will not regret my decision."
+    },
+    {
+      "start": 1133.76,
+      "end": 1135.76,
+      "text": " I will earn money in other ways."
+    },
+    {
+      "start": 1135.76,
+      "end": 1137.76,
+      "text": " And I will teach you."
+    },
+    {
+      "start": 1137.76,
+      "end": 1139.76,
+      "text": " How you can earn money through web development."
+    },
+    {
+      "start": 1139.76,
+      "end": 1141.76,
+      "text": " With that said."
+    },
+    {
+      "start": 1141.76,
+      "end": 1143.76,
+      "text": " I will put the source code in the description."
+    },
+    {
+      "start": 1143.76,
+      "end": 1145.76,
+      "text": " You can take it from the repository."
+    },
+    {
+      "start": 1145.76,
+      "end": 1147.76,
+      "text": " That's all for now."
+    },
+    {
+      "start": 1147.76,
+      "end": 1149.76,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "start": 1149.76,
+      "end": 1151.76,
+      "text": " I will see you next time."
+    },
+    {
+      "start": 1173.76,
+      "end": 1175.76,
+      "text": " Thank you for watching it."
+    }
+  ],
+  "full_text": "In today's video, I will tell you about heading and paragraphs. Along with that, I will also tell you about anchor text. If you have found this course awesome till now, then do like this video. Your likes will help me in getting such free courses. In this video, we will make a small project which will be a bookmark website. This bookmark website will help you to bring all your favorite websites in one place. And you will be able to use it in actual. So let's start quickly. Write down in the comment quickly, Sigma batch OP. Let's roll the intro. So guys, as you can see, I have entered my computer screen. And if you have not accessed the playlist yet, then you can access it. One more thing I want to tell you is that if you go to GitHub.com, then you will get the GitHub repo of the Sigma web course. Now I have made folders for all the videos in it. And the commit is also made according to different folders. So you guys must access it so that you get the source code. I will also put the source code of the video in the description. So there is no problem. Now we will make a very basic website today. But it will be very important for us because it will be our first useful website. So without taking much time, I will make a new folder in this folder of Sigma web dev. And I will name it video 4 because it is our fourth video. So I will make it with the name of video 4. I will click on the open with code by clicking on the shift right. So that this folder opens in our VS code. After doing this, I will do what we have always done. Index.html, main.css, style.css and script.js We usually make these three files. If I write CSS, I will put it here. If I write script, I will put it here. But for now, I will write exclamation mark here and write it in the document. My bookmarks So we are going to make a bookmark website. And I will write codeway diary here. So you must have seen such titles. Now I will write h1 here. Now what happens with h1? You can put a heading from h1 on your web page. We talked about the basic structure. We said that it tells that it is an HTML page. HTML lang is equal to en. Lang is an attribute and its value is en. That is, the content of this page is in English. It tells the search engines. Or if anyone is sitting with the link of this web page, He will know that this web page is in English. He can parse this web page accordingly. The browser will also know that your web page is in English. Now here is the head in which metadata, What is the title of the page, What CSS is linked, All these things are information. The main content is inside the body. Now there is a tag inside the body to put a heading. Its name is h1 and I am going to write my bookmarks on it. So if I write my bookmarks here, So we will write it with h1 tag. And if I want to make it live here, I will click here and then I will open it in the browser. So see how my bookmarks are visible. Now why should we always use h1? Why didn't I write my bookmark directly? Because I am telling the browser that This is my heading and this is my first level heading. Now let's say in my bookmarks I want to keep two types of bookmarks. One main bookmark and one secondary bookmark. So I will use h2. That is, the second level heading. So if you have used Microsoft Word, Then you will know what h1 and h2 are. If you don't know, then I will tell you. h1 is your main level heading. And the second level heading is from h2. Let's say I say main bookmarks and secondary bookmarks. Let's say I do something like this. And here I will press Alt, Shift and Down Arrow. Let me do one thing. Why don't I turn on screencast mode? So what I did here is I pressed Alt, Shift and Down Arrow. So this is a shortcut of VS Code. I would like to tell you one more shortcut of VS Code. So you will type it in your keyboard. And wherever you click, there will be a cursor. Let's say I click here, there will be only one cursor. But by pressing Alt, If I click somewhere else, Cursors will keep coming. Let's say I want to make all bookmarks Code With Harry. I can write something like this. How did I do this? I clicked here, then I pressed Alt. And wherever I click, I will get multiple cursors. Then whatever I type, It will come in multiple cursors. So wherever there are cursors, Whatever I type there, it will be visible. Isn't it fun? Like it. So I will remove it here. And you will see that it will be updated. So this is my main heading. This is my H2. Similarly, we have headings from H1 to H2 to H6. Let's say you gave the main heading. After the main heading, you gave a secondary heading. Then you had to give some headings inside it. And so on. You had to give a lot of subheadings. Then you can give a heading up to H6. H6 is more than enough. Headings have been added up to H6. You will never need H7. If we talk about practical life. And if you have to, you can use H6 repeatedly. Because it gets so small after H1. That H6 will be very small for you. So you don't want it to be so small. Now what I will do here. I will replicate it with Alt Shift Down Arrow. And I will click here. I will press Alt. I am telling you all these shortcuts so that your productivity increases. Now I have put two cursors here and here. I will press backspace and make it H3. Then I will click here. I will press Alt. I will click here. I will make it H4. And I will click here. I will click here. I will make it H5. After that I will click here. I will click here. I will make it H6. So it is up to H6. Now what I will do. I will write here. Using H1 so that you know. I will write using here at least. I will press space. I will write using. I will write H. And now my work is left. By clicking. Just write 2, 3, 4, 5 and 6. Now you can see. H1 is like this. H2 is like this. H3 is this small. H4 is this small. H5 is this small. H6 is this small. And what will happen if H6 is smaller. It will end at some point. So H6 is more than enough. So I will show you a practical demonstration of this. For example, this is my HTML tutorial. So here I have given the main heading. HTML introduction. After this I have given the word as HTML. Then I have given the features of HTML. I gave this from H1. I gave this from H2. After that if something came in H2. Then I gave it from H3. There is something in it. Like here the term was hypertext and markup language. This is heading 2. What is the main heading page? HTML introduction. After this, all these are headings. I had to give a quick exercise in this too. So I used H3 in it too. Then again it came in H2. Because it was in it. So in building the hierarchy, H1, H2, H3, H4, H5, H6 are used. I hope you all understood. Many people are commenting that you are starting very slow. I am making this course as a beginner course. When I tell you HTML, Then you will say that it is very easy. Then I will tell you a little CSL. Then you will say that this too comes. Then I will say JavaScript. Then I will say Bootstrap. Then you will say that this too will happen. Then I will say React. Then you will say what is happening. Then suppose NodeJS. Then I take things to MongoDB MySQL. Then after that The level will go up so much. I said that we will raise the bar like anything. This is what I meant. So when we will do React, When I will make projects there, Then I will ask for their comment. Tell me what is the level. So don't talk about the level. The level is going to rise. So these are our headings. If we want to write a paragraph, Then you can use P tag. If you hit P enter, This paragraph will come. Now I will tell you a shortcut trick. If you want to bring a dummy paragraph, Then what will you do? You will write lorem here. I wrote lorem 23. And here you will see the emmet abbreviation. It will give me 23 words. You can click on the view and wrap the word. Then you will not get a horizontal scroll bar. So wrap the word view. Now you see lorem, ipsum, dollar, sit. Here is a dummy text. Why do we want dummy text sometimes? Because we are making templates. And we have to fill that template with something. Suppose you are making a website. Which looks like OYO rooms. Now here OYO become a member, OYO for business, I don't have to write anything here. I have to write something here. So I will write lorem 7 and enter. Then I will give it to OYO people. They will do whatever they want to write. So here you use it to fill the placeholder. My plan is that We will also make popular website clones. So that you will know how things work. This is also a very popular website. If you have used their services, Then tell us in the comment section below. Now we will see more things. Like here is a paragraph. How to style it. And all these things are done through CSS. Now in the paragraph, When I wrote lorem 23, So much text came. Now I will hit p enter. If I write lorem 10, Only 10 words will come. And if I want to write lorem 100, So this lorem trick is very good. You will enjoy it. And whenever we make a popular website clone, Like I make a clone of Amazon.in. I make a clone of Amazon.in. So here I have to write something. Now I can't see so much text here. I have to write 3 words here. I will not think about makeup products. I will write lorem 4 here. I will write lorem 2. And I will make a template and get ready. And then whatever is there, It will come in my database. I can bring them. Many people asked if this course will be job ready. The answer is yes. Absolutely, I will make you so that You can actually do industry level jobs Through the learning of this course. Now let's talk about the attributes in HTML. These attributes are in HTML. Like I used the HTML tag. Lang is equal to en. We have not used any attribute in the body. We have not used any attribute in h1. We have not used any attribute in p. But I can use a style attribute in p. Which is also called inline CSS. If I make the background color red here. Like this. So the background color of this will be red. This is also called inline CSS. Through style attribute. So if you put style is equal to CSS. First we learned to put CSS here. But if you put style is equal to. Then you will get this background red here. Let me show you. You got this red background. I make it teal or this. This color is looking good. I can also put style inline. But when you make industry level websites. We use inline styles very little. Because the maintainability is reduced. Reusability is reduced. So we want to ship a small bundle on the browser. And our website is more and more optimized. That's why we avoid all these things. But inline CSS has a style tag. But here style is an attribute. P is a tag. P tag has an attribute style. Through which we can style this element. We will also learn about many other attributes. Attributes basically give an element. Enhanced functionality. Like we gave a style to this paragraph. Which was a background color. To give this background color. We used style attribute. In the same way. To give properties to any tag. To any element. We use this kind of attributes. Like if we talk. We talked about link. Link has a relic attribute. Href has an attribute. What can we do with this attribute? We can put this CSS style sheet. Like if I say background. Background color. I say body first. What do we need in the body? Background color. And you don't have to worry about it. Because all this will be told in CSS. But I am telling you. I do hot pink. Another functionality of VS Code. This ninja technique will be very useful. Here hover the mouse. You can choose any color. Like this. So you see here. The background color of my body is this. How did you like the ninja technique? Write in the comment. Now here. We have come back to index.html. I can remove it if I want. If I comment it out. The background color was coming from this style sheet. It was removed. This background color was coming from inline CSS. So it was not removed. I did this style. Because of which the background color was visible. Now we are going to make a bookmark. We are going to make a bookmark manager. Bookmark manager.html. And I am making it a separate file. Because here I have told you. Different types of headings. I am going to make a useful bookmark manager. So I will write here. Bookmark manager. Now you will say. In Chrome, there is a bookmark manager. Why are you making it? Because we have made it. So you will have a different love for it. Because you have made it yourself. Someone made a software. You bought it from somewhere. You made a software yourself. So the software you made yourself. Now here you can see. I will write h1 here. And I will write my bookmarks. Now I will write h2. I will write primary bookmarks. And after this I will write secondary bookmarks. In fact, if I am here. In fact, if I am here. Alt Shift bottom space. And I write here. Secondary bookmarks. So what will happen? I can put secondary bookmarks here. Now what I will do. I will write google in a paragraph. Or I write like this. We will write it from the list. But in the coming videos. I will tell you. How to use the list. For now, you understand like this. Now I will enter here. A has a mandatory attribute. Href means to click on it. So I will write href is equal to. https://www.google.com This address will be used. Whenever someone clicks on open google. And I will cut this open google. I will put it here. The content of the stack will be like this. And here you can see. A href is equal to. This is called anchor tag. Which helps us to make links. Now see here. As soon as I go to bookmark manager.html. You can see here. You can see all the bookmarks. Now I will click on it. Now you have noticed one thing. When I did not click on it. Then its color was blue. Now I visited it. So its color changes. It has been converted to a visited link. Now I tell you one more thing. If we want. To open it in a new tab. As I am clicking on it. If you want to open it in a new tab. Then you have two ways. Either you can click on the mouse wheel. Like this. I will tell you another way. If you want to open it in a new tab. Then you can use an attribute. You can write here. Target is equal to. Underscore blank. And VS code gives you suggestions. So I wrote it by hitting two enters. If you write in a cheap editor. Then according to the quality. Free is also VS code. But according to the quality. If you use a cheap editor. Then you have to type target is equal to underscore blank. It is a little painful. But if you write it in any way. Now I will click on it. I am not clicking on the mouse wheel. I will click on it. So I can open it like this. I have written a very simple open google. If you want. You can put your favorite website. You can put your favorite website. I have put good websites. Now I will write open facebook. And here you see www.facebook.com And I write here. Quora.com And codewithhari.com And then we put here. Which website should I put? Youtube.com Let's see if it came here or not. You have seen one thing. It is coming in the same line. So what will you do? You will put them in your paragraphs. This is a very dirty way. Why am I calling it a dirty way? I will tell you later. But you can enclose it in a paragraph. And I will press shift. I will press the right arrow. Then I will press the end key. All the cursors will go to the end. Because if you press the end key on one cursor. Then it goes to the end. Now I have used this shortcut a lot. And many of you will be like this. But what I did is. I used the functionality of VS Code. Multiple cursor functionality. I brought multiple cursors by pressing alt. And then I used it. This is not a good way to use paragraphs. We never make lists. We make lists by using lists. But because we have not read the list. So we are using paragraphs. And what we have not visited is blue. We visited facebook. Its color also became purple. Now these are your primary bookmarks. Now which bookmarks will be yours? We put two secondary bookmarks. Suppose your secondary bookmarks are those. Which you visit sometimes. Follow wikipedia.com. And suppose stackoverflow.com. We will write the spelling correctly. Stackoverflow. We will capitalize Stackoverflow. And now you see here in secondary bookmarks. Your wikipedia and stackoverflow have come. So this has become your bookmark manager. And you can make this bookmark manager even better. We will learn styling from CSS. So don't worry. Don't say that it looks ugly. Don't worry about that. Because we will do styling in the coming time. We will talk about all those things. For now, your bookmark looks like this. Bookmark manager code with Harry is your title. And I also write it in h1. So both will be the same. Our title and h1 will be the same. My bookmarks code with Harry will also be written here. So this way you can make a bookmark manager. You can actually use it. Now if you save it in this way. You can copy this and put it on your desktop. Whenever you want to open a website. You just double click it. If it opens with double click vs code. Then you have to do right click. Open with. Choose another app. And then you have to choose google chrome. Always. I will choose google chrome. And I will always. So whenever I double click, it will open with google chrome. So this was our bookmark manager. I hope you liked it. I have a request. Today our 4 videos are completed. So if you liked this course. I want you to share it with your friends. I know very few people will share. But if you do. Then I will try to bring more courses like this. Many people are shocked. How is this course free? How will you earn? I will find some other ways to make more money. But the thing is. I am going to mark this course as the best course. With everything. I will take less time to teach you. Many people are upset with me. Many companies are upset with me. They said that they launch this course as a paid course. I will not take names. But many companies are upset with me. They said that they launch this course as a paid course. You will regret your decision. But hopefully I will not regret my decision. I will earn money in other ways. And I will teach you. How you can earn money through web development. With that said. I will put the source code in the description. You can take it from the repository. That's all for now. Thank you so much for watching this video. I will see you next time. Thank you for watching it."
+}

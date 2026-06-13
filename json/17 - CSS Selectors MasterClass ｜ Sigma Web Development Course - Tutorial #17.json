@@ -1,0 +1,1400 @@
+{
+  "chunks": [
+    {
+      "start": 0.0,
+      "end": 8.700000000000001,
+      "text": " Guys, we talked about selectors in CSS and we said that selectors are used to select an element on which style is going to be applied."
+    },
+    {
+      "start": 8.700000000000001,
+      "end": 14.3,
+      "text": " Now, what kind of elements can we apply style on and how can we select those elements?"
+    },
+    {
+      "start": 14.3,
+      "end": 20.0,
+      "text": " For example, element with an id, element with a class, we can target the element by its name."
+    },
+    {
+      "start": 20.0,
+      "end": 27.2,
+      "text": " And we can also decide that if there is a particular type of element in a particular type of element, then only the styling is applied."
+    },
+    {
+      "start": 27.2,
+      "end": 32.4,
+      "text": " I will explain the rules of applying styling in this video and will explain selectors to you."
+    },
+    {
+      "start": 32.4,
+      "end": 36.1,
+      "text": " If you are enjoying this course, then do write sigma patch opi in the comment section below."
+    },
+    {
+      "start": 36.1,
+      "end": 39.0,
+      "text": " We have to maintain high energy throughout the course."
+    },
+    {
+      "start": 39.0,
+      "end": 41.8,
+      "text": " I want to give you a heads up that this video is very important."
+    },
+    {
+      "start": 41.8,
+      "end": 44.0,
+      "text": " This is a very important video of CSS."
+    },
+    {
+      "start": 44.0,
+      "end": 45.6,
+      "text": " So increase your excitement."
+    },
+    {
+      "start": 45.6,
+      "end": 47.1,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "start": 47.1,
+      "end": 48.6,
+      "text": " Let's roll the intro."
+    },
+    {
+      "start": 48.6,
+      "end": 62.7,
+      "text": " Alright guys, so I have come to my computer screen and the first thing I am going to do is to make a folder of video 17."
+    },
+    {
+      "start": 62.7,
+      "end": 67.8,
+      "text": " And video 17 is one of the most important videos of CSS."
+    },
+    {
+      "start": 67.8,
+      "end": 72.7,
+      "text": " Because if you understand how selectors work, then your work will be very easy."
+    },
+    {
+      "start": 72.7,
+      "end": 75.8,
+      "text": " So I will make it here with the name video 17."
+    },
+    {
+      "start": 76.0,
+      "end": 78.0,
+      "text": " I will make it here."
+    },
+    {
+      "start": 78.0,
+      "end": 81.5,
+      "text": " And I am going to use the internal CSS here."
+    },
+    {
+      "start": 81.5,
+      "end": 83.0,
+      "text": " I will not make it in the style sheet."
+    },
+    {
+      "start": 83.0,
+      "end": 86.7,
+      "text": " So that you can see how I am doing whatever I am doing."
+    },
+    {
+      "start": 86.7,
+      "end": 88.8,
+      "text": " And here I will do a lot of things."
+    },
+    {
+      "start": 88.8,
+      "end": 90.0,
+      "text": " I will turn on Word Wrap."
+    },
+    {
+      "start": 90.0,
+      "end": 91.2,
+      "text": " I will turn on Screencast Mode."
+    },
+    {
+      "start": 91.2,
+      "end": 93.8,
+      "text": " So that whatever button I press, you will know."
+    },
+    {
+      "start": 93.8,
+      "end": 97.0,
+      "text": " And I will write CSS selectors here."
+    },
+    {
+      "start": 97.0,
+      "end": 99.0,
+      "text": " And I will make a div here."
+    },
+    {
+      "start": 99.0,
+      "end": 101.0,
+      "text": " And I made a simple div here."
+    },
+    {
+      "start": 101.0,
+      "end": 103.0,
+      "text": " I wrote I am a div here."
+    },
+    {
+      "start": 103.2,
+      "end": 107.2,
+      "text": " Guys, if you have not accessed it yet, then do play the playlist of Sigma Web Development."
+    },
+    {
+      "start": 107.2,
+      "end": 109.2,
+      "text": " And the source code is getting updated."
+    },
+    {
+      "start": 109.2,
+      "end": 112.2,
+      "text": " So you should not have any tension in that regard."
+    },
+    {
+      "start": 112.2,
+      "end": 115.7,
+      "text": " Now what I am going to do here is a very simple thing."
+    },
+    {
+      "start": 115.7,
+      "end": 116.7,
+      "text": " I will preview it first."
+    },
+    {
+      "start": 116.7,
+      "end": 119.7,
+      "text": " And I want to make the background of this div red."
+    },
+    {
+      "start": 119.7,
+      "end": 123.7,
+      "text": " Now you will say why do you want to make the background of this div red."
+    },
+    {
+      "start": 123.7,
+      "end": 125.7,
+      "text": " Because I want to know how much space this div is taking."
+    },
+    {
+      "start": 125.7,
+      "end": 127.7,
+      "text": " That's why I want to make it red."
+    },
+    {
+      "start": 127.7,
+      "end": 132.7,
+      "text": " So because I want to make it red, I will simply give the background of this div red."
+    },
+    {
+      "start": 133.39999999999998,
+      "end": 135.39999999999998,
+      "text": " I will put a style tag here."
+    },
+    {
+      "start": 135.39999999999998,
+      "end": 142.39999999999998,
+      "text": " I will say that the background of the div should be red."
+    },
+    {
+      "start": 142.39999999999998,
+      "end": 145.39999999999998,
+      "text": " Now this is our property and value."
+    },
+    {
+      "start": 145.39999999999998,
+      "end": 148.39999999999998,
+      "text": " I will tell you about other properties and values."
+    },
+    {
+      "start": 148.39999999999998,
+      "end": 151.39999999999998,
+      "text": " But for now, you understand that this is a property and this is a value."
+    },
+    {
+      "start": 151.39999999999998,
+      "end": 155.39999999999998,
+      "text": " So what I did here was an element selector."
+    },
+    {
+      "start": 155.39999999999998,
+      "end": 158.39999999999998,
+      "text": " So I write here element selector."
+    },
+    {
+      "start": 158.39999999999998,
+      "end": 160.39999999999998,
+      "text": " And I will comment it here."
+    },
+    {
+      "start": 161.1,
+      "end": 163.1,
+      "text": " So here I will write a comment."
+    },
+    {
+      "start": 163.1,
+      "end": 165.1,
+      "text": " And then I will write a star and then a forward slash."
+    },
+    {
+      "start": 165.1,
+      "end": 167.1,
+      "text": " And then I will write a comment."
+    },
+    {
+      "start": 167.1,
+      "end": 169.1,
+      "text": " So I have put a CSS comment here."
+    },
+    {
+      "start": 169.1,
+      "end": 172.1,
+      "text": " So you will see that the background of this div is red."
+    },
+    {
+      "start": 172.1,
+      "end": 174.1,
+      "text": " This was our element selector."
+    },
+    {
+      "start": 174.1,
+      "end": 176.1,
+      "text": " A very basic selector."
+    },
+    {
+      "start": 176.1,
+      "end": 179.1,
+      "text": " Now what are the drawbacks of the element selector that I have made here."
+    },
+    {
+      "start": 179.1,
+      "end": 183.1,
+      "text": " The drawbacks are that the moment I add another div here."
+    },
+    {
+      "start": 183.1,
+      "end": 186.1,
+      "text": " So what will happen is that the background of this div will also turn red."
+    },
+    {
+      "start": 186.1,
+      "end": 190.1,
+      "text": " And it is possible that you do not want to make the background of this div red."
+    },
+    {
+      "start": 190.79999999999998,
+      "end": 194.79999999999998,
+      "text": " So if you do not want to make the background of this div red, then what will you do?"
+    },
+    {
+      "start": 194.79999999999998,
+      "end": 198.79999999999998,
+      "text": " Definitely you will use some other type of selector here."
+    },
+    {
+      "start": 198.79999999999998,
+      "end": 201.79999999999998,
+      "text": " And you will want to use a specific selector."
+    },
+    {
+      "start": 201.79999999999998,
+      "end": 203.79999999999998,
+      "text": " So I can say that do one thing."
+    },
+    {
+      "start": 203.79999999999998,
+      "end": 206.79999999999998,
+      "text": " Where the class is red, only that div should be red."
+    },
+    {
+      "start": 206.79999999999998,
+      "end": 208.79999999999998,
+      "text": " So I have made class is equal to red here."
+    },
+    {
+      "start": 208.79999999999998,
+      "end": 210.79999999999998,
+      "text": " Now because I have made class is equal to red here."
+    },
+    {
+      "start": 210.79999999999998,
+      "end": 213.79999999999998,
+      "text": " You will get to see here what?"
+    },
+    {
+      "start": 213.79999999999998,
+      "end": 216.79999999999998,
+      "text": " If I write dot red here."
+    },
+    {
+      "start": 217.5,
+      "end": 221.5,
+      "text": " And after this if I make the background color red."
+    },
+    {
+      "start": 221.5,
+      "end": 223.5,
+      "text": " Suppose I comment this out."
+    },
+    {
+      "start": 223.5,
+      "end": 225.5,
+      "text": " I do not want that all the divs turn red."
+    },
+    {
+      "start": 225.5,
+      "end": 228.5,
+      "text": " So I will show you that only this div will be red."
+    },
+    {
+      "start": 228.5,
+      "end": 230.5,
+      "text": " As you can see here."
+    },
+    {
+      "start": 230.5,
+      "end": 232.5,
+      "text": " So that's why I used class selector here."
+    },
+    {
+      "start": 232.5,
+      "end": 234.5,
+      "text": " So this was our class selector."
+    },
+    {
+      "start": 234.5,
+      "end": 236.5,
+      "text": " I will write here."
+    },
+    {
+      "start": 236.5,
+      "end": 238.5,
+      "text": " Class selector."
+    },
+    {
+      "start": 238.5,
+      "end": 241.5,
+      "text": " The next selector I am going to tell you is ID selector."
+    },
+    {
+      "start": 241.5,
+      "end": 245.5,
+      "text": " And you must have guessed it as soon as you heard ID selector."
+    },
+    {
+      "start": 246.2,
+      "end": 249.2,
+      "text": " Let us say I want the ID of red."
+    },
+    {
+      "start": 249.2,
+      "end": 251.2,
+      "text": " Or let's do one thing."
+    },
+    {
+      "start": 251.2,
+      "end": 254.2,
+      "text": " Let's make an ID with the name green."
+    },
+    {
+      "start": 254.2,
+      "end": 256.2,
+      "text": " And if I write here background color green."
+    },
+    {
+      "start": 256.2,
+      "end": 259.2,
+      "text": " So wherever I will give ID green, it will be green."
+    },
+    {
+      "start": 259.2,
+      "end": 262.2,
+      "text": " Now you can see here that our I am another div."
+    },
+    {
+      "start": 262.2,
+      "end": 264.2,
+      "text": " It has no color, no background color."
+    },
+    {
+      "start": 264.2,
+      "end": 267.2,
+      "text": " But as soon as I give it ID green, I will show you."
+    },
+    {
+      "start": 267.2,
+      "end": 269.2,
+      "text": " I will write here."
+    },
+    {
+      "start": 269.2,
+      "end": 271.2,
+      "text": " I will give ID to this only."
+    },
+    {
+      "start": 271.2,
+      "end": 273.2,
+      "text": " Green."
+    },
+    {
+      "start": 273.9,
+      "end": 275.9,
+      "text": " So I have given background color green in the name green."
+    },
+    {
+      "start": 275.9,
+      "end": 277.9,
+      "text": " So its background color will be green."
+    },
+    {
+      "start": 277.9,
+      "end": 279.9,
+      "text": " So this is our ID selector."
+    },
+    {
+      "start": 279.9,
+      "end": 281.9,
+      "text": " It was very simple."
+    },
+    {
+      "start": 281.9,
+      "end": 283.9,
+      "text": " Yes, it is simple."
+    },
+    {
+      "start": 283.9,
+      "end": 285.9,
+      "text": " Now I will tell you what is child selector."
+    },
+    {
+      "start": 285.9,
+      "end": 287.9,
+      "text": " And the source code."
+    },
+    {
+      "start": 287.9,
+      "end": 289.9,
+      "text": " This will work for your notes."
+    },
+    {
+      "start": 289.9,
+      "end": 291.9,
+      "text": " So what is child selector?"
+    },
+    {
+      "start": 291.9,
+      "end": 293.9,
+      "text": " If I want the paragraph in the div to turn blue."
+    },
+    {
+      "start": 293.9,
+      "end": 295.9,
+      "text": " So I say the color of the paragraph in the div."
+    },
+    {
+      "start": 295.9,
+      "end": 297.9,
+      "text": " The color of the paragraph in the div."
+    },
+    {
+      "start": 297.9,
+      "end": 299.9,
+      "text": " The color of the paragraph in the div."
+    },
+    {
+      "start": 299.9,
+      "end": 301.9,
+      "text": " The color of the paragraph in the div."
+    },
+    {
+      "start": 302.59999999999997,
+      "end": 304.59999999999997,
+      "text": " And what is the background color?"
+    },
+    {
+      "start": 304.59999999999997,
+      "end": 306.59999999999997,
+      "text": " Let's say the background color is brown."
+    },
+    {
+      "start": 306.59999999999997,
+      "end": 308.59999999999997,
+      "text": " Let's say I want this."
+    },
+    {
+      "start": 308.59999999999997,
+      "end": 310.59999999999997,
+      "text": " So if I put a paragraph in any div."
+    },
+    {
+      "start": 310.59999999999997,
+      "end": 312.59999999999997,
+      "text": " I am a paragraph inside div."
+    },
+    {
+      "start": 312.59999999999997,
+      "end": 314.59999999999997,
+      "text": " So what will happen?"
+    },
+    {
+      "start": 314.59999999999997,
+      "end": 316.59999999999997,
+      "text": " This selector will be applied."
+    },
+    {
+      "start": 316.59999999999997,
+      "end": 318.59999999999997,
+      "text": " Child selector."
+    },
+    {
+      "start": 318.59999999999997,
+      "end": 320.59999999999997,
+      "text": " Because this is the child of div."
+    },
+    {
+      "start": 320.59999999999997,
+      "end": 322.59999999999997,
+      "text": " This paragraph is the child of div."
+    },
+    {
+      "start": 322.59999999999997,
+      "end": 324.59999999999997,
+      "text": " And I have said that any paragraph of div."
+    },
+    {
+      "start": 324.59999999999997,
+      "end": 326.59999999999997,
+      "text": " If it is child, then what will happen?"
+    },
+    {
+      "start": 326.59999999999997,
+      "end": 328.59999999999997,
+      "text": " What will happen?"
+    },
+    {
+      "start": 328.59999999999997,
+      "end": 330.59999999999997,
+      "text": " So its background color will be brown."
+    },
+    {
+      "start": 330.6,
+      "end": 333.6,
+      "text": " and it will be blue"
+    },
+    {
+      "start": 333.6,
+      "end": 336.6,
+      "text": " now i'll show you one thing"
+    },
+    {
+      "start": 336.6,
+      "end": 339.6,
+      "text": " if i wrap this in div"
+    },
+    {
+      "start": 339.6,
+      "end": 342.6,
+      "text": " actually i'll span it"
+    },
+    {
+      "start": 342.6,
+      "end": 345.6,
+      "text": " let's say main"
+    },
+    {
+      "start": 345.6,
+      "end": 348.6,
+      "text": " or any other element"
+    },
+    {
+      "start": 348.6,
+      "end": 351.6,
+      "text": " so now it's not in div"
+    },
+    {
+      "start": 351.6,
+      "end": 354.6,
+      "text": " now it's in article"
+    },
+    {
+      "start": 354.6,
+      "end": 357.6,
+      "text": " so this property won't be applied"
+    },
+    {
+      "start": 357.6,
+      "end": 360.6,
+      "text": " because this property won't be applied"
+    },
+    {
+      "start": 360.6,
+      "end": 363.6,
+      "text": " because this selector means"
+    },
+    {
+      "start": 363.6,
+      "end": 366.6,
+      "text": " if it's a direct child in div"
+    },
+    {
+      "start": 366.6,
+      "end": 369.6,
+      "text": " then this selector will be applied"
+    },
+    {
+      "start": 369.6,
+      "end": 372.6,
+      "text": " here it's not a direct child"
+    },
+    {
+      "start": 372.6,
+      "end": 375.6,
+      "text": " it's an article in div and then p"
+    },
+    {
+      "start": 375.6,
+      "end": 378.6,
+      "text": " but if i want"
+    },
+    {
+      "start": 378.6,
+      "end": 381.6,
+      "text": " if paragraph is a descendant of any div"
+    },
+    {
+      "start": 381.6,
+      "end": 384.6,
+      "text": " then this property will be applied"
+    },
+    {
+      "start": 384.6,
+      "end": 387.6,
+      "text": " let me show you"
+    },
+    {
+      "start": 387.6,
+      "end": 390.6,
+      "text": " i'll use descendant selector"
+    },
+    {
+      "start": 390.6,
+      "end": 393.6,
+      "text": " and what is descendant selector"
+    },
+    {
+      "start": 393.6,
+      "end": 396.6,
+      "text": " we write descendant selector like this"
+    },
+    {
+      "start": 396.6,
+      "end": 399.6,
+      "text": " i'll write div, space and p"
+    },
+    {
+      "start": 399.6,
+      "end": 402.6,
+      "text": " i'm saying p should be in div"
+    },
+    {
+      "start": 402.6,
+      "end": 405.6,
+      "text": " no matter what it is"
+    },
+    {
+      "start": 405.6,
+      "end": 408.6,
+      "text": " article, main, footer"
+    },
+    {
+      "start": 408.6,
+      "end": 411.6,
+      "text": " it should be in div"
+    },
+    {
+      "start": 411.6,
+      "end": 414.6,
+      "text": " it should be descendant"
+    },
+    {
+      "start": 414.6,
+      "end": 417.6,
+      "text": " so now it's applied"
+    },
+    {
+      "start": 417.6,
+      "end": 420.6,
+      "text": " but when i talk about child selector"
+    },
+    {
+      "start": 420.6,
+      "end": 423.6,
+      "text": " it should be a direct child"
+    },
+    {
+      "start": 423.6,
+      "end": 426.6,
+      "text": " i hope you're getting it"
+    },
+    {
+      "start": 426.6,
+      "end": 429.6,
+      "text": " now there's universal selector"
+    },
+    {
+      "start": 429.6,
+      "end": 432.6,
+      "text": " if i want to give margin to all elements"
+    },
+    {
+      "start": 432.6,
+      "end": 435.6,
+      "text": " and padding to zero"
+    },
+    {
+      "start": 435.6,
+      "end": 438.6,
+      "text": " i'll write p zero"
+    },
+    {
+      "start": 438.6,
+      "end": 441.6,
+      "text": " it means all elements have margin"
+    },
+    {
+      "start": 441.6,
+      "end": 444.6,
+      "text": " and padding zero"
+    },
+    {
+      "start": 444.6,
+      "end": 447.6,
+      "text": " before there was margin and padding"
+    },
+    {
+      "start": 447.6,
+      "end": 450.6,
+      "text": " but now it's gone"
+    },
+    {
+      "start": 450.6,
+      "end": 453.6,
+      "text": " i hope you're getting it"
+    },
+    {
+      "start": 453.6,
+      "end": 456.6,
+      "text": " there are many types of selector"
+    },
+    {
+      "start": 456.6,
+      "end": 459.6,
+      "text": " but these are the most used"
+    },
+    {
+      "start": 459.6,
+      "end": 462.6,
+      "text": " i'll tell you about more selectors"
+    },
+    {
+      "start": 462.6,
+      "end": 465.6,
+      "text": " but these are the ones"
+    },
+    {
+      "start": 465.6,
+      "end": 468.6,
+      "text": " and you can't learn main selectors"
+    },
+    {
+      "start": 468.6,
+      "end": 471.6,
+      "text": " so i want you to focus on this"
+    },
+    {
+      "start": 471.6,
+      "end": 474.6,
+      "text": " this is the most important"
+    },
+    {
+      "start": 474.6,
+      "end": 477.6,
+      "text": " 99% of websites are made with this"
+    },
+    {
+      "start": 477.6,
+      "end": 480.6,
+      "text": " so let's focus on this"
+    },
+    {
+      "start": 480.6,
+      "end": 483.6,
+      "text": " i hope you're getting it"
+    },
+    {
+      "start": 483.6,
+      "end": 486.6,
+      "text": " there's one more selector"
+    },
+    {
+      "start": 486.6,
+      "end": 489.6,
+      "text": " and that's pseudo selectors"
+    },
+    {
+      "start": 489.6,
+      "end": 492.6,
+      "text": " what is this pseudo selector"
+    },
+    {
+      "start": 492.6,
+      "end": 495.6,
+      "text": " let me write universal selector"
+    },
+    {
+      "start": 495.6,
+      "end": 498.6,
+      "text": " universal selector"
+    },
+    {
+      "start": 498.6,
+      "end": 501.6,
+      "text": " universal selector"
+    },
+    {
+      "start": 501.6,
+      "end": 504.6,
+      "text": " what's this"
+    },
+    {
+      "start": 504.6,
+      "end": 507.6,
+      "text": " why i can't comment"
+    },
+    {
+      "start": 507.6,
+      "end": 510.6,
+      "text": " now i'll write"
+    },
+    {
+      "start": 510.6,
+      "end": 513.6,
+      "text": " p pseudo"
+    },
+    {
+      "start": 513.6,
+      "end": 516.6,
+      "text": " yes i know it's pseudo"
+    },
+    {
+      "start": 516.6,
+      "end": 519.6,
+      "text": " don't comment that it's pseudo"
+    },
+    {
+      "start": 519.6,
+      "end": 522.6,
+      "text": " it's pneumonia"
+    },
+    {
+      "start": 522.6,
+      "end": 525.6,
+      "text": " so why did you put it"
+    },
+    {
+      "start": 525.6,
+      "end": 528.6,
+      "text": " tell me in the comment section"
+    },
+    {
+      "start": 528.6,
+      "end": 531.6,
+      "text": " tell me in the comment section"
+    },
+    {
+      "start": 531.6,
+      "end": 534.6,
+      "text": " but now i'll share my knowledge with you"
+    },
+    {
+      "start": 534.6,
+      "end": 537.6,
+      "text": " and that's pseudo selectors"
+    },
+    {
+      "start": 537.6,
+      "end": 540.6,
+      "text": " now i have a link"
+    },
+    {
+      "start": 540.6,
+      "end": 543.6,
+      "text": " now i'll write"
+    },
+    {
+      "start": 543.6,
+      "end": 546.6,
+      "text": " https://www.google.com"
+    },
+    {
+      "start": 546.6,
+      "end": 549.6,
+      "text": " go to google"
+    },
+    {
+      "start": 549.6,
+      "end": 552.6,
+      "text": " and"
+    },
+    {
+      "start": 552.6,
+      "end": 555.6,
+      "text": " you'll see what's new"
+    },
+    {
+      "start": 555.6,
+      "end": 558.6,
+      "text": " i want it's color"
+    },
+    {
+      "start": 558.6,
+      "end": 561.6,
+      "text": " let's say yellow"
+    },
+    {
+      "start": 561.6,
+      "end": 564.6,
+      "text": " as soon as i visit it"
+    },
+    {
+      "start": 564.6,
+      "end": 567.6,
+      "text": " so i want a visited"
+    },
+    {
+      "start": 567.6,
+      "end": 570.6,
+      "text": " what's the color"
+    },
+    {
+      "start": 570.6,
+      "end": 573.6,
+      "text": " yellow"
+    },
+    {
+      "start": 573.6,
+      "end": 576.6,
+      "text": " so will it be yellow"
+    },
+    {
+      "start": 576.6,
+      "end": 579.6,
+      "text": " yes"
+    },
+    {
+      "start": 579.6,
+      "end": 582.6,
+      "text": " so if i want to see the anchor text"
+    },
+    {
+      "start": 582.6,
+      "end": 585.6,
+      "text": " i can use pseudo selector"
+    },
+    {
+      "start": 585.6,
+      "end": 588.6,
+      "text": " so you saw the color change"
+    },
+    {
+      "start": 588.6,
+      "end": 591.6,
+      "text": " if you link a colon"
+    },
+    {
+      "start": 591.6,
+      "end": 594.6,
+      "text": " that link which is not visited"
+    },
+    {
+      "start": 594.6,
+      "end": 597.6,
+      "text": " and you want it's color to be green"
+    },
+    {
+      "start": 597.6,
+      "end": 600.6,
+      "text": " so i'll put a link"
+    },
+    {
+      "start": 600.6,
+      "end": 603.6,
+      "text": " so i'll put it on facebook"
+    },
+    {
+      "start": 603.6,
+      "end": 606.6,
+      "text": " and yes"
+    },
+    {
+      "start": 606.6,
+      "end": 609.6,
+      "text": " so will it be green"
+    },
+    {
+      "start": 609.6,
+      "end": 612.6,
+      "text": " no it's not"
+    },
+    {
+      "start": 612.6,
+      "end": 615.6,
+      "text": " so i'll write facebook"
+    },
+    {
+      "start": 615.6,
+      "end": 618.6,
+      "text": " so i'll write facebook"
+    },
+    {
+      "start": 618.6,
+      "end": 621.6,
+      "text": " so what if i'll write facebook2"
+    },
+    {
+      "start": 621.6,
+      "end": 624.6,
+      "text": " so i'll write facebook2"
+    },
+    {
+      "start": 624.6,
+      "end": 627.6,
+      "text": " so i'll write facebook2"
+    },
+    {
+      "start": 627.6,
+      "end": 630.6,
+      "text": " now i'll tell you about 2 more"
+    },
+    {
+      "start": 630.6,
+      "end": 633.6,
+      "text": " links related"
+    },
+    {
+      "start": 633.6,
+      "end": 636.6,
+      "text": " one is a active"
+    },
+    {
+      "start": 636.6,
+      "end": 639.6,
+      "text": " and i'll tell you"
+    },
+    {
+      "start": 639.6,
+      "end": 642.6,
+      "text": " if i want it's background to be red"
+    },
+    {
+      "start": 642.6,
+      "end": 645.6,
+      "text": " so when i click on a link"
+    },
+    {
+      "start": 645.6,
+      "end": 648.6,
+      "text": " it's background will be red"
+    },
+    {
+      "start": 648.6,
+      "end": 651.6,
+      "text": " so here it's going to google.com"
+    },
+    {
+      "start": 651.6,
+      "end": 654.6,
+      "text": " and as soon as i click it's background will be red"
+    },
+    {
+      "start": 654.6,
+      "end": 657.6,
+      "text": " so i'll show you how it's done"
+    },
+    {
+      "start": 657.6,
+      "end": 660.6,
+      "text": " for me it's easy to make it red"
+    },
+    {
+      "start": 660.6,
+      "end": 663.6,
+      "text": " because you'll know it directly"
+    },
+    {
+      "start": 663.6,
+      "end": 666.6,
+      "text": " now what we have other than anchor text"
+    },
+    {
+      "start": 666.6,
+      "end": 669.6,
+      "text": " some pseudo selectors"
+    },
+    {
+      "start": 669.6,
+      "end": 672.6,
+      "text": " the answer is yes"
+    },
+    {
+      "start": 672.6,
+      "end": 675.6,
+      "text": " one is hover"
+    },
+    {
+      "start": 675.6,
+      "end": 678.6,
+      "text": " and i want it's background to be red"
+    },
+    {
+      "start": 678.6,
+      "end": 681.6,
+      "text": " or background to be yellow"
+    },
+    {
+      "start": 681.6,
+      "end": 684.6,
+      "text": " so i'll make it yellow"
+    },
+    {
+      "start": 684.6,
+      "end": 687.6,
+      "text": " so if i hover it's background will be yellow"
+    },
+    {
+      "start": 687.6,
+      "end": 690.6,
+      "text": " so i'll write it's background to be yellow"
+    },
+    {
+      "start": 690.6,
+      "end": 693.6,
+      "text": " so these were some pseudo selectors"
+    },
+    {
+      "start": 693.6,
+      "end": 696.6,
+      "text": " now i'll tell you one more"
+    },
+    {
+      "start": 696.6,
+      "end": 699.6,
+      "text": " and that is"
+    },
+    {
+      "start": 699.6,
+      "end": 702.6,
+      "text": " if i have a div"
+    },
+    {
+      "start": 702.6,
+      "end": 705.6,
+      "text": " and i'll write"
+    },
+    {
+      "start": 705.6,
+      "end": 708.6,
+      "text": " i am selector"
+    },
+    {
+      "start": 708.6,
+      "end": 711.6,
+      "text": " i'll name it one"
+    },
+    {
+      "start": 711.6,
+      "end": 714.6,
+      "text": " so now i'll tell you about first child"
+    },
+    {
+      "start": 714.6,
+      "end": 717.6,
+      "text": " which will be tricky"
+    },
+    {
+      "start": 717.6,
+      "end": 720.6,
+      "text": " and these are pseudo selectors"
+    },
+    {
+      "start": 720.6,
+      "end": 723.6,
+      "text": " so this pseudo selector"
+    },
+    {
+      "start": 723.6,
+      "end": 726.6,
+      "text": " if i write p first child"
+    },
+    {
+      "start": 726.6,
+      "end": 729.6,
+      "text": " it means"
+    },
+    {
+      "start": 729.6,
+      "end": 732.6,
+      "text": " where p is first child"
+    },
+    {
+      "start": 732.6,
+      "end": 735.6,
+      "text": " it's background color will be aqua"
+    },
+    {
+      "start": 735.6,
+      "end": 738.6,
+      "text": " and here it's written"
+    },
+    {
+      "start": 738.6,
+      "end": 741.6,
+      "text": " p i am first and p i am second"
+    },
+    {
+      "start": 741.6,
+      "end": 744.6,
+      "text": " so here you can see"
+    },
+    {
+      "start": 744.6,
+      "end": 747.6,
+      "text": " where main's first child is p"
+    },
+    {
+      "start": 747.6,
+      "end": 750.6,
+      "text": " so this class will be applied"
+    },
+    {
+      "start": 750.6,
+      "end": 753.6,
+      "text": " so you can see"
+    },
+    {
+      "start": 753.6,
+      "end": 756.6,
+      "text": " but i'll tell you again"
+    },
+    {
+      "start": 756.6,
+      "end": 759.6,
+      "text": " that these things are very less used"
+    },
+    {
+      "start": 759.6,
+      "end": 762.6,
+      "text": " so you can do more research"
+    },
+    {
+      "start": 762.6,
+      "end": 765.6,
+      "text": " so i'll put links in description"
+    },
+    {
+      "start": 765.6,
+      "end": 768.6,
+      "text": " about these things"
+    },
+    {
+      "start": 768.6,
+      "end": 771.6,
+      "text": " so if you want additional reading material"
+    },
+    {
+      "start": 771.6,
+      "end": 774.6,
+      "text": " you can see the link in description"
+    },
+    {
+      "start": 774.6,
+      "end": 777.6,
+      "text": " maybe i'll put it in pinned comment"
+    },
+    {
+      "start": 777.6,
+      "end": 780.6,
+      "text": " and if i forget then you can remind me"
+    },
+    {
+      "start": 780.6,
+      "end": 783.6,
+      "text": " so i'll give you all the links"
+    },
+    {
+      "start": 783.6,
+      "end": 786.6,
+      "text": " so you can learn about these selectors"
+    },
+    {
+      "start": 786.6,
+      "end": 789.6,
+      "text": " but now we'll learn about main things"
+    },
+    {
+      "start": 789.6,
+      "end": 792.6,
+      "text": " and make real world apps"
+    },
+    {
+      "start": 792.6,
+      "end": 795.6,
+      "text": " and we'll do backend and database"
+    },
+    {
+      "start": 795.6,
+      "end": 798.6,
+      "text": " so we'll have to build pace"
+    },
+    {
+      "start": 798.6,
+      "end": 801.6,
+      "text": " i hope you're enjoying this course"
+    },
+    {
+      "start": 801.6,
+      "end": 804.6,
+      "text": " if you haven't bookmarked it yet"
+    },
+    {
+      "start": 804.6,
+      "end": 807.6,
+      "text": " then click here and save"
+    },
+    {
+      "start": 807.6,
+      "end": 810.6,
+      "text": " so access the playlist, get up code"
+    },
+    {
+      "start": 810.6,
+      "end": 813.6,
+      "text": " like the video, share it"
+    },
+    {
+      "start": 813.6,
+      "end": 816.6,
+      "text": " and meet me in next video"
+    },
+    {
+      "start": 816.6,
+      "end": 819.6,
+      "text": " bye bye"
+    }
+  ],
+  "full_text": "Guys, we talked about selectors in CSS and we said that selectors are used to select an element on which style is going to be applied. Now, what kind of elements can we apply style on and how can we select those elements? For example, element with an id, element with a class, we can target the element by its name. And we can also decide that if there is a particular type of element in a particular type of element, then only the styling is applied. I will explain the rules of applying styling in this video and will explain selectors to you. If you are enjoying this course, then do write sigma patch opi in the comment section below. We have to maintain high energy throughout the course. I want to give you a heads up that this video is very important. This is a very important video of CSS. So increase your excitement. Let's go to the computer screen. Let's roll the intro. Alright guys, so I have come to my computer screen and the first thing I am going to do is to make a folder of video 17. And video 17 is one of the most important videos of CSS. Because if you understand how selectors work, then your work will be very easy. So I will make it here with the name video 17. I will make it here. And I am going to use the internal CSS here. I will not make it in the style sheet. So that you can see how I am doing whatever I am doing. And here I will do a lot of things. I will turn on Word Wrap. I will turn on Screencast Mode. So that whatever button I press, you will know. And I will write CSS selectors here. And I will make a div here. And I made a simple div here. I wrote I am a div here. Guys, if you have not accessed it yet, then do play the playlist of Sigma Web Development. And the source code is getting updated. So you should not have any tension in that regard. Now what I am going to do here is a very simple thing. I will preview it first. And I want to make the background of this div red. Now you will say why do you want to make the background of this div red. Because I want to know how much space this div is taking. That's why I want to make it red. So because I want to make it red, I will simply give the background of this div red. I will put a style tag here. I will say that the background of the div should be red. Now this is our property and value. I will tell you about other properties and values. But for now, you understand that this is a property and this is a value. So what I did here was an element selector. So I write here element selector. And I will comment it here. So here I will write a comment. And then I will write a star and then a forward slash. And then I will write a comment. So I have put a CSS comment here. So you will see that the background of this div is red. This was our element selector. A very basic selector. Now what are the drawbacks of the element selector that I have made here. The drawbacks are that the moment I add another div here. So what will happen is that the background of this div will also turn red. And it is possible that you do not want to make the background of this div red. So if you do not want to make the background of this div red, then what will you do? Definitely you will use some other type of selector here. And you will want to use a specific selector. So I can say that do one thing. Where the class is red, only that div should be red. So I have made class is equal to red here. Now because I have made class is equal to red here. You will get to see here what? If I write dot red here. And after this if I make the background color red. Suppose I comment this out. I do not want that all the divs turn red. So I will show you that only this div will be red. As you can see here. So that's why I used class selector here. So this was our class selector. I will write here. Class selector. The next selector I am going to tell you is ID selector. And you must have guessed it as soon as you heard ID selector. Let us say I want the ID of red. Or let's do one thing. Let's make an ID with the name green. And if I write here background color green. So wherever I will give ID green, it will be green. Now you can see here that our I am another div. It has no color, no background color. But as soon as I give it ID green, I will show you. I will write here. I will give ID to this only. Green. So I have given background color green in the name green. So its background color will be green. So this is our ID selector. It was very simple. Yes, it is simple. Now I will tell you what is child selector. And the source code. This will work for your notes. So what is child selector? If I want the paragraph in the div to turn blue. So I say the color of the paragraph in the div. The color of the paragraph in the div. The color of the paragraph in the div. The color of the paragraph in the div. And what is the background color? Let's say the background color is brown. Let's say I want this. So if I put a paragraph in any div. I am a paragraph inside div. So what will happen? This selector will be applied. Child selector. Because this is the child of div. This paragraph is the child of div. And I have said that any paragraph of div. If it is child, then what will happen? What will happen? So its background color will be brown. and it will be blue now i'll show you one thing if i wrap this in div actually i'll span it let's say main or any other element so now it's not in div now it's in article so this property won't be applied because this property won't be applied because this selector means if it's a direct child in div then this selector will be applied here it's not a direct child it's an article in div and then p but if i want if paragraph is a descendant of any div then this property will be applied let me show you i'll use descendant selector and what is descendant selector we write descendant selector like this i'll write div, space and p i'm saying p should be in div no matter what it is article, main, footer it should be in div it should be descendant so now it's applied but when i talk about child selector it should be a direct child i hope you're getting it now there's universal selector if i want to give margin to all elements and padding to zero i'll write p zero it means all elements have margin and padding zero before there was margin and padding but now it's gone i hope you're getting it there are many types of selector but these are the most used i'll tell you about more selectors but these are the ones and you can't learn main selectors so i want you to focus on this this is the most important 99% of websites are made with this so let's focus on this i hope you're getting it there's one more selector and that's pseudo selectors what is this pseudo selector let me write universal selector universal selector universal selector what's this why i can't comment now i'll write p pseudo yes i know it's pseudo don't comment that it's pseudo it's pneumonia so why did you put it tell me in the comment section tell me in the comment section but now i'll share my knowledge with you and that's pseudo selectors now i have a link now i'll write https://www.google.com go to google and you'll see what's new i want it's color let's say yellow as soon as i visit it so i want a visited what's the color yellow so will it be yellow yes so if i want to see the anchor text i can use pseudo selector so you saw the color change if you link a colon that link which is not visited and you want it's color to be green so i'll put a link so i'll put it on facebook and yes so will it be green no it's not so i'll write facebook so i'll write facebook so what if i'll write facebook2 so i'll write facebook2 so i'll write facebook2 now i'll tell you about 2 more links related one is a active and i'll tell you if i want it's background to be red so when i click on a link it's background will be red so here it's going to google.com and as soon as i click it's background will be red so i'll show you how it's done for me it's easy to make it red because you'll know it directly now what we have other than anchor text some pseudo selectors the answer is yes one is hover and i want it's background to be red or background to be yellow so i'll make it yellow so if i hover it's background will be yellow so i'll write it's background to be yellow so these were some pseudo selectors now i'll tell you one more and that is if i have a div and i'll write i am selector i'll name it one so now i'll tell you about first child which will be tricky and these are pseudo selectors so this pseudo selector if i write p first child it means where p is first child it's background color will be aqua and here it's written p i am first and p i am second so here you can see where main's first child is p so this class will be applied so you can see but i'll tell you again that these things are very less used so you can do more research so i'll put links in description about these things so if you want additional reading material you can see the link in description maybe i'll put it in pinned comment and if i forget then you can remind me so i'll give you all the links so you can learn about these selectors but now we'll learn about main things and make real world apps and we'll do backend and database so we'll have to build pace i hope you're enjoying this course if you haven't bookmarked it yet then click here and save so access the playlist, get up code like the video, share it and meet me in next video bye bye"
+}
